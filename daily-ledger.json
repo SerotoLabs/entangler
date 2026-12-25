@@ -1,12 +1,24 @@
 {
-  "version": "1.0-patio-daily-ledger",
-  "updatedAt": "2026-12-25T11:21:45.424Z",
+  "version": "1.2-patio-daily-ledger",
+  "updatedAt": "2026-12-25T12:07:14.996Z",
   "runCount": 3,
   "site": "https://patio.sh",
+  "contentStrategy": {
+    "mode": "daily-dose-edited-episodes",
+    "singleWorldRawDumpsPaused": true,
+    "channels": [
+      "x-post+self-reply-thread",
+      "threads",
+      "youtube-shorts-9x16",
+      "youtube-daily-dose-16x9"
+    ],
+    "scoreDisplayPolicy": "Keep raw grades/BT scores out of direct replies to creators; include concrete playtest evaluations & Patio ratings inside Daily Dose self-reply threads and YouTube descriptions."
+  },
   "endpoints": {
     "briefingMarkdown": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/GROK_BRIEFING.md",
     "creatorWatchlistJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/creator-watchlist.json",
     "knownWorldsJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/known-worlds.json",
+    "engagementFeedJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/engagement-feed.json",
     "dailyLedgerJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/daily-ledger.json",
     "submitWorldRest": "https://patio.sh/api/capture",
     "liveQueueRest": "https://patio.sh/api/queue",
@@ -20,42 +32,814 @@
     "t1RepeatShippers": 103,
     "t2ProspectiveBuilders": 640,
     "reachableXHandles": 655,
+    "reachableThreadsHandles": 0,
     "reachableGithubHandles": 125,
     "totalEdges": 68,
-    "xSecondHopEdges": 0
+    "xSecondHopEdges": 0,
+    "threadsSecondHopEdges": 0
+  },
+  "engagementFeedSummary": {
+    "totalItems": 10,
+    "withDirectXPost": 7,
+    "withDirectThreadsPost": 0,
+    "withCreatorThreadsHandle": 0
+  },
+  "latestDailyDose": {
+    "episodeNumber": 3,
+    "episodeDate": "2026-12-25",
+    "title": "Patio Daily Dose #3: 5 playable 3D web worlds",
+    "worldCount": 5,
+    "slugs": [
+      "second-reef",
+      "the-pile",
+      "miettes",
+      "sanki-90",
+      "murmuration-simulator"
+    ],
+    "worlds": [
+      {
+        "slug": "second-reef",
+        "title": "Second Reef",
+        "url": "https://secondreef.surf/",
+        "patioUrl": "https://patio.sh/w/second-reef",
+        "worldType": "action-game",
+        "creatorX": "sobedominik",
+        "creatorThreads": null,
+        "originalPosts": {
+          "xPostUrl": "https://x.com/sobedominik/status/2135809222478909569",
+          "threadsPostUrl": null,
+          "otherPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
+        },
+        "jamGrade": "S",
+        "prestigeTier": "2-star",
+        "btRating": 1649,
+        "score5": 4.53,
+        "playtestHighlights": [
+          {
+            "kind": "micro-craft-catch",
+            "detail": "the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft"
+          },
+          {
+            "kind": "playable-moment",
+            "detail": "dipping a hand into the turquoise water to steer while paddling over shallow reef caustics feels so peaceful"
+          },
+          {
+            "kind": "design-spark",
+            "detail": "having Gaz check in over the radio while paddling out gives the whole lesson sequence a chill surf camp feel"
+          }
+        ],
+        "verifiedGameElevatingBug": null
+      },
+      {
+        "slug": "the-pile",
+        "title": "The Pile",
+        "url": "https://rikinshah787.github.io/the-pile/",
+        "patioUrl": "https://patio.sh/w/the-pile",
+        "worldType": "action-game",
+        "creatorX": "rikin_786",
+        "creatorThreads": null,
+        "originalPosts": {
+          "xPostUrl": "https://x.com/Rikin_786/status/2135155541597213136",
+          "threadsPostUrl": null,
+          "otherPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
+        },
+        "jamGrade": "A",
+        "prestigeTier": "2-star",
+        "btRating": 1605,
+        "score5": 4.03,
+        "playtestHighlights": [
+          {
+            "kind": "micro-craft-catch",
+            "detail": "the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set"
+          },
+          {
+            "kind": "design-spark",
+            "detail": "the clay tower in the main menu covered in frozen fallen climbers gives the climb mode immediate personality before even hitting play"
+          },
+          {
+            "kind": "playable-moment",
+            "detail": "running laps around the countdown podium while waiting for eleven bots to fill in turns a basic lobby into an impromptu playground"
+          }
+        ],
+        "verifiedGameElevatingBug": null
+      },
+      {
+        "slug": "miettes",
+        "title": "Miettes",
+        "url": "https://miettes.freudix.studio/",
+        "patioUrl": "https://patio.sh/w/miettes",
+        "worldType": "action-game",
+        "creatorX": "freudix_",
+        "creatorThreads": null,
+        "originalPosts": {
+          "xPostUrl": "https://x.com/freudix_/status/2135733556672667804",
+          "threadsPostUrl": null,
+          "otherPostUrl": "https://x.com/freudix_/status/2135733556672667804"
+        },
+        "jamGrade": "A",
+        "prestigeTier": "selected",
+        "btRating": 1386,
+        "score5": 3.79,
+        "playtestHighlights": [
+          {
+            "kind": "micro-craft-catch",
+            "detail": "The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start."
+          },
+          {
+            "kind": "design-spark",
+            "detail": "Car names scribbled across yellow masking tape gives the whole garage menu that weekend hobbyist model-kit feel."
+          },
+          {
+            "kind": "playable-moment",
+            "detail": "Seeing that die-cast red hatchback parked on a gingham picnic blanket makes tabletop micro racing feel instantly inviting."
+          }
+        ],
+        "verifiedGameElevatingBug": null
+      },
+      {
+        "slug": "sanki-90",
+        "title": "Sanki ’90",
+        "url": "https://web.wyzga.com/sanki90/",
+        "patioUrl": "https://patio.sh/w/sanki-90",
+        "worldType": "unknown",
+        "creatorX": "wyzga",
+        "creatorThreads": null,
+        "originalPosts": {
+          "xPostUrl": "https://x.com/wyzga/status/2136155480435150903",
+          "threadsPostUrl": null,
+          "otherPostUrl": "https://x.com/wyzga/status/2136155480435150903"
+        },
+        "jamGrade": "B",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": null,
+        "playtestHighlights": [
+          {
+            "kind": "micro-craft-catch",
+            "detail": "That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth."
+          },
+          {
+            "kind": "design-spark",
+            "detail": "Adding a dedicated snow angel key next to the belly ride controls shows unmatched dedication to true winter sledding culture."
+          },
+          {
+            "kind": "game-elevating-fix",
+            "detail": "A circular black shader void with red fringing clips right through the snow mound on certain WebGL setups, hiding the slope."
+          }
+        ],
+        "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop."
+      },
+      {
+        "slug": "murmuration-simulator",
+        "title": "Murmuration Simulator: Birds of a feather",
+        "url": "https://www.timourkosters.com/explorations/murmuration-simulator",
+        "patioUrl": "https://patio.sh/w/murmuration-simulator",
+        "worldType": "unknown",
+        "creatorX": "timourxyz",
+        "creatorThreads": null,
+        "originalPosts": {
+          "xPostUrl": "https://x.com/timourxyz/status/2135494628031991851",
+          "threadsPostUrl": null,
+          "otherPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
+        },
+        "jamGrade": "B",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": null,
+        "playtestHighlights": [
+          {
+            "kind": "micro-craft-catch",
+            "detail": "ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes"
+          },
+          {
+            "kind": "design-spark",
+            "detail": "dropping straight into flight with the coherence ring fading in around your bird would let people feel the flock before reading about it"
+          }
+        ],
+        "verifiedGameElevatingBug": null
+      }
+    ],
+    "xSelfReplyThread": [
+      {
+        "replyIndex": 1,
+        "slug": "second-reef",
+        "text": "1/5 Second Reef by @sobedominik (Patio 2-star · BT 1649) — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft Play: https://patio.sh/w/second-reef",
+        "patioUrl": "https://patio.sh/w/second-reef",
+        "directUrl": "https://secondreef.surf/",
+        "creatorXPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
+      },
+      {
+        "replyIndex": 2,
+        "slug": "the-pile",
+        "text": "2/5 The Pile by @rikin_786 (Patio 2-star · BT 1605) — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set Play: https://patio.sh/w/the-pile",
+        "patioUrl": "https://patio.sh/w/the-pile",
+        "directUrl": "https://rikinshah787.github.io/the-pile/",
+        "creatorXPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
+      },
+      {
+        "replyIndex": 3,
+        "slug": "miettes",
+        "text": "3/5 Miettes by @freudix_ (Patio selected · BT 1386) — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. Play: https://patio.sh/w/miettes",
+        "patioUrl": "https://patio.sh/w/miettes",
+        "directUrl": "https://miettes.freudix.studio/",
+        "creatorXPostUrl": "https://x.com/freudix_/status/2135733556672667804"
+      },
+      {
+        "replyIndex": 4,
+        "slug": "sanki-90",
+        "text": "4/5 Sanki ’90 by @wyzga (Patio Grade B) — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. Play: https://patio.sh/w/sanki-90",
+        "patioUrl": "https://patio.sh/w/sanki-90",
+        "directUrl": "https://web.wyzga.com/sanki90/",
+        "creatorXPostUrl": "https://x.com/wyzga/status/2136155480435150903"
+      },
+      {
+        "replyIndex": 5,
+        "slug": "murmuration-simulator",
+        "text": "5/5 Murmuration Simulator: Birds of a feather by @timourxyz (Patio Grade B) — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes Play: https://patio.sh/w/murmuration-simulator",
+        "patioUrl": "https://patio.sh/w/murmuration-simulator",
+        "directUrl": "https://www.timourkosters.com/explorations/murmuration-simulator",
+        "creatorXPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
+      }
+    ],
+    "youtubeMetadata": {
+      "shortsTitle": "5 insane 3D browser worlds you can play right now — Second Reef & more | Patio Daily Dose #3",
+      "longTitle": "Patio Daily Dose #3: 5 Playable 3D Web Worlds (Second Reef, The Pile, Miettes)",
+      "chapters": [
+        "00:00 Second Reef (@sobedominik)",
+        "00:09 The Pile (@rikin_786)",
+        "00:18 Miettes (@freudix_)",
+        "00:27 Sanki ’90 (@wyzga)",
+        "00:36 Murmuration Simulator: Birds of a feather (@timourxyz)"
+      ],
+      "description": "Every world in Patio Daily Dose #3 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 5 worlds:\n1. Second Reef by @sobedominik [2-star, BT 1649]: https://patio.sh/w/second-reef — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft\n2. The Pile by @rikin_786 [2-star, BT 1605]: https://patio.sh/w/the-pile — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set\n3. Miettes by @freudix_ [selected, BT 1386]: https://patio.sh/w/miettes — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.\n4. Sanki ’90 by @wyzga [Grade B]: https://patio.sh/w/sanki-90 — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.\n5. Murmuration Simulator: Birds of a feather by @timourxyz [Grade B]: https://patio.sh/w/murmuration-simulator — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes\n\nChapters:\n00:00 Second Reef (@sobedominik)\n00:09 The Pile (@rikin_786)\n00:18 Miettes (@freudix_)\n00:27 Sanki ’90 (@wyzga)\n00:36 Murmuration Simulator: Birds of a feather (@timourxyz)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+      "tags": [
+        "threejs",
+        "webgl",
+        "webgpu",
+        "browser games",
+        "3d web",
+        "indie games",
+        "patio",
+        "daily dose"
+      ]
+    }
   },
   "dailyDoseEpisodes": [
     {
       "episodeNumber": 3,
       "episodeDate": "2026-12-25",
       "title": "Patio Daily Dose #3: 5 playable 3D web worlds",
+      "worldCount": 5,
       "slugs": [
         "second-reef",
         "the-pile",
         "miettes",
         "sanki-90",
         "murmuration-simulator"
-      ]
+      ],
+      "worlds": [
+        {
+          "slug": "second-reef",
+          "title": "Second Reef",
+          "url": "https://secondreef.surf/",
+          "patioUrl": "https://patio.sh/w/second-reef",
+          "worldType": "action-game",
+          "creatorX": "sobedominik",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/sobedominik/status/2135809222478909569",
+            "threadsPostUrl": null,
+            "otherPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
+          },
+          "jamGrade": "S",
+          "prestigeTier": "2-star",
+          "btRating": 1649,
+          "score5": 4.53,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft"
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "dipping a hand into the turquoise water to steer while paddling over shallow reef caustics feels so peaceful"
+            },
+            {
+              "kind": "design-spark",
+              "detail": "having Gaz check in over the radio while paddling out gives the whole lesson sequence a chill surf camp feel"
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        },
+        {
+          "slug": "the-pile",
+          "title": "The Pile",
+          "url": "https://rikinshah787.github.io/the-pile/",
+          "patioUrl": "https://patio.sh/w/the-pile",
+          "worldType": "action-game",
+          "creatorX": "rikin_786",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/Rikin_786/status/2135155541597213136",
+            "threadsPostUrl": null,
+            "otherPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
+          },
+          "jamGrade": "A",
+          "prestigeTier": "2-star",
+          "btRating": 1605,
+          "score5": 4.03,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set"
+            },
+            {
+              "kind": "design-spark",
+              "detail": "the clay tower in the main menu covered in frozen fallen climbers gives the climb mode immediate personality before even hitting play"
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "running laps around the countdown podium while waiting for eleven bots to fill in turns a basic lobby into an impromptu playground"
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        },
+        {
+          "slug": "miettes",
+          "title": "Miettes",
+          "url": "https://miettes.freudix.studio/",
+          "patioUrl": "https://patio.sh/w/miettes",
+          "worldType": "action-game",
+          "creatorX": "freudix_",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/freudix_/status/2135733556672667804",
+            "threadsPostUrl": null,
+            "otherPostUrl": "https://x.com/freudix_/status/2135733556672667804"
+          },
+          "jamGrade": "A",
+          "prestigeTier": "selected",
+          "btRating": 1386,
+          "score5": 3.79,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start."
+            },
+            {
+              "kind": "design-spark",
+              "detail": "Car names scribbled across yellow masking tape gives the whole garage menu that weekend hobbyist model-kit feel."
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "Seeing that die-cast red hatchback parked on a gingham picnic blanket makes tabletop micro racing feel instantly inviting."
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        },
+        {
+          "slug": "sanki-90",
+          "title": "Sanki ’90",
+          "url": "https://web.wyzga.com/sanki90/",
+          "patioUrl": "https://patio.sh/w/sanki-90",
+          "worldType": "unknown",
+          "creatorX": "wyzga",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/wyzga/status/2136155480435150903",
+            "threadsPostUrl": null,
+            "otherPostUrl": "https://x.com/wyzga/status/2136155480435150903"
+          },
+          "jamGrade": "B",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth."
+            },
+            {
+              "kind": "design-spark",
+              "detail": "Adding a dedicated snow angel key next to the belly ride controls shows unmatched dedication to true winter sledding culture."
+            },
+            {
+              "kind": "game-elevating-fix",
+              "detail": "A circular black shader void with red fringing clips right through the snow mound on certain WebGL setups, hiding the slope."
+            }
+          ],
+          "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop."
+        },
+        {
+          "slug": "murmuration-simulator",
+          "title": "Murmuration Simulator: Birds of a feather",
+          "url": "https://www.timourkosters.com/explorations/murmuration-simulator",
+          "patioUrl": "https://patio.sh/w/murmuration-simulator",
+          "worldType": "unknown",
+          "creatorX": "timourxyz",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/timourxyz/status/2135494628031991851",
+            "threadsPostUrl": null,
+            "otherPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
+          },
+          "jamGrade": "B",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes"
+            },
+            {
+              "kind": "design-spark",
+              "detail": "dropping straight into flight with the coherence ring fading in around your bird would let people feel the flock before reading about it"
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        }
+      ],
+      "xSelfReplyThread": [
+        {
+          "replyIndex": 1,
+          "slug": "second-reef",
+          "text": "1/5 Second Reef by @sobedominik (Patio 2-star · BT 1649) — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft Play: https://patio.sh/w/second-reef",
+          "patioUrl": "https://patio.sh/w/second-reef",
+          "directUrl": "https://secondreef.surf/",
+          "creatorXPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
+        },
+        {
+          "replyIndex": 2,
+          "slug": "the-pile",
+          "text": "2/5 The Pile by @rikin_786 (Patio 2-star · BT 1605) — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set Play: https://patio.sh/w/the-pile",
+          "patioUrl": "https://patio.sh/w/the-pile",
+          "directUrl": "https://rikinshah787.github.io/the-pile/",
+          "creatorXPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
+        },
+        {
+          "replyIndex": 3,
+          "slug": "miettes",
+          "text": "3/5 Miettes by @freudix_ (Patio selected · BT 1386) — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. Play: https://patio.sh/w/miettes",
+          "patioUrl": "https://patio.sh/w/miettes",
+          "directUrl": "https://miettes.freudix.studio/",
+          "creatorXPostUrl": "https://x.com/freudix_/status/2135733556672667804"
+        },
+        {
+          "replyIndex": 4,
+          "slug": "sanki-90",
+          "text": "4/5 Sanki ’90 by @wyzga (Patio Grade B) — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. Play: https://patio.sh/w/sanki-90",
+          "patioUrl": "https://patio.sh/w/sanki-90",
+          "directUrl": "https://web.wyzga.com/sanki90/",
+          "creatorXPostUrl": "https://x.com/wyzga/status/2136155480435150903"
+        },
+        {
+          "replyIndex": 5,
+          "slug": "murmuration-simulator",
+          "text": "5/5 Murmuration Simulator: Birds of a feather by @timourxyz (Patio Grade B) — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes Play: https://patio.sh/w/murmuration-simulator",
+          "patioUrl": "https://patio.sh/w/murmuration-simulator",
+          "directUrl": "https://www.timourkosters.com/explorations/murmuration-simulator",
+          "creatorXPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
+        }
+      ],
+      "youtubeMetadata": {
+        "shortsTitle": "5 insane 3D browser worlds you can play right now — Second Reef & more | Patio Daily Dose #3",
+        "longTitle": "Patio Daily Dose #3: 5 Playable 3D Web Worlds (Second Reef, The Pile, Miettes)",
+        "chapters": [
+          "00:00 Second Reef (@sobedominik)",
+          "00:09 The Pile (@rikin_786)",
+          "00:18 Miettes (@freudix_)",
+          "00:27 Sanki ’90 (@wyzga)",
+          "00:36 Murmuration Simulator: Birds of a feather (@timourxyz)"
+        ],
+        "description": "Every world in Patio Daily Dose #3 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 5 worlds:\n1. Second Reef by @sobedominik [2-star, BT 1649]: https://patio.sh/w/second-reef — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft\n2. The Pile by @rikin_786 [2-star, BT 1605]: https://patio.sh/w/the-pile — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set\n3. Miettes by @freudix_ [selected, BT 1386]: https://patio.sh/w/miettes — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.\n4. Sanki ’90 by @wyzga [Grade B]: https://patio.sh/w/sanki-90 — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.\n5. Murmuration Simulator: Birds of a feather by @timourxyz [Grade B]: https://patio.sh/w/murmuration-simulator — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes\n\nChapters:\n00:00 Second Reef (@sobedominik)\n00:09 The Pile (@rikin_786)\n00:18 Miettes (@freudix_)\n00:27 Sanki ’90 (@wyzga)\n00:36 Murmuration Simulator: Birds of a feather (@timourxyz)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+        "tags": [
+          "threejs",
+          "webgl",
+          "webgpu",
+          "browser games",
+          "3d web",
+          "indie games",
+          "patio",
+          "daily dose"
+        ]
+      }
     },
     {
       "episodeNumber": 2,
       "episodeDate": "2026-12-24",
       "title": "Patio Daily Dose #2: Zangeki Tofu, Times Table, Crumb Thief",
+      "worldCount": 3,
       "slugs": [
         "zangeki-tofu",
         "times-table",
         "crumb-thief"
-      ]
+      ],
+      "worlds": [
+        {
+          "slug": "zangeki-tofu",
+          "title": "Zangeki Tofu",
+          "url": "https://zangeki-tofu.kumao.app/",
+          "patioUrl": "https://patio.sh/w/zangeki-tofu",
+          "worldType": "unknown",
+          "creatorX": "kumao_kaihatsu",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/Kumao_Kaihatsu/status/2134263092511183245",
+            "threadsPostUrl": null,
+            "otherPostUrl": null
+          },
+          "jamGrade": "A",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface"
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "watching the integrity tick down to 92% right as a sheared corner tumbles off the counter gives the slide real stakes"
+            },
+            {
+              "kind": "design-spark",
+              "detail": "a single pat of melting butter or a green onion slice desperately clinging to the tofu block on the way down would be hilarious"
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        },
+        {
+          "slug": "times-table",
+          "title": "Times Table",
+          "url": "https://play-times-table.netlify.app/",
+          "patioUrl": "https://patio.sh/w/times-table",
+          "worldType": "unknown",
+          "creatorX": "emollick",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/emollick/status/2135099327836024869",
+            "threadsPostUrl": null,
+            "otherPostUrl": null
+          },
+          "jamGrade": "A",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits"
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "watching the little monitor-headed runner snatch floating coins with instant jump snap while scanlines curve across the sky feels straight out of an old arcade cabinet"
+            },
+            {
+              "kind": "design-spark",
+              "detail": "putting the entire 34-game history matrix right on the title card gives an instant urge to unlock every single decade on the board"
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        },
+        {
+          "slug": "crumb-thief",
+          "title": "Crumb Thief",
+          "url": "https://crumb-thief.zavrenn.workers.dev/",
+          "patioUrl": "https://patio.sh/w/crumb-thief",
+          "worldType": "unknown",
+          "creatorX": "zavrenn",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": null,
+            "threadsPostUrl": null,
+            "otherPostUrl": null
+          },
+          "jamGrade": "A",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth."
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
+            },
+            {
+              "kind": "design-spark",
+              "detail": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
+            }
+          ],
+          "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene."
+        }
+      ],
+      "xSelfReplyThread": [
+        {
+          "replyIndex": 1,
+          "slug": "zangeki-tofu",
+          "text": "1/3 Zangeki Tofu by @kumao_kaihatsu (Patio Grade A) — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface Play: https://patio.sh/w/zangeki-tofu",
+          "patioUrl": "https://patio.sh/w/zangeki-tofu",
+          "directUrl": "https://zangeki-tofu.kumao.app/",
+          "creatorXPostUrl": "https://x.com/Kumao_Kaihatsu/status/2134263092511183245"
+        },
+        {
+          "replyIndex": 2,
+          "slug": "times-table",
+          "text": "2/3 Times Table by @emollick (Patio Grade A) — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits Play: https://patio.sh/w/times-table",
+          "patioUrl": "https://patio.sh/w/times-table",
+          "directUrl": "https://play-times-table.netlify.app/",
+          "creatorXPostUrl": "https://x.com/emollick/status/2135099327836024869"
+        },
+        {
+          "replyIndex": 3,
+          "slug": "crumb-thief",
+          "text": "3/3 Crumb Thief by @zavrenn (Patio Grade A) — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth. Play: https://patio.sh/w/crumb-thief",
+          "patioUrl": "https://patio.sh/w/crumb-thief",
+          "directUrl": "https://crumb-thief.zavrenn.workers.dev/",
+          "creatorXPostUrl": null
+        }
+      ],
+      "youtubeMetadata": {
+        "shortsTitle": "3 insane 3D browser worlds you can play right now — Zangeki Tofu & more | Patio Daily Dose #2",
+        "longTitle": "Patio Daily Dose #2: 3 Playable 3D Web Worlds (Zangeki Tofu, Times Table, Crumb Thief)",
+        "chapters": [
+          "00:00 Zangeki Tofu (@kumao_kaihatsu)",
+          "00:09 Times Table (@emollick)",
+          "00:18 Crumb Thief (@zavrenn)"
+        ],
+        "description": "Every world in Patio Daily Dose #2 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 3 worlds:\n1. Zangeki Tofu by @kumao_kaihatsu [Grade A]: https://patio.sh/w/zangeki-tofu — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface\n2. Times Table by @emollick [Grade A]: https://patio.sh/w/times-table — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits\n3. Crumb Thief by @zavrenn [Grade A]: https://patio.sh/w/crumb-thief — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.\n\nChapters:\n00:00 Zangeki Tofu (@kumao_kaihatsu)\n00:09 Times Table (@emollick)\n00:18 Crumb Thief (@zavrenn)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+        "tags": [
+          "threejs",
+          "webgl",
+          "webgpu",
+          "browser games",
+          "3d web",
+          "indie games",
+          "patio",
+          "daily dose"
+        ]
+      }
     },
     {
       "episodeNumber": 1,
       "episodeDate": "2026-12-24",
       "title": "Three browser worlds you can play right now",
+      "worldCount": 3,
       "slugs": [
         "times-table",
         "crumb-thief",
         "zangeki-tofu"
-      ]
+      ],
+      "worlds": [
+        {
+          "slug": "times-table",
+          "title": "Times Table",
+          "url": "https://play-times-table.netlify.app/",
+          "patioUrl": "https://patio.sh/w/times-table",
+          "worldType": "unknown",
+          "creatorX": "emollick",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/emollick/status/2135099327836024869",
+            "threadsPostUrl": null,
+            "otherPostUrl": null
+          },
+          "jamGrade": "A",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits"
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "watching the little monitor-headed runner snatch floating coins with instant jump snap while scanlines curve across the sky feels straight out of an old arcade cabinet"
+            },
+            {
+              "kind": "design-spark",
+              "detail": "putting the entire 34-game history matrix right on the title card gives an instant urge to unlock every single decade on the board"
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        },
+        {
+          "slug": "crumb-thief",
+          "title": "Crumb Thief",
+          "url": "https://crumb-thief.zavrenn.workers.dev/",
+          "patioUrl": "https://patio.sh/w/crumb-thief",
+          "worldType": "unknown",
+          "creatorX": "zavrenn",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": null,
+            "threadsPostUrl": null,
+            "otherPostUrl": null
+          },
+          "jamGrade": "A",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth."
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
+            },
+            {
+              "kind": "design-spark",
+              "detail": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
+            }
+          ],
+          "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene."
+        },
+        {
+          "slug": "zangeki-tofu",
+          "title": "Zangeki Tofu",
+          "url": "https://zangeki-tofu.kumao.app/",
+          "patioUrl": "https://patio.sh/w/zangeki-tofu",
+          "worldType": "unknown",
+          "creatorX": "kumao_kaihatsu",
+          "creatorThreads": null,
+          "originalPosts": {
+            "xPostUrl": "https://x.com/Kumao_Kaihatsu/status/2134263092511183245",
+            "threadsPostUrl": null,
+            "otherPostUrl": null
+          },
+          "jamGrade": "A",
+          "prestigeTier": null,
+          "btRating": null,
+          "score5": null,
+          "playtestHighlights": [
+            {
+              "kind": "micro-craft-catch",
+              "detail": "that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface"
+            },
+            {
+              "kind": "playable-moment",
+              "detail": "watching the integrity tick down to 92% right as a sheared corner tumbles off the counter gives the slide real stakes"
+            },
+            {
+              "kind": "design-spark",
+              "detail": "a single pat of melting butter or a green onion slice desperately clinging to the tofu block on the way down would be hilarious"
+            }
+          ],
+          "verifiedGameElevatingBug": null
+        }
+      ],
+      "xSelfReplyThread": [
+        {
+          "replyIndex": 1,
+          "slug": "times-table",
+          "text": "1/3 Times Table by @emollick (Patio Grade A) — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits Play: https://patio.sh/w/times-table",
+          "patioUrl": "https://patio.sh/w/times-table",
+          "directUrl": "https://play-times-table.netlify.app/",
+          "creatorXPostUrl": "https://x.com/emollick/status/2135099327836024869"
+        },
+        {
+          "replyIndex": 2,
+          "slug": "crumb-thief",
+          "text": "2/3 Crumb Thief by @zavrenn (Patio Grade A) — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth. Play: https://patio.sh/w/crumb-thief",
+          "patioUrl": "https://patio.sh/w/crumb-thief",
+          "directUrl": "https://crumb-thief.zavrenn.workers.dev/",
+          "creatorXPostUrl": null
+        },
+        {
+          "replyIndex": 3,
+          "slug": "zangeki-tofu",
+          "text": "3/3 Zangeki Tofu by @kumao_kaihatsu (Patio Grade A) — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface Play: https://patio.sh/w/zangeki-tofu",
+          "patioUrl": "https://patio.sh/w/zangeki-tofu",
+          "directUrl": "https://zangeki-tofu.kumao.app/",
+          "creatorXPostUrl": "https://x.com/Kumao_Kaihatsu/status/2134263092511183245"
+        }
+      ],
+      "youtubeMetadata": {
+        "shortsTitle": "3 insane 3D browser worlds you can play right now — Times Table & more | Patio Daily Dose #1",
+        "longTitle": "Patio Daily Dose #1: 3 Playable 3D Web Worlds (Times Table, Crumb Thief, Zangeki Tofu)",
+        "chapters": [
+          "00:00 Times Table (@emollick)",
+          "00:09 Crumb Thief (@zavrenn)",
+          "00:18 Zangeki Tofu (@kumao_kaihatsu)"
+        ],
+        "description": "Every world in Patio Daily Dose #1 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 3 worlds:\n1. Times Table by @emollick [Grade A]: https://patio.sh/w/times-table — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits\n2. Crumb Thief by @zavrenn [Grade A]: https://patio.sh/w/crumb-thief — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.\n3. Zangeki Tofu by @kumao_kaihatsu [Grade A]: https://patio.sh/w/zangeki-tofu — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface\n\nChapters:\n00:00 Times Table (@emollick)\n00:09 Crumb Thief (@zavrenn)\n00:18 Zangeki Tofu (@kumao_kaihatsu)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+        "tags": [
+          "threejs",
+          "webgl",
+          "webgpu",
+          "browser games",
+          "3d web",
+          "indie games",
+          "patio",
+          "daily dose"
+        ]
+      }
     }
   ],
   "arenaLeaderboard": [

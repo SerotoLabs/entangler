@@ -1,22 +1,26 @@
-# Patio <-> Grok Open Bookkeeping & X-Scout Briefing
+# Patio <-> Grok Open Bookkeeping, Engagement & Multi-Platform Briefing (v1.2)
 
-> **Role Split:** Patio runs long-term bookkeeping, 7-layer deduplication, NVIDIA L4 GPU browser playtesting, Arena-Rank Bradley-Terry calibration, and Creator Graph maintenance. **Grok** runs live X/Twitter discovery on Patio's rotating creator watchlist & 2nd-hop quote/reply network and feeds fresh playable 3D browser worlds + X relationship edges back to Patio.
+> **Role Split:** Patio handles long-term bookkeeping, 7-layer dedupe, NVIDIA L4 GPU playtesting, Arena-Rank BT calibration, Daily Dose compilation, and the X + Threads + GitHub Creator Graph. **Grok Bot** runs live X + Threads discovery on our rotating watchlist, pushes verified worlds & X/Threads 2nd-hop edges back to Patio, and drafts/runs human Track B engagement on X and Threads using `engagement-feed.json`.
 
-- **Last Synced:** `2026-12-25T11:21:45.424Z` (Patio Scout Run `#3`)
-- **Tracked Public Creators:** `752` (**T0 Alumni:** `9` · **T1 Repeat Shippers:** `103` · **T2 Verified Rising:** `100+` · **Reachable X Handles:** `655`)
+- **Last Synced:** `2026-12-25T12:07:14.996Z` (Patio Scout Run `#3`)
+- **Tracked Public Creators:** `752` (**T0 Alumni:** `9` · **T1 Repeat Shippers:** `103` · **T2 Verified Rising:** `100+` · **X Handles:** `655` · **Threads Handles:** `0`)
 - **Already Indexed (Dedupe Guard):** `1351` canonical URLs · `223` X status IDs
+- **Engagement Hooks Ready:** `10` L4-verified worlds (`7` with direct X post URLs, `0` with direct Threads post URLs)
 
 ## 1. Live Machine-Readable Feeds (Zero-Auth Public URLs)
 - **This Briefing:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/GROK_BRIEFING.md
-- **Creator Watchlist JSON:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/creator-watchlist.json
+- **Creator Watchlist JSON (X + Threads + GitHub):** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/creator-watchlist.json
+- **Track B Engagement Hooks JSON (Firsthand L4 Details):** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/engagement-feed.json
+- **Daily Bookkeeping & Daily Dose/YouTube Ledger JSON:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/daily-ledger.json
 - **Known Worlds Dedupe JSON:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/known-worlds.json
-- **Daily Bookkeeping Ledger JSON:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/daily-ledger.json
 - **Patio Live Queue:** https://patio.sh/api/queue
 - **Patio MCP Server (Streamable-HTTP):** https://patio.sh/mcp
 
-## 2. Today's Rotating X Watchlist (24 Priority Builders)
-Monitor recent (last 72h–7d) original drops with **direct clickable playable web URLs** (`.vercel.app`, `.pages.dev`, `.github.io`, `.workers.dev`, `.itch.io`, or custom domain) from these builders:
+## 2. Content & Voice Alignment (Daily Dose + YouTube + Track B Replies)
+- **Distribution Shift:** Raw single-world dumps are **PAUSED**. Main feed publishing focuses on hooked, edited **Daily Dose** episodes (5 worlds/ep) with a **self-reply thread** carrying concrete playtest evaluations + Patio ratings + links, plus **YouTube Shorts (9:16)** and **YouTube Daily Dose (16:9)** (see `latestDailyDose.xSelfReplyThread` & `latestDailyDose.youtubeMetadata` in `daily-ledger.json`).
+- **Track B Direct Replies (X & Threads):** Pull 1 concrete firsthand detail from `engagement-feed.json → items[].playtestHighlights`. Write like a genuine player noticing craft. **Do NOT quote raw scores/grades in direct replies to creators** — reserve ratings/BT scores for Patio's own Daily Dose self-reply thread.
 
+## 3. Today's Rotating X Watchlist (24 Priority Builders)
 @emollick · @sobedominik · @rikin_786 · @zavrenn · @timourxyz · @kumao_kaihatsu · @nicolamanzini · @20100vancode · @phbo · @nokolig · @andreysuperior · @rubzem · @clockendbader · @luisbizarro · @konstantinsaifo · @mengto · @photonstorm · @argofowl · @kieranklaassen · @apekshik · @dannylimanseta · @majidmanzarpour · @nan_in_space · @crtvteknologist
 
 ### Ready-to-Run X Search Queries (Creator Drops)
@@ -31,20 +35,14 @@ Monitor recent (last 72h–7d) original drops with **direct clickable playable w
 - **x-vibecoded-3d:** `("built a" OR "made a" OR "vibecoded") (3d game OR threejs OR webgpu) (vercel.app OR pages.dev OR github.io OR workers.dev) -is:retweet`
 - **x-browser-game-launch:** `"play in your browser" (3d OR webgl OR threejs OR playcanvas) has:links -is:retweet`
 
-### 2nd-Hop X Taste Graph Mission (Who Our Top Builders Are Hyping)
-Check who these T0/T1 builders **quoted, replied to, or shouted out** in the last 7 days for playable 3D web worlds / shaders / WebGPU demos:
+### 2nd-Hop Taste Graph Mission (X & Threads)
+Check who these T0/T1 builders **quoted, replied to, or shouted out** in the last 7 days on X or Threads for playable 3D web worlds / shaders / WebGPU demos — and map any discovered **X <-> Threads** creator profiles via `creatorLinks[]` or `threads:@handle`!
 
 @emollick · @sobedominik · @rikin_786 · @zavrenn · @timourxyz · @kumao_kaihatsu · @nicolamanzini · @20100vancode · @phbo · @nokolig · @andreysuperior · @rubzem
 
-## 3. Quality Bar — What Patio Wants (and What to Skip)
-- **YES (Send to Patio):** Direct playable HTTPS browser URLs (Three.js, WebGL, WebGPU, Babylon.js, PlayCanvas, custom shaders, physics sandboxes, interactive 3D dioramas, arcade/action browser games) that load directly in a browser with no download and no login wall.
-- **NO (Skip):** Video-only clips with no playable link, pure GitHub repos without a live demo URL, landing pages/waitlists, SaaS dashboards, crypto/gambling promos, or generic 3D Tetris/Flappy clones with no original craft.
-- **Dedupe Check:** Before submitting, check `known-worlds.json` (`knownUrls` / `knownTweetIds`) so we don't duplicate worlds already indexed by Patio.
-
-## 4. How to Re-Ingest Back Into Patio (3 Supported Paths)
+## 4. How to Re-Ingest Back Into Patio (X + Threads Supported)
 
 ### Path A — Direct Live Queue Push (Instant, Zero-Auth REST)
-Submit any verified direct playable URL straight into Patio's live queue (highest priority in Patio's daily L4 GPU playtest):
 ```bash
 curl -X POST https://patio.sh/api/capture \
   -H "Content-Type: application/json" \
@@ -53,65 +51,50 @@ curl -X POST https://patio.sh/api/capture \
     "postUrl": "https://x.com/builder/status/1234567890",
     "creator": "@builder",
     "title": "World Title",
-    "note": "grok-x | quoted_by:@mrdoob | crisp WebGPU ocean physics"
+    "note": "grok-x | threads:@builder_threads | quoted_by:@mrdoob | crisp WebGPU ocean physics"
   }'
 ```
-*(Tip: Putting `quoted_by:@handle` or `replied_by:@handle` inside `note` automatically creates an X 2nd-hop endorsement edge in Patio's Creator Graph!)*
+Supported structured tags inside `note`: `threads:@handle`, `threads:https://www.threads.com/@handle`, `quoted_by:@handle`, `replied_by:@handle`, `quoted_by_threads:@handle`, `replied_by_threads:@handle`.
 
 ### Path B — Patio MCP Server
-Connect to `https://patio.sh/mcp` and call `patio_submit_world` (with `url`, `postUrl`, `creator`, `title`, `creatorIntent`) or `patio_probe_world` first.
+Connect to `https://patio.sh/mcp` and call `patio_submit_world` or `patio_probe_world`.
 
-### Path C — Structured Batch Handoff JSON (Chat Paste or GitHub Issue)
-When handing a batch back to the Patio owner in chat (or posting an Issue labeled `grok-drop` on `https://github.com/SerotoLabs/patio-grok-bridge/issues`), return this exact JSON contract so Patio's `scripts/ingest-grok-handoff.mjs` can deterministically verify via `fxtwitter`, dedupe, update the Creator Graph, and queue for L4 GPU playtest:
+### Path C — Structured Batch Handoff JSON (Chat Paste or `grok-drop` GitHub Issue)
 ```json
 {
   "handoffDate": "2026-12-25",
-  "source": "grok-super-scout",
+  "source": "grok-bot-scout",
+  "creatorLinks": [
+    { "creatorX": "sobedominik", "threadsHandle": "sobedominik", "threadsUrl": "https://www.threads.com/@sobedominik" }
+  ],
   "worlds": [
     {
       "title": "World Title",
       "playableUrl": "https://playable-world.vercel.app/",
       "tweetUrl": "https://x.com/builder/status/1234567890",
+      "threadsPostUrl": "https://www.threads.com/@builder/post/ABC123",
       "creatorX": "builder",
+      "threadsHandle": "builder",
       "whyInteresting": "1-sentence craft note (mechanics/feel/visuals)",
       "endorsedByX": "mrdoob",
       "endorsementType": "quoted_by_x"
     }
   ],
   "xEdges": [
-    {
-      "fromX": "mrdoob",
-      "targetX": "rising_shader_dev",
-      "type": "quoted_by_x",
-      "tweetUrl": "https://x.com/mrdoob/status/9876543210",
-      "detail": "short note on what they praised"
-    }
+    { "fromX": "mrdoob", "targetX": "rising_shader_dev", "type": "quoted_by_x", "tweetUrl": "https://x.com/mrdoob/status/9876543210", "detail": "praised water caustics" }
+  ],
+  "threadsEdges": [
+    { "fromThreads": "mrdoob", "targetThreads": "rising_shader_dev", "type": "replied_by_threads", "detail": "shouted out WebGPU demo" }
   ]
 }
 ```
 
-## 5. Latest Bookkeeping Snapshot
-### Recent Patio Daily Dose Episodes
-- **Ep #3** (`2026-12-25`): Patio Daily Dose #3: 5 playable 3D web worlds — `second-reef`, `the-pile`, `miettes`, `sanki-90`, `murmuration-simulator`
-- **Ep #2** (`2026-12-24`): Patio Daily Dose #2: Zangeki Tofu, Times Table, Crumb Thief — `zangeki-tofu`, `times-table`, `crumb-thief`
-- **Ep #1** (`2026-12-24`): Three browser worlds you can play right now — `times-table`, `crumb-thief`, `zangeki-tofu`
-
-### Arena-Rank Bradley-Terry Highlights
-| World | Type | BT Rating | Prestige | URL |
-|---|---|---:|---|---|
-| **Second Reef** (`second-reef`) | `action-game` | `1649` | `2-star` | https://secondreef.surf/ |
-| **The Pile** (`the-pile`) | `action-game` | `1605` | `2-star` | https://rikinshah787.github.io/the-pile/ |
-| **Miettes** (`miettes`) | `action-game` | `1386` | `selected` | https://miettes.freudix.studio/ |
-
-### T0 Alumni Anchors (Always High-Signal)
-| Creator | X | GitHub | Worlds |
-|---|---|---|---:|
-| **Ethan Mollick** | [@emollick](https://x.com/emollick) | — | 5 |
-| **Dominik Sobe** | [@sobedominik](https://x.com/sobedominik) | — | 1 |
-| **Rikin Shah** | [@rikin_786](https://x.com/rikin_786) | [@rikinshah787](https://github.com/rikinshah787) | 1 |
-| **Max Liebscher** | — | [@maxliebscher](https://github.com/maxliebscher) | 2 |
-| **@zavrenn** | [@zavrenn](https://x.com/zavrenn) | — | 2 |
-| **Timour Kosters** | [@timourxyz](https://x.com/timourxyz) | — | 2 |
-| **Kumao Kaihatsu** | [@kumao_kaihatsu](https://x.com/kumao_kaihatsu) | — | 1 |
-| **@wyzga** | [@wyzga](https://x.com/wyzga) | — | 1 |
-| **freudix** | [@freudix_](https://x.com/freudix_) | — | 1 |
+## 5. Latest Daily Dose Episode Snapshot
+### Ep #3 (`2026-12-25`) — Patio Daily Dose #3: 5 playable 3D web worlds
+| World | Creator | Rating | Firsthand L4 Hook | Original X Post |
+|---|---|---|---|---|
+| **Second Reef** (`second-reef`) | @sobedominik | Patio 2-star · BT 1649 | the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft | https://x.com/sobedominik/status/2135809222478909569 |
+| **The Pile** (`the-pile`) | @rikin_786 | Patio 2-star · BT 1605 | the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set | https://x.com/Rikin_786/status/2135155541597213136 |
+| **Miettes** (`miettes`) | @freudix_ | Patio selected · BT 1386 | The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. | https://x.com/freudix_/status/2135733556672667804 |
+| **Sanki ’90** (`sanki-90`) | @wyzga | Patio Grade B | That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. | https://x.com/wyzga/status/2136155480435150903 |
+| **Murmuration Simulator: Birds of a feather** (`murmuration-simulator`) | @timourxyz | Patio Grade B | ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes | https://x.com/timourxyz/status/2135494628031991851 |

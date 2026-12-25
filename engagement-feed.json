@@ -1,0 +1,604 @@
+{
+  "version": "1.0-patio-engagement-feed",
+  "updatedAt": "2026-12-25T12:07:14.996Z",
+  "policy": {
+    "directReplyToCreator": "Track B human voice only (X & Threads). Lead with ONE concrete firsthand visual/gameplay detail from playtestHighlights. Never quote raw numeric scores, grades, or Arena-Rank Elo directly at creators.",
+    "dailyDoseSelfReplyThread": "Concrete playtest evaluation, Arena-Rank prestige tier / BT rating, and direct playable URLs belong in Patio's own Daily Dose self-reply thread and YouTube descriptions."
+  },
+  "counts": {
+    "totalItems": 10,
+    "withDirectXPost": 7,
+    "withDirectThreadsPost": 0,
+    "withCreatorThreadsHandle": 0
+  },
+  "items": [
+    {
+      "slug": "second-reef",
+      "title": "Second Reef",
+      "url": "https://secondreef.surf/",
+      "patioUrl": "https://patio.sh/w/second-reef",
+      "worldType": "action-game",
+      "episodeNumber": 3,
+      "episodeDate": "2026-12-25",
+      "creator": {
+        "name": "Dominik Sobe",
+        "xHandle": "sobedominik",
+        "xProfileUrl": "https://x.com/sobedominik",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": "https://x.com/sobedominik/status/2135809222478909569",
+        "threadsPostUrl": null,
+        "otherPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft"
+        },
+        {
+          "kind": "playable-moment",
+          "detail": "dipping a hand into the turquoise water to steer while paddling over shallow reef caustics feels so peaceful"
+        },
+        {
+          "kind": "design-spark",
+          "detail": "having Gaz check in over the radio while paddling out gives the whole lesson sequence a chill surf camp feel"
+        }
+      ],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft",
+        "alternateReplyAngles": [
+          {
+            "kind": "playable-moment",
+            "text": "dipping a hand into the turquoise water to steer while paddling over shallow reef caustics feels so peaceful"
+          },
+          {
+            "kind": "design-spark",
+            "text": "having Gaz check in over the radio while paddling out gives the whole lesson sequence a chill surf camp feel"
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "S",
+        "prestigeTier": "2-star",
+        "btRating": 1649,
+        "score5": 4.53,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "the-pile",
+      "title": "The Pile",
+      "url": "https://rikinshah787.github.io/the-pile/",
+      "patioUrl": "https://patio.sh/w/the-pile",
+      "worldType": "action-game",
+      "episodeNumber": 3,
+      "episodeDate": "2026-12-25",
+      "creator": {
+        "name": "Rikin Shah",
+        "xHandle": "rikin_786",
+        "xProfileUrl": "https://x.com/rikin_786",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": "rikinshah787"
+      },
+      "originalPosts": {
+        "xPostUrl": "https://x.com/Rikin_786/status/2135155541597213136",
+        "threadsPostUrl": null,
+        "otherPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set"
+        },
+        {
+          "kind": "design-spark",
+          "detail": "the clay tower in the main menu covered in frozen fallen climbers gives the climb mode immediate personality before even hitting play"
+        },
+        {
+          "kind": "playable-moment",
+          "detail": "running laps around the countdown podium while waiting for eleven bots to fill in turns a basic lobby into an impromptu playground"
+        }
+      ],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set",
+        "alternateReplyAngles": [
+          {
+            "kind": "design-spark",
+            "text": "the clay tower in the main menu covered in frozen fallen climbers gives the climb mode immediate personality before even hitting play"
+          },
+          {
+            "kind": "playable-moment",
+            "text": "running laps around the countdown podium while waiting for eleven bots to fill in turns a basic lobby into an impromptu playground"
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "A",
+        "prestigeTier": "2-star",
+        "btRating": 1605,
+        "score5": 4.03,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "miettes",
+      "title": "Miettes",
+      "url": "https://miettes.freudix.studio/",
+      "patioUrl": "https://patio.sh/w/miettes",
+      "worldType": "action-game",
+      "episodeNumber": 3,
+      "episodeDate": "2026-12-25",
+      "creator": {
+        "name": "freudix",
+        "xHandle": "freudix_",
+        "xProfileUrl": "https://x.com/freudix_",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": "https://x.com/freudix_/status/2135733556672667804",
+        "threadsPostUrl": null,
+        "otherPostUrl": "https://x.com/freudix_/status/2135733556672667804"
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start."
+        },
+        {
+          "kind": "design-spark",
+          "detail": "Car names scribbled across yellow masking tape gives the whole garage menu that weekend hobbyist model-kit feel."
+        },
+        {
+          "kind": "playable-moment",
+          "detail": "Seeing that die-cast red hatchback parked on a gingham picnic blanket makes tabletop micro racing feel instantly inviting."
+        }
+      ],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.",
+        "alternateReplyAngles": [
+          {
+            "kind": "design-spark",
+            "text": "Car names scribbled across yellow masking tape gives the whole garage menu that weekend hobbyist model-kit feel."
+          },
+          {
+            "kind": "playable-moment",
+            "text": "Seeing that die-cast red hatchback parked on a gingham picnic blanket makes tabletop micro racing feel instantly inviting."
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "A",
+        "prestigeTier": "selected",
+        "btRating": 1386,
+        "score5": 3.79,
+        "mobileSocialReady": true,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "sanki-90",
+      "title": "Sanki ’90",
+      "url": "https://web.wyzga.com/sanki90/",
+      "patioUrl": "https://patio.sh/w/sanki-90",
+      "worldType": "unknown",
+      "episodeNumber": 3,
+      "episodeDate": "2026-12-25",
+      "creator": {
+        "name": "@wyzga",
+        "xHandle": "wyzga",
+        "xProfileUrl": "https://x.com/wyzga",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": "https://x.com/wyzga/status/2136155480435150903",
+        "threadsPostUrl": null,
+        "otherPostUrl": "https://x.com/wyzga/status/2136155480435150903"
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth."
+        },
+        {
+          "kind": "design-spark",
+          "detail": "Adding a dedicated snow angel key next to the belly ride controls shows unmatched dedication to true winter sledding culture."
+        },
+        {
+          "kind": "game-elevating-fix",
+          "detail": "A circular black shader void with red fringing clips right through the snow mound on certain WebGL setups, hiding the slope."
+        }
+      ],
+      "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop.",
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.",
+        "alternateReplyAngles": [
+          {
+            "kind": "design-spark",
+            "text": "Adding a dedicated snow angel key next to the belly ride controls shows unmatched dedication to true winter sledding culture."
+          },
+          {
+            "kind": "game-elevating-fix",
+            "text": "A circular black shader void with red fringing clips right through the snow mound on certain WebGL setups, hiding the slope."
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "B",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": null,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "murmuration-simulator",
+      "title": "Murmuration Simulator: Birds of a feather",
+      "url": "https://www.timourkosters.com/explorations/murmuration-simulator",
+      "patioUrl": "https://patio.sh/w/murmuration-simulator",
+      "worldType": "unknown",
+      "episodeNumber": 3,
+      "episodeDate": "2026-12-25",
+      "creator": {
+        "name": "Timour Kosters",
+        "xHandle": "timourxyz",
+        "xProfileUrl": "https://x.com/timourxyz",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": "https://x.com/timourxyz/status/2135494628031991851",
+        "threadsPostUrl": null,
+        "otherPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes"
+        },
+        {
+          "kind": "design-spark",
+          "detail": "dropping straight into flight with the coherence ring fading in around your bird would let people feel the flock before reading about it"
+        }
+      ],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes",
+        "alternateReplyAngles": [
+          {
+            "kind": "design-spark",
+            "text": "dropping straight into flight with the coherence ring fading in around your bird would let people feel the flock before reading about it"
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "B",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": null,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "zangeki-tofu",
+      "title": "Zangeki Tofu",
+      "url": "https://zangeki-tofu.kumao.app/",
+      "patioUrl": "https://patio.sh/w/zangeki-tofu",
+      "worldType": "unknown",
+      "episodeNumber": 2,
+      "episodeDate": "2026-12-24",
+      "creator": {
+        "name": "Kumao Kaihatsu",
+        "xHandle": "kumao_kaihatsu",
+        "xProfileUrl": "https://x.com/kumao_kaihatsu",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": "https://x.com/Kumao_Kaihatsu/status/2134263092511183245",
+        "threadsPostUrl": null,
+        "otherPostUrl": null
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface"
+        },
+        {
+          "kind": "playable-moment",
+          "detail": "watching the integrity tick down to 92% right as a sheared corner tumbles off the counter gives the slide real stakes"
+        },
+        {
+          "kind": "design-spark",
+          "detail": "a single pat of melting butter or a green onion slice desperately clinging to the tofu block on the way down would be hilarious"
+        }
+      ],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface",
+        "alternateReplyAngles": [
+          {
+            "kind": "playable-moment",
+            "text": "watching the integrity tick down to 92% right as a sheared corner tumbles off the counter gives the slide real stakes"
+          },
+          {
+            "kind": "design-spark",
+            "text": "a single pat of melting butter or a green onion slice desperately clinging to the tofu block on the way down would be hilarious"
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "A",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": null,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "crumb-thief",
+      "title": "Crumb Thief",
+      "url": "https://crumb-thief.zavrenn.workers.dev/",
+      "patioUrl": "https://patio.sh/w/crumb-thief",
+      "worldType": "unknown",
+      "episodeNumber": 2,
+      "episodeDate": "2026-12-24",
+      "creator": {
+        "name": "@zavrenn",
+        "xHandle": "zavrenn",
+        "xProfileUrl": "https://x.com/zavrenn",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": null,
+        "threadsPostUrl": null,
+        "otherPostUrl": null
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth."
+        },
+        {
+          "kind": "playable-moment",
+          "detail": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
+        },
+        {
+          "kind": "design-spark",
+          "detail": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
+        }
+      ],
+      "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene.",
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.",
+        "alternateReplyAngles": [
+          {
+            "kind": "playable-moment",
+            "text": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
+          },
+          {
+            "kind": "design-spark",
+            "text": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "A",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": null,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "times-table",
+      "title": "Times Table",
+      "url": "https://play-times-table.netlify.app/",
+      "patioUrl": "https://patio.sh/w/times-table",
+      "worldType": "unknown",
+      "episodeNumber": 2,
+      "episodeDate": "2026-12-24",
+      "creator": {
+        "name": "Ethan Mollick",
+        "xHandle": "emollick",
+        "xProfileUrl": "https://x.com/emollick",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": "https://x.com/emollick/status/2135099327836024869",
+        "threadsPostUrl": null,
+        "otherPostUrl": null
+      },
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits"
+        },
+        {
+          "kind": "playable-moment",
+          "detail": "watching the little monitor-headed runner snatch floating coins with instant jump snap while scanlines curve across the sky feels straight out of an old arcade cabinet"
+        },
+        {
+          "kind": "design-spark",
+          "detail": "putting the entire 34-game history matrix right on the title card gives an instant urge to unlock every single decade on the board"
+        }
+      ],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": "the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits",
+        "alternateReplyAngles": [
+          {
+            "kind": "playable-moment",
+            "text": "watching the little monitor-headed runner snatch floating coins with instant jump snap while scanlines curve across the sky feels straight out of an old arcade cabinet"
+          },
+          {
+            "kind": "design-spark",
+            "text": "putting the entire 34-game history matrix right on the title card gives an instant urge to unlock every single decade on the board"
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "A",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": null,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "konstruktjs",
+      "title": "konstruktjs",
+      "url": "https://maxliebscher.github.io/KonstruktJS/",
+      "patioUrl": "https://patio.sh/w/konstruktjs",
+      "worldType": "unknown",
+      "episodeNumber": null,
+      "episodeDate": "2026-12-24",
+      "creator": {
+        "name": "Max Liebscher",
+        "xHandle": null,
+        "xProfileUrl": null,
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": "maxliebscher"
+      },
+      "originalPosts": {
+        "xPostUrl": null,
+        "threadsPostUrl": null,
+        "otherPostUrl": "https://github.com/maxliebscher/KonstruktJS"
+      },
+      "playtestHighlights": [],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": null,
+        "alternateReplyAngles": [],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "A",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": 3.67,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "instar",
+      "title": "instar",
+      "url": "https://samg-coder.github.io/instar/",
+      "patioUrl": "https://patio.sh/w/instar",
+      "worldType": "interactive-toy",
+      "episodeNumber": null,
+      "episodeDate": "2026-12-25",
+      "creator": {
+        "name": "SamGCoder",
+        "xHandle": "samgcoder",
+        "xProfileUrl": "https://x.com/samgcoder",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": "samg-coder"
+      },
+      "originalPosts": {
+        "xPostUrl": null,
+        "threadsPostUrl": null,
+        "otherPostUrl": "https://github.com/SamG-Coder/instar"
+      },
+      "playtestHighlights": [],
+      "verifiedGameElevatingBug": null,
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "primaryReplyAngle": null,
+        "alternateReplyAngles": [],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "jamGrade": "B",
+        "prestigeTier": null,
+        "btRating": null,
+        "score5": 3.5,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    }
+  ]
+}
