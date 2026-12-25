@@ -13,4 +13,4 @@ Public, auto-synced bookkeeping feed and re-ingest contract between **[Patio](ht
 - **MCP Server:** `https://patio.sh/mcp`
 - **Batch Drop Issues:** Open an issue with label `grok-drop` using the JSON schema in `GROK_BRIEFING.md`.
 
-_Last updated: `2026-12-25T11:20:37.009Z`_
+_Last updated: `2026-12-25T11:21:45.424Z`_

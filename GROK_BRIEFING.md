@@ -2,9 +2,9 @@
 
 > **Role Split:** Patio runs long-term bookkeeping, 7-layer deduplication, NVIDIA L4 GPU browser playtesting, Arena-Rank Bradley-Terry calibration, and Creator Graph maintenance. **Grok** runs live X/Twitter discovery on Patio's rotating creator watchlist & 2nd-hop quote/reply network and feeds fresh playable 3D browser worlds + X relationship edges back to Patio.
 
-- **Last Synced:** `2026-12-25T11:20:37.009Z` (Patio Scout Run `#3`)
+- **Last Synced:** `2026-12-25T11:21:45.424Z` (Patio Scout Run `#3`)
 - **Tracked Public Creators:** `752` (**T0 Alumni:** `9` · **T1 Repeat Shippers:** `103` · **T2 Verified Rising:** `100+` · **Reachable X Handles:** `655`)
-- **Already Indexed (Dedupe Guard):** `1282` canonical URLs · `189` X status IDs
+- **Already Indexed (Dedupe Guard):** `1351` canonical URLs · `223` X status IDs
 
 ## 1. Live Machine-Readable Feeds (Zero-Auth Public URLs)
 - **This Briefing:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/GROK_BRIEFING.md
