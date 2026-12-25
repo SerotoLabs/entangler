@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Patio Daily Dose — Slanted Whirl Subdivision WebGL2 Renderer</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #060911;
+      width: 100%;
+      height: 100%;
+    }
+    #gl, #hud, #out {
+      position: fixed;
+      inset: 0;
+      display: block;
+    }
+    #gl, #hud {
+      visibility: hidden;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <canvas id="hud"></canvas>
+  <canvas id="out"></canvas>
+  <script>
+    const VERT_SRC = `#version 300 es
+      in vec2 aPos;
+      out vec2 vUv;
+      void main() {
+        vUv = aPos * 0.5 + 0.5;
+        gl_Position = vec4(aPos, 0.0, 1.0);
+      }
+    `;
+
+    let gl = null;
+    let prog = null;
+    let uniforms = {};
+    let textures = [];
+    let worldAspects = new Float32Array(8).fill(16 / 9);
+    let outW = 1080;
+    let outH = 1920;
+    let hudCtx = null;
+    let outCtx = null;
+    let glCanvas = null;
+    let hudCanvas = null;
+    let outCanvas = null;
+
+    function compileShader(type, src) {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src);
+      gl.compileShader(sh);
+      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+        const log = gl.getShaderInfoLog(sh);
+        throw new Error(`Shader compile error: ${log}`);
+      }
+      return sh;
+    }
+
+    window.initRenderer = async function initRenderer({ width, height, fragSrc, worldCount, aspects }) {
+      outW = width;
+      outH = height;
+      glCanvas = document.getElementById("gl");
+      hudCanvas = document.getElementById("hud");
+      outCanvas = document.getElementById("out");
+
+      for (const c of [glCanvas, hudCanvas, outCanvas]) {
+        c.width = width;
+        c.height = height;
+        c.style.width = `${width}px`;
+        c.style.height = `${height}px`;
+      }
+
+      gl = glCanvas.getContext("webgl2", {
+        alpha: false,
+        antialias: true,
+        depth: false,
+        stencil: false,
+        preserveDrawingBuffer: true,
+        powerPreference: "high-performance",
+      });
+      if (!gl) throw new Error("WebGL2 context unavailable");
+
+      const vs = compileShader(gl.VERTEX_SHADER, VERT_SRC);
+      const fs = compileShader(gl.FRAGMENT_SHADER, fragSrc);
+      prog = gl.createProgram();
+      gl.attachShader(prog, vs);
+      gl.attachShader(prog, fs);
+      gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+        throw new Error(`Program link error: ${gl.getProgramInfoLog(prog)}`);
+      }
+      gl.useProgram(prog);
+
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+      const loc = gl.getAttribLocation(prog, "aPos");
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+      const uNames = [
+        "uRes", "uTime", "uWorldCount", "uCamPos", "uCamZoom", "uCamAngle",
+        "uWhirlTwist", "uFullscreenBlend", "uActiveWorld", "uActiveTileSize",
+        "uLogoMorph", "uLogoFade", "uLogoScale", "uLogoCenter", "uWorldAspects",
+      ];
+      for (const n of uNames) uniforms[n] = gl.getUniformLocation(prog, n);
+      for (let i = 0; i < 8; i++) {
+        uniforms[`uWorld${i}`] = gl.getUniformLocation(prog, `uWorld${i}`);
+      }
+
+      // Create 8 WebGL textures initialized with 1x1 Patio obsidian #060911
+      textures = [];
+      const blank = new Uint8Array([6, 9, 17, 255]);
+      for (let i = 0; i < 8; i++) {
+        const tex = gl.createTexture();
+        gl.activeTexture(gl.TEXTURE0 + i);
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, blank);
+        gl.uniform1i(uniforms[`uWorld${i}`], i);
+        textures.push(tex);
+      }
+
+      if (Array.isArray(aspects)) {
+        for (let i = 0; i < Math.min(8, aspects.length); i++) {
+          worldAspects[i] = Number(aspects[i]) || (width / height);
+        }
+      }
+
+      gl.viewport(0, 0, width, height);
+      gl.uniform2f(uniforms.uRes, width, height);
+      gl.uniform1i(uniforms.uWorldCount, Math.max(1, Math.min(8, worldCount || 1)));
+      gl.uniform1fv(uniforms.uWorldAspects, worldAspects);
+
+      hudCtx = hudCanvas.getContext("2d");
+      outCtx = outCanvas.getContext("2d", { alpha: false });
+      return { ok: true, renderer: gl.getParameter(gl.RENDERER) };
+    };
+
+    const bitmapCache = new Map();
+
+    async function loadBitmap(url) {
+      if (bitmapCache.has(url)) return bitmapCache.get(url);
+      const resp = await fetch(url);
+      if (!resp.ok) return null;
+      const blob = await resp.blob();
+      const bmp = await createImageBitmap(blob);
+      // Keep tiny LRU cache so memory stays flat
+      if (bitmapCache.size > 48) {
+        const firstKey = bitmapCache.keys().next().value;
+        const old = bitmapCache.get(firstKey);
+        if (old && old.close) old.close();
+        bitmapCache.delete(firstKey);
+      }
+      bitmapCache.set(url, bmp);
+      return bmp;
+    }
+
+    function roundRectPath(ctx, x, y, w, h, r) {
+      const rr = Math.min(r, w / 2, h / 2);
+      ctx.beginPath();
+      ctx.moveTo(x + rr, y);
+      ctx.arcTo(x + w, y, x + w, y + h, rr);
+      ctx.arcTo(x + w, y + h, x, y + h, rr);
+      ctx.arcTo(x, y + h, x, y, rr);
+      ctx.arcTo(x, y, x + w, y, rr);
+      ctx.closePath();
+    }
+
+    function drawHud(state) {
+      const ctx = hudCtx;
+      ctx.clearRect(0, 0, outW, outH);
+      const isVertical = outH > outW;
+      const minDim = Math.min(outW, outH);
+
+      // 1) Steady fullscreen world HUD (minimal stacked bottom Title + Author and separated patio.sh/w/<slug> pill)
+      if (state.hudAlpha > 0.01 && state.worldMeta) {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, Math.min(1, state.hudAlpha));
+        const m = state.worldMeta;
+        const padX = isVertical ? Math.round(outW * 0.06) : Math.round(outW * 0.04);
+        const safeBottom = isVertical ? Math.round(outH * 0.135) : Math.round(outH * 0.075);
+
+        // Soft bottom gradient scrim for effortless readability on bright skies/water
+        const scrimH = isVertical ? Math.round(outH * 0.28) : Math.round(outH * 0.30);
+        const grad = ctx.createLinearGradient(0, outH - scrimH, 0, outH);
+        grad.addColorStop(0, "rgba(6, 9, 17, 0.0)");
+        grad.addColorStop(0.55, "rgba(6, 9, 17, 0.42)");
+        grad.addColorStop(1, "rgba(6, 9, 17, 0.78)");
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, outH - scrimH, outW, scrimH);
+
+        const slideY = (1 - state.hudAlpha) * (isVertical ? 14 : 10);
+        const pillText = `patio.sh/w/${m.slug}`;
+        const pillFontSize = isVertical ? 26 : 19;
+        const titleFontSize = isVertical ? 52 : 36;
+        const authorFontSize = isVertical ? 30 : 21;
+
+        ctx.textBaseline = "alphabetic";
+        ctx.textAlign = "left";
+
+        // Separated patio.sh/w/<slug> pill at bottom
+        ctx.font = `600 ${pillFontSize}px "DejaVu Sans", Inter, -apple-system, BlinkMacSystemFont, sans-serif`;
+        const pillMetrics = ctx.measureText(pillText);
+        const pillPadX = isVertical ? 22 : 16;
+        const pillH = isVertical ? 50 : 38;
+        const pillW = Math.ceil(pillMetrics.width + pillPadX * 2);
+        const pillY = outH - safeBottom - pillH + slideY;
+
+        roundRectPath(ctx, padX, pillY, pillW, pillH, pillH / 2);
+        ctx.fillStyle = "rgba(6, 9, 17, 0.72)";
+        ctx.fill();
+        ctx.lineWidth = isVertical ? 1.8 : 1.3;
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.24)";
+        ctx.stroke();
+
+        ctx.fillStyle = "rgba(238, 244, 255, 0.94)";
+        ctx.fillText(pillText, padX + pillPadX, pillY + pillH * 0.68);
+
+        // Subtle world index counter pill separated to the right of URL pill
+        if (m.indexLabel) {
+          ctx.font = `600 ${Math.round(pillFontSize * 0.88)}px "DejaVu Sans", Inter, sans-serif`;
+          const cntW = Math.ceil(ctx.measureText(m.indexLabel).width + pillPadX * 1.4);
+          const cntX = padX + pillW + (isVertical ? 14 : 10);
+          roundRectPath(ctx, cntX, pillY, cntW, pillH, pillH / 2);
+          ctx.fillStyle = "rgba(255, 255, 255, 0.11)";
+          ctx.fill();
+          ctx.fillStyle = "rgba(255, 255, 255, 0.78)";
+          ctx.fillText(m.indexLabel, cntX + pillPadX * 0.7, pillY + pillH * 0.67);
+        }
+
+        // Stacked Author directly above separated pill (with clear vertical breathing room)
+        const gapAbovePill = isVertical ? 28 : 20;
+        let cursorY = pillY - gapAbovePill;
+
+        if (m.author) {
+          ctx.font = `500 ${authorFontSize}px "DejaVu Sans", Inter, -apple-system, sans-serif`;
+          ctx.fillStyle = "rgba(218, 228, 245, 0.86)";
+          ctx.shadowColor = "rgba(0, 0, 0, 0.55)";
+          ctx.shadowBlur = 12;
+          ctx.fillText(m.author, padX, cursorY);
+          cursorY -= Math.round(authorFontSize * 1.32);
+        }
+
+        // Bold World Title stacked cleanly on top
+        ctx.font = `700 ${titleFontSize}px "DejaVu Sans", Inter, -apple-system, sans-serif`;
+        ctx.fillStyle = "#ffffff";
+        ctx.shadowColor = "rgba(0, 0, 0, 0.65)";
+        ctx.shadowBlur = 18;
+        ctx.fillText(m.title, padX, cursorY);
+        ctx.restore();
+      }
+
+      // 2) Signature Ending Lockup: patio.sh + "Your own Verse Jumper" below canonical circle-grid logo
+      if (state.outroTextAlpha > 0.01) {
+        ctx.save();
+        const a = Math.max(0, Math.min(1, state.outroTextAlpha));
+        ctx.globalAlpha = a;
+        const slide = (1 - a) * (isVertical ? 22 : 16);
+
+        // Position cleanly below the GLSL circle-grid mark
+        const logoCenterY = outH * 0.5 - state.logoCenterY * minDim;
+        const logoRadiusPx = state.logoScale * minDim;
+        const wordmarkY = logoCenterY + logoRadiusPx + (isVertical ? 94 : 66) + slide;
+
+        ctx.textAlign = "center";
+        ctx.textBaseline = "alphabetic";
+        ctx.fillStyle = "#ffffff";
+        const brandSize = isVertical ? 66 : 48;
+        ctx.font = `700 ${brandSize}px "DejaVu Sans", Inter, -apple-system, sans-serif`;
+        ctx.fillText("patio.sh", outW * 0.5, wordmarkY);
+
+        const tagSize = isVertical ? 32 : 24;
+        ctx.font = `400 ${tagSize}px "DejaVu Sans", Inter, -apple-system, sans-serif`;
+        ctx.fillStyle = "rgba(210, 224, 248, 0.78)";
+        ctx.fillText("Your own Verse Jumper", outW * 0.5, wordmarkY + (isVertical ? 54 : 38));
+        ctx.restore();
+      }
+    }
+
+    window.renderFrame = async function renderFrame(state) {
+      // Upload only textures needed for this frame (1 during steady fullscreen, N during mosaic/transitions)
+      if (Array.isArray(state.frameUrls)) {
+        const uploads = state.frameUrls.map(async (u, idx) => {
+          if (!u || idx >= 8) return;
+          const bmp = await loadBitmap(u);
+          if (!bmp) return;
+          gl.activeTexture(gl.TEXTURE0 + idx);
+          gl.bindTexture(gl.TEXTURE_2D, textures[idx]);
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, bmp);
+        });
+        await Promise.all(uploads);
+      }
+
+      gl.useProgram(prog);
+      gl.uniform1f(uniforms.uTime, state.time || 0);
+      gl.uniform2f(uniforms.uCamPos, state.camX || 0, state.camY || 0);
+      gl.uniform1f(uniforms.uCamZoom, state.camZoom || 1);
+      gl.uniform1f(uniforms.uCamAngle, state.camAngle || 0);
+      gl.uniform1f(uniforms.uWhirlTwist, state.whirlTwist || 0);
+      gl.uniform1f(uniforms.uFullscreenBlend, state.fullscreenBlend || 0);
+      gl.uniform1i(uniforms.uActiveWorld, state.activeWorld || 0);
+      gl.uniform2f(uniforms.uActiveTileSize, state.tileW || 0.4, state.tileH || 0.4);
+      gl.uniform1f(uniforms.uLogoMorph, state.logoMorph || 0);
+      gl.uniform1f(uniforms.uLogoFade, state.logoFade || 0);
+      gl.uniform1f(uniforms.uLogoScale, state.logoScale || 0.145);
+      gl.uniform2f(uniforms.uLogoCenter, state.logoCenterX || 0, state.logoCenterY || 0.08);
+
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      gl.finish();
+
+      drawHud(state);
+
+      outCtx.drawImage(glCanvas, 0, 0);
+      outCtx.drawImage(hudCanvas, 0, 0);
+
+      // Return compact high-quality JPEG base64 for ultra-fast pipe into FFmpeg (zero RGBA serialization overhead)
+      const dataUrl = outCanvas.toDataURL("image/jpeg", 0.94);
+      return dataUrl.slice(dataUrl.indexOf(",") + 1);
+    };
+  </script>
+</body>
+</html>
