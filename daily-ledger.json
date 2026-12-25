@@ -1,6 +1,6 @@
 {
   "version": "1.2-patio-daily-ledger",
-  "updatedAt": "2026-12-25T12:07:14.996Z",
+  "updatedAt": "2026-12-25T12:10:00.145Z",
   "runCount": 3,
   "site": "https://patio.sh",
   "contentStrategy": {
@@ -15,16 +15,16 @@
     "scoreDisplayPolicy": "Keep raw grades/BT scores out of direct replies to creators; include concrete playtest evaluations & Patio ratings inside Daily Dose self-reply threads and YouTube descriptions."
   },
   "endpoints": {
-    "briefingMarkdown": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/GROK_BRIEFING.md",
-    "creatorWatchlistJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/creator-watchlist.json",
-    "knownWorldsJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/known-worlds.json",
-    "engagementFeedJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/engagement-feed.json",
-    "dailyLedgerJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/daily-ledger.json",
+    "briefingMarkdown": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/BRIEFING.md",
+    "creatorWatchlistJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/creator-watchlist.json",
+    "knownWorldsJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/known-worlds.json",
+    "engagementFeedJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/engagement-feed.json",
+    "dailyLedgerJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json",
     "submitWorldRest": "https://patio.sh/api/capture",
     "liveQueueRest": "https://patio.sh/api/queue",
     "mcpServer": "https://patio.sh/mcp",
     "llmsTxt": "https://patio.sh/llms.txt",
-    "grokDropIssues": "https://github.com/SerotoLabs/patio-grok-bridge/issues"
+    "dropIssues": "https://github.com/SerotoLabs/entangler/issues"
   },
   "graphStats": {
     "trackedCreatorsPublic": 752,

@@ -1,18 +1,18 @@
-# Patio <-> Grok Open Bookkeeping, Engagement & Multi-Platform Briefing (v1.2)
+# Patio Entangler — Open Bookkeeping, Engagement & Multi-Agent Briefing (v1.2)
 
-> **Role Split:** Patio handles long-term bookkeeping, 7-layer dedupe, NVIDIA L4 GPU playtesting, Arena-Rank BT calibration, Daily Dose compilation, and the X + Threads + GitHub Creator Graph. **Grok Bot** runs live X + Threads discovery on our rotating watchlist, pushes verified worlds & X/Threads 2nd-hop edges back to Patio, and drafts/runs human Track B engagement on X and Threads using `engagement-feed.json`.
+> **Role Split:** Patio handles long-term bookkeeping, 7-layer dedupe, NVIDIA L4 GPU playtesting, Arena-Rank BT calibration, Daily Dose compilation, and the X + Threads + GitHub Creator Graph. Connected external scout/engagement agents read these public feeds, run live X + Threads discovery on our rotating watchlist, push verified playable worlds & 2nd-hop social edges back to Patio, and run human Track B engagement on X and Threads using `engagement-feed.json`.
 
-- **Last Synced:** `2026-12-25T12:07:14.996Z` (Patio Scout Run `#3`)
+- **Last Synced:** `2026-12-25T12:10:00.145Z` (Patio Scout Run `#3`)
 - **Tracked Public Creators:** `752` (**T0 Alumni:** `9` · **T1 Repeat Shippers:** `103` · **T2 Verified Rising:** `100+` · **X Handles:** `655` · **Threads Handles:** `0`)
 - **Already Indexed (Dedupe Guard):** `1351` canonical URLs · `223` X status IDs
 - **Engagement Hooks Ready:** `10` L4-verified worlds (`7` with direct X post URLs, `0` with direct Threads post URLs)
 
 ## 1. Live Machine-Readable Feeds (Zero-Auth Public URLs)
-- **This Briefing:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/GROK_BRIEFING.md
-- **Creator Watchlist JSON (X + Threads + GitHub):** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/creator-watchlist.json
-- **Track B Engagement Hooks JSON (Firsthand L4 Details):** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/engagement-feed.json
-- **Daily Bookkeeping & Daily Dose/YouTube Ledger JSON:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/daily-ledger.json
-- **Known Worlds Dedupe JSON:** https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/known-worlds.json
+- **This Briefing:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/BRIEFING.md
+- **Creator Watchlist JSON (X + Threads + GitHub):** https://raw.githubusercontent.com/SerotoLabs/entangler/main/creator-watchlist.json
+- **Track B Engagement Hooks JSON (Firsthand L4 Details):** https://raw.githubusercontent.com/SerotoLabs/entangler/main/engagement-feed.json
+- **Daily Bookkeeping & Daily Dose/YouTube Ledger JSON:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json
+- **Known Worlds Dedupe JSON:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/known-worlds.json
 - **Patio Live Queue:** https://patio.sh/api/queue
 - **Patio MCP Server (Streamable-HTTP):** https://patio.sh/mcp
 
@@ -51,7 +51,7 @@ curl -X POST https://patio.sh/api/capture \
     "postUrl": "https://x.com/builder/status/1234567890",
     "creator": "@builder",
     "title": "World Title",
-    "note": "grok-x | threads:@builder_threads | quoted_by:@mrdoob | crisp WebGPU ocean physics"
+    "note": "entangler | threads:@builder_threads | quoted_by:@mrdoob | crisp WebGPU ocean physics"
   }'
 ```
 Supported structured tags inside `note`: `threads:@handle`, `threads:https://www.threads.com/@handle`, `quoted_by:@handle`, `replied_by:@handle`, `quoted_by_threads:@handle`, `replied_by_threads:@handle`.
@@ -59,11 +59,11 @@ Supported structured tags inside `note`: `threads:@handle`, `threads:https://www
 ### Path B — Patio MCP Server
 Connect to `https://patio.sh/mcp` and call `patio_submit_world` or `patio_probe_world`.
 
-### Path C — Structured Batch Handoff JSON (Chat Paste or `grok-drop` GitHub Issue)
+### Path C — Structured Batch Handoff JSON (Chat Paste or `entangler-drop` / `grok-drop` Issue)
 ```json
 {
   "handoffDate": "2026-12-25",
-  "source": "grok-bot-scout",
+  "source": "agent-scout",
   "creatorLinks": [
     { "creatorX": "sobedominik", "threadsHandle": "sobedominik", "threadsUrl": "https://www.threads.com/@sobedominik" }
   ],
