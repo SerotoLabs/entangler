@@ -1,8 +1,18 @@
 {
-  "version": "1.3-patio-daily-ledger",
-  "updatedAt": "2026-12-25T15:07:56.353Z",
+  "version": "1.4-patio-daily-ledger",
+  "updatedAt": "2026-12-25T17:22:34.949Z",
   "runCount": 3,
   "site": "https://patio.sh",
+  "dailyOpsPolicy": {
+    "dailyDoseTargetWorlds": 7,
+    "targetSegmentSecPerWorld": 3.5,
+    "targetEpisodeTotalSec": "25-28s (7 worlds × ~3.5s + portal jump transitions)",
+    "l4DailyPlaytestCapRecommended": 25,
+    "l4DailyPlaytestMaxBurst": 40,
+    "l4UnitCostEstimateUsd": "~$0.022/world all-in (Cloud Run NVIDIA L4 GPU + Vertex Gemini 3.8 Flash)",
+    "l4MonthlyBudgetEstimateUsd": "~$17-$19/mo at 25 worlds/day ($0 idle)",
+    "rendererOwnership": "External agent (Grok Bot) handles final 16:9 & 9:16 FFmpeg renders & social publishing using raw L4 clips + editSuggestion EDL from this feed."
+  },
   "scoringModel": {
     "publicName": "Patio Score",
     "scale": "1-5",
@@ -27,6 +37,7 @@
     "channels": [
       "x-post+self-reply-thread",
       "threads",
+      "instagram-reels-9x16",
       "youtube-shorts-9x16",
       "youtube-daily-dose-16x9"
     ],
@@ -38,6 +49,7 @@
     "knownWorldsJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/known-worlds.json",
     "engagementFeedJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/engagement-feed.json",
     "dailyLedgerJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json",
+    "clipReleases": "https://github.com/SerotoLabs/entangler/releases",
     "submitWorldRest": "https://patio.sh/api/capture",
     "liveQueueRest": "https://patio.sh/api/queue",
     "mcpServer": "https://patio.sh/mcp",
@@ -60,6 +72,7 @@
     "totalItems": 10,
     "withPatioScore": 10,
     "withSubscores": 8,
+    "withLoadTimeMs": 8,
     "withDirectXPost": 7,
     "withDirectThreadsPost": 0,
     "withCreatorThreadsHandle": 0
@@ -76,6 +89,19 @@
       "sanki-90",
       "murmuration-simulator"
     ],
+    "episodeFunnelStats": {
+      "episodeDate": "2026-12-25",
+      "windowHours": 24,
+      "worldsDiscovered": 258,
+      "worldsPlaytestedLive": 8,
+      "worldsRejected": 3,
+      "worldsSelected": 5,
+      "topScore5": 4.53,
+      "medianLoadMs": 600
+    },
+    "clipReleaseTag": null,
+    "clipReleaseUrl": null,
+    "portalJumpShowcase": null,
     "worlds": [
       {
         "slug": "second-reef",
@@ -109,6 +135,7 @@
           "webCraftAntiSlop": 5
         },
         "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
+        "loadTimeMs": 313,
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -123,7 +150,9 @@
             "detail": "having Gaz check in over the radio while paddling out gives the whole lesson sequence a chill surf camp feel"
           }
         ],
-        "verifiedGameElevatingBug": null
+        "verifiedGameElevatingBug": null,
+        "editSuggestion": null,
+        "portalJumpClips": null
       },
       {
         "slug": "the-pile",
@@ -157,6 +186,7 @@
           "webCraftAntiSlop": 5
         },
         "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+        "loadTimeMs": 849,
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -171,7 +201,9 @@
             "detail": "running laps around the countdown podium while waiting for eleven bots to fill in turns a basic lobby into an impromptu playground"
           }
         ],
-        "verifiedGameElevatingBug": null
+        "verifiedGameElevatingBug": null,
+        "editSuggestion": null,
+        "portalJumpClips": null
       },
       {
         "slug": "miettes",
@@ -205,6 +237,7 @@
           "webCraftAntiSlop": 5
         },
         "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
+        "loadTimeMs": 314,
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -219,7 +252,9 @@
             "detail": "Seeing that die-cast red hatchback parked on a gingham picnic blanket makes tabletop micro racing feel instantly inviting."
           }
         ],
-        "verifiedGameElevatingBug": null
+        "verifiedGameElevatingBug": null,
+        "editSuggestion": null,
+        "portalJumpClips": null
       },
       {
         "slug": "sanki-90",
@@ -253,6 +288,7 @@
           "webCraftAntiSlop": 3
         },
         "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
+        "loadTimeMs": 4352,
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -267,7 +303,9 @@
             "detail": "A circular black shader void with red fringing clips right through the snow mound on certain WebGL setups, hiding the slope."
           }
         ],
-        "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop."
+        "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop.",
+        "editSuggestion": null,
+        "portalJumpClips": null
       },
       {
         "slug": "murmuration-simulator",
@@ -301,6 +339,7 @@
           "webCraftAntiSlop": 4
         },
         "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
+        "loadTimeMs": 600,
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -311,7 +350,9 @@
             "detail": "dropping straight into flight with the coherence ring fading in around your bird would let people feel the flock before reading about it"
           }
         ],
-        "verifiedGameElevatingBug": null
+        "verifiedGameElevatingBug": null,
+        "editSuggestion": null,
+        "portalJumpClips": null
       }
     ],
     "xSelfReplyThread": [
@@ -326,6 +367,7 @@
           "originality": 5,
           "instantPlay": 5
         },
+        "loadTimeMs": 313,
         "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
         "patioUrl": "https://patio.sh/w/second-reef",
         "directUrl": "https://secondreef.surf/",
@@ -342,6 +384,7 @@
           "originality": 5,
           "instantPlay": 4
         },
+        "loadTimeMs": 849,
         "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
         "patioUrl": "https://patio.sh/w/the-pile",
         "directUrl": "https://rikinshah787.github.io/the-pile/",
@@ -358,6 +401,7 @@
           "originality": 4,
           "instantPlay": 3
         },
+        "loadTimeMs": 314,
         "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
         "patioUrl": "https://patio.sh/w/miettes",
         "directUrl": "https://miettes.freudix.studio/",
@@ -374,6 +418,7 @@
           "originality": 5,
           "instantPlay": 3
         },
+        "loadTimeMs": 4352,
         "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
         "patioUrl": "https://patio.sh/w/sanki-90",
         "directUrl": "https://web.wyzga.com/sanki90/",
@@ -390,6 +435,7 @@
           "originality": 4,
           "instantPlay": 2
         },
+        "loadTimeMs": 600,
         "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
         "patioUrl": "https://patio.sh/w/murmuration-simulator",
         "directUrl": "https://www.timourkosters.com/explorations/murmuration-simulator",
@@ -432,6 +478,19 @@
         "sanki-90",
         "murmuration-simulator"
       ],
+      "episodeFunnelStats": {
+        "episodeDate": "2026-12-25",
+        "windowHours": 24,
+        "worldsDiscovered": 258,
+        "worldsPlaytestedLive": 8,
+        "worldsRejected": 3,
+        "worldsSelected": 5,
+        "topScore5": 4.53,
+        "medianLoadMs": 600
+      },
+      "clipReleaseTag": null,
+      "clipReleaseUrl": null,
+      "portalJumpShowcase": null,
       "worlds": [
         {
           "slug": "second-reef",
@@ -465,6 +524,7 @@
             "webCraftAntiSlop": 5
           },
           "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
+          "loadTimeMs": 313,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -479,7 +539,9 @@
               "detail": "having Gaz check in over the radio while paddling out gives the whole lesson sequence a chill surf camp feel"
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "the-pile",
@@ -513,6 +575,7 @@
             "webCraftAntiSlop": 5
           },
           "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+          "loadTimeMs": 849,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -527,7 +590,9 @@
               "detail": "running laps around the countdown podium while waiting for eleven bots to fill in turns a basic lobby into an impromptu playground"
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "miettes",
@@ -561,6 +626,7 @@
             "webCraftAntiSlop": 5
           },
           "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
+          "loadTimeMs": 314,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -575,7 +641,9 @@
               "detail": "Seeing that die-cast red hatchback parked on a gingham picnic blanket makes tabletop micro racing feel instantly inviting."
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "sanki-90",
@@ -609,6 +677,7 @@
             "webCraftAntiSlop": 3
           },
           "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
+          "loadTimeMs": 4352,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -623,7 +692,9 @@
               "detail": "A circular black shader void with red fringing clips right through the snow mound on certain WebGL setups, hiding the slope."
             }
           ],
-          "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop."
+          "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop.",
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "murmuration-simulator",
@@ -657,6 +728,7 @@
             "webCraftAntiSlop": 4
           },
           "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
+          "loadTimeMs": 600,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -667,7 +739,9 @@
               "detail": "dropping straight into flight with the coherence ring fading in around your bird would let people feel the flock before reading about it"
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         }
       ],
       "xSelfReplyThread": [
@@ -682,6 +756,7 @@
             "originality": 5,
             "instantPlay": 5
           },
+          "loadTimeMs": 313,
           "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
           "patioUrl": "https://patio.sh/w/second-reef",
           "directUrl": "https://secondreef.surf/",
@@ -698,6 +773,7 @@
             "originality": 5,
             "instantPlay": 4
           },
+          "loadTimeMs": 849,
           "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/the-pile",
           "directUrl": "https://rikinshah787.github.io/the-pile/",
@@ -714,6 +790,7 @@
             "originality": 4,
             "instantPlay": 3
           },
+          "loadTimeMs": 314,
           "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/miettes",
           "directUrl": "https://miettes.freudix.studio/",
@@ -730,6 +807,7 @@
             "originality": 5,
             "instantPlay": 3
           },
+          "loadTimeMs": 4352,
           "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/sanki-90",
           "directUrl": "https://web.wyzga.com/sanki90/",
@@ -746,6 +824,7 @@
             "originality": 4,
             "instantPlay": 2
           },
+          "loadTimeMs": 600,
           "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
           "patioUrl": "https://patio.sh/w/murmuration-simulator",
           "directUrl": "https://www.timourkosters.com/explorations/murmuration-simulator",
@@ -785,6 +864,10 @@
         "times-table",
         "crumb-thief"
       ],
+      "episodeFunnelStats": null,
+      "clipReleaseTag": null,
+      "clipReleaseUrl": null,
+      "portalJumpShowcase": null,
       "worlds": [
         {
           "slug": "zangeki-tofu",
@@ -818,6 +901,7 @@
             "webCraftAntiSlop": 4
           },
           "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+          "loadTimeMs": 403,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -832,7 +916,9 @@
               "detail": "a single pat of melting butter or a green onion slice desperately clinging to the tofu block on the way down would be hilarious"
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "times-table",
@@ -866,6 +952,7 @@
             "webCraftAntiSlop": 5
           },
           "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
+          "loadTimeMs": 991,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -880,7 +967,9 @@
               "detail": "putting the entire 34-game history matrix right on the title card gives an instant urge to unlock every single decade on the board"
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "crumb-thief",
@@ -914,6 +1003,7 @@
             "webCraftAntiSlop": 4
           },
           "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
+          "loadTimeMs": 3833,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -928,7 +1018,9 @@
               "detail": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
             }
           ],
-          "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene."
+          "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene.",
+          "editSuggestion": null,
+          "portalJumpClips": null
         }
       ],
       "xSelfReplyThread": [
@@ -943,6 +1035,7 @@
             "originality": 5,
             "instantPlay": 4
           },
+          "loadTimeMs": 403,
           "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/zangeki-tofu",
           "directUrl": "https://zangeki-tofu.kumao.app/",
@@ -959,6 +1052,7 @@
             "originality": 5,
             "instantPlay": 4
           },
+          "loadTimeMs": 991,
           "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/times-table",
           "directUrl": "https://play-times-table.netlify.app/",
@@ -975,6 +1069,7 @@
             "originality": 3,
             "instantPlay": 3
           },
+          "loadTimeMs": 3833,
           "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/crumb-thief",
           "directUrl": "https://crumb-thief.zavrenn.workers.dev/",
@@ -1012,6 +1107,10 @@
         "crumb-thief",
         "zangeki-tofu"
       ],
+      "episodeFunnelStats": null,
+      "clipReleaseTag": null,
+      "clipReleaseUrl": null,
+      "portalJumpShowcase": null,
       "worlds": [
         {
           "slug": "times-table",
@@ -1045,6 +1144,7 @@
             "webCraftAntiSlop": 5
           },
           "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
+          "loadTimeMs": 991,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -1059,7 +1159,9 @@
               "detail": "putting the entire 34-game history matrix right on the title card gives an instant urge to unlock every single decade on the board"
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "crumb-thief",
@@ -1093,6 +1195,7 @@
             "webCraftAntiSlop": 4
           },
           "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
+          "loadTimeMs": 3833,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -1107,7 +1210,9 @@
               "detail": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
             }
           ],
-          "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene."
+          "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene.",
+          "editSuggestion": null,
+          "portalJumpClips": null
         },
         {
           "slug": "zangeki-tofu",
@@ -1141,6 +1246,7 @@
             "webCraftAntiSlop": 4
           },
           "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+          "loadTimeMs": 403,
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -1155,7 +1261,9 @@
               "detail": "a single pat of melting butter or a green onion slice desperately clinging to the tofu block on the way down would be hilarious"
             }
           ],
-          "verifiedGameElevatingBug": null
+          "verifiedGameElevatingBug": null,
+          "editSuggestion": null,
+          "portalJumpClips": null
         }
       ],
       "xSelfReplyThread": [
@@ -1170,6 +1278,7 @@
             "originality": 5,
             "instantPlay": 4
           },
+          "loadTimeMs": 991,
           "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/times-table",
           "directUrl": "https://play-times-table.netlify.app/",
@@ -1186,6 +1295,7 @@
             "originality": 3,
             "instantPlay": 3
           },
+          "loadTimeMs": 3833,
           "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/crumb-thief",
           "directUrl": "https://crumb-thief.zavrenn.workers.dev/",
@@ -1202,6 +1312,7 @@
             "originality": 5,
             "instantPlay": 4
           },
+          "loadTimeMs": 403,
           "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/zangeki-tofu",
           "directUrl": "https://zangeki-tofu.kumao.app/",
@@ -1245,6 +1356,7 @@
         "originality": 5,
         "instantPlay": 5
       },
+      "loadTimeMs": 313,
       "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
       "episodeNumber": 3
     },
@@ -1262,6 +1374,7 @@
         "originality": 5,
         "instantPlay": 4
       },
+      "loadTimeMs": 403,
       "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
       "episodeNumber": 2
     },
@@ -1279,6 +1392,7 @@
         "originality": 5,
         "instantPlay": 4
       },
+      "loadTimeMs": 849,
       "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
       "episodeNumber": 3
     },
@@ -1296,6 +1410,7 @@
         "originality": 5,
         "instantPlay": 4
       },
+      "loadTimeMs": 991,
       "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
       "episodeNumber": 2
     },
@@ -1313,6 +1428,7 @@
         "originality": 4,
         "instantPlay": 3
       },
+      "loadTimeMs": 314,
       "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
       "episodeNumber": 3
     },
@@ -1325,6 +1441,7 @@
       "patioScore": 3.67,
       "score5": 3.67,
       "subscores": null,
+      "loadTimeMs": null,
       "scoreLine": "Patio Score: 3.67/5",
       "episodeNumber": null
     },
@@ -1337,6 +1454,7 @@
       "patioScore": 3.5,
       "score5": 3.5,
       "subscores": null,
+      "loadTimeMs": null,
       "scoreLine": "Patio Score: 3.50/5",
       "episodeNumber": null
     },
@@ -1354,6 +1472,7 @@
         "originality": 5,
         "instantPlay": 3
       },
+      "loadTimeMs": 4352,
       "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
       "episodeNumber": 3
     },
@@ -1371,6 +1490,7 @@
         "originality": 4,
         "instantPlay": 2
       },
+      "loadTimeMs": 600,
       "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
       "episodeNumber": 3
     },
@@ -1388,6 +1508,7 @@
         "originality": 3,
         "instantPlay": 3
       },
+      "loadTimeMs": 3833,
       "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
       "episodeNumber": 2
     }

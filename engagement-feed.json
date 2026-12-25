@@ -1,6 +1,6 @@
 {
-  "version": "1.1-patio-engagement-feed",
-  "updatedAt": "2026-12-25T15:07:56.353Z",
+  "version": "1.2-patio-engagement-feed",
+  "updatedAt": "2026-12-25T17:22:34.949Z",
   "scoringNaming": "Patio Score (out of 5)",
   "subscoreLegend": {
     "scale": "1-5 (real L4 GPU playtest rubric — no invented or synthetic scores)",
@@ -17,6 +17,7 @@
     "totalItems": 10,
     "withPatioScore": 10,
     "withSubscores": 8,
+    "withLoadTimeMs": 8,
     "withDirectXPost": 7,
     "withDirectThreadsPost": 0,
     "withCreatorThreadsHandle": 0
@@ -62,6 +63,8 @@
         "webCraftAntiSlop": 5
       },
       "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
+      "loadTimeMs": 313,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -150,6 +153,8 @@
         "webCraftAntiSlop": 5
       },
       "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+      "loadTimeMs": 849,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -238,6 +243,8 @@
         "webCraftAntiSlop": 5
       },
       "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
+      "loadTimeMs": 314,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -326,6 +333,8 @@
         "webCraftAntiSlop": 3
       },
       "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
+      "loadTimeMs": 4352,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -414,6 +423,8 @@
         "webCraftAntiSlop": 4
       },
       "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
+      "loadTimeMs": 600,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -494,6 +505,8 @@
         "webCraftAntiSlop": 4
       },
       "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+      "loadTimeMs": 403,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -582,6 +595,8 @@
         "webCraftAntiSlop": 5
       },
       "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
+      "loadTimeMs": 991,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -670,6 +685,8 @@
         "webCraftAntiSlop": 4
       },
       "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
+      "loadTimeMs": 3833,
+      "editSuggestion": null,
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -744,6 +761,8 @@
       "subscores": null,
       "rubricSubscores": null,
       "scoreLine": "Patio Score: 3.67/5",
+      "loadTimeMs": null,
+      "editSuggestion": null,
       "playtestHighlights": [],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
@@ -791,6 +810,8 @@
       "subscores": null,
       "rubricSubscores": null,
       "scoreLine": "Patio Score: 3.50/5",
+      "loadTimeMs": null,
+      "editSuggestion": null,
       "playtestHighlights": [],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {

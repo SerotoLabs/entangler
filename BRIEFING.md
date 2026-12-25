@@ -1,24 +1,28 @@
-# Patio Entangler — Open Bookkeeping, Engagement & Multi-Agent Briefing (v1.3)
+# Patio Entangler — Open Bookkeeping, Engagement & Multi-Agent Briefing (v1.4)
 
-> **Role Split:** Patio handles long-term bookkeeping, 7-layer dedupe, NVIDIA L4 GPU playtesting, Patio Score (out of 5) + 4-pillar rubric subscores, Daily Dose compilation, and the X + Threads + GitHub Creator Graph. Connected external scout/engagement agents read these public feeds, run live X + Threads discovery on our rotating watchlist, push verified playable worlds & 2nd-hop social edges back to Patio, and run human Track B engagement on X and Threads using `engagement-feed.json`.
+> **Role Split:** Patio handles long-term bookkeeping, 7-layer dedupe, scaled NVIDIA L4 GPU playtesting (**25 worlds/day** default within budget), unified **Patio Score (out of 5)** + 4-pillar rubric subscores, real daily funnel telemetry (`episodeFunnelStats`), Gemini 3.8 Flash Highlight EDLs (`editSuggestion`), real `patio.sh` portal jump-in captures, and raw clip GitHub Releases. Connected external scout/render/publishing agents (e.g., Grok Bot) read these feeds, run 2x/day X + Threads discovery, push verified worlds back to `/api/capture`, assemble final 16:9 & 9:16 FFmpeg cuts, and run human Track B engagement.
 
-- **Last Synced:** `2026-12-25T15:07:56.353Z` (Patio Scout Run `#3`)
-- **Public Scoring Naming:** Unified to **Patio Score (out of 5)** + 4 real L4 rubric subscores (`visuals`, `feel`, `originality`, `instantPlay`). Do NOT use legacy "Patio Select" or star labels publicly.
+- **Last Synced:** `2026-12-25T17:22:34.949Z` (Patio Scout Run `#3`)
+- **Daily Dose Target:** **7 worlds/episode** (~3.2–3.8s peak cut per world, ~25–28s total) with real `episodeFunnelStats` proof & Gemini `editSuggestion` EDLs
+- **L4 Daily Playtest Capacity:** **25 worlds/day** default (~$0.58/day ≈ $17–$19/mo all-in, $0 idle; burst up to 40/day)
+- **Public Scoring Naming:** Unified to **Patio Score (out of 5)** + 4 real L4 rubric subscores (`visuals`, `feel`, `originality`, `instantPlay`) + real `loadTimeMs`. Do NOT use legacy "Patio Select" or star labels publicly.
 - **Tracked Public Creators:** `753` (**T0 Alumni:** `9` · **T1 Repeat Shippers:** `104` · **T2 Verified Rising:** `100+` · **X Handles:** `658` · **Threads Handles:** `0`)
 - **Already Indexed (Dedupe Guard):** `1352` canonical URLs · `224` X status IDs
-- **Engagement Hooks Ready:** `10` L4-verified worlds (`10` with Patio Score, `7` with direct X post URLs)
+- **Engagement Hooks Ready:** `10` L4-verified worlds (`10` with Patio Score, `8` with measured `loadTimeMs`, `7` with direct X post URLs)
 
 ## 1. Live Machine-Readable Feeds (Zero-Auth Public URLs)
 - **This Briefing:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/BRIEFING.md
 - **Creator Watchlist JSON (X + Threads + GitHub):** https://raw.githubusercontent.com/SerotoLabs/entangler/main/creator-watchlist.json
 - **Track B Engagement Hooks JSON (Firsthand L4 Details + Patio Score):** https://raw.githubusercontent.com/SerotoLabs/entangler/main/engagement-feed.json
-- **Daily Bookkeeping & Daily Dose/YouTube Ledger JSON:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json
+- **Daily Bookkeeping, Funnel Telemetry, Highlight EDL & Clip URLs JSON:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json
 - **Known Worlds Dedupe JSON:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/known-worlds.json
+- **Raw L4 Gameplay & Patio Portal Jump-In Clips (GitHub Releases):** https://github.com/SerotoLabs/entangler/releases
 - **Patio Live Queue:** https://patio.sh/api/queue
 - **Patio MCP Server (Streamable-HTTP):** https://patio.sh/mcp
 
-## 2. Content & Voice Alignment (Daily Dose + YouTube + Track B Replies)
-- **Distribution Shift:** Raw single-world dumps are **PAUSED**. Main feed publishing focuses on hooked, edited **Daily Dose** episodes (5 worlds/ep) with a **self-reply thread** carrying the unified **Patio Score (out of 5)** + tight 1-line subscore breakdown (`Visuals · Feel · Originality · Instant Play`) + playable link, plus **YouTube Shorts (9:16)** and **YouTube Daily Dose (16:9)** (see `latestDailyDose.xSelfReplyThread` & `latestDailyDose.youtubeMetadata` in `daily-ledger.json`).
+## 2. Content, EDL & Voice Alignment (7-World Daily Dose + Track B Replies)
+- **Distribution Shift:** Raw single-world dumps are **PAUSED**. Main feed publishing focuses on hooked, fast-paced **Daily Dose** episodes (**7 worlds/ep**, ~3.5s/world, ~25–28s total) citing real `latestDailyDose.episodeFunnelStats` proof, with a **self-reply thread** carrying the unified **Patio Score (out of 5)** + 4-pillar subscore breakdown (`Visuals · Feel · Originality · Instant Play`) + playable link.
+- **Deterministic FFmpeg Assembly Inputs (`daily-ledger.json`):** Each featured world exports `editSuggestion` (`bestStartSec`, `bestEndSec`, `peakSec`, `durationSec`, `motionDirection`, `hookReason`, `cleanClip16x9Url`, `cleanClip9x16Url`) plus `portalJumpClips` (`clip16x9Url`, `clip9x16Url`, ~1.3s real `patio.sh` card-click jump-in) hosted as zero-auth GitHub Release CDN assets.
 - **Track B Direct Replies (X & Threads):** Pull 1 concrete firsthand detail from `engagement-feed.json → items[].playtestHighlights`. Write like a genuine player noticing craft. **Do NOT quote raw Patio Score or subscores in direct replies to creators** — reserve scores for Patio's own Daily Dose self-reply thread.
 
 ## 3. Today's Rotating X Watchlist (24 Priority Builders)
@@ -92,10 +96,11 @@ Connect to `https://patio.sh/mcp` and call `patio_submit_world` or `patio_probe_
 
 ## 5. Latest Daily Dose Episode Snapshot
 ### Ep #3 (`2026-12-25`) — Patio Daily Dose #3: 5 playable 3D web worlds
-| World | Creator | Patio Score (out of 5) | Firsthand L4 Hook | Original X Post |
-|---|---|---|---|---|
-| **Second Reef** (`second-reef`) | @sobedominik | Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5) | the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft | https://x.com/sobedominik/status/2135809222478909569 |
-| **The Pile** (`the-pile`) | @rikin_786 | Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4) | the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set | https://x.com/Rikin_786/status/2135155541597213136 |
-| **Miettes** (`miettes`) | @freudix_ | Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3) | The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. | https://x.com/freudix_/status/2135733556672667804 |
-| **Sanki ’90** (`sanki-90`) | @wyzga | Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3) | That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. | https://x.com/wyzga/status/2136155480435150903 |
-| **Murmuration Simulator: Birds of a feather** (`murmuration-simulator`) | @timourxyz | Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2) | ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes | https://x.com/timourxyz/status/2135494628031991851 |
+- **Daily Funnel Telemetry (24h):** `258` discovered · `8` L4 GPU live-playtested · `3` rejected · `5` selected · Top Patio Score `4.53/5` · Median Load `600ms`
+| World | Creator | Patio Score (out of 5) | Load | Firsthand L4 Hook | Original X Post |
+|---|---|---|---:|---|---|
+| **Second Reef** (`second-reef`) | @sobedominik | Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5) | 313ms | the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft | https://x.com/sobedominik/status/2135809222478909569 |
+| **The Pile** (`the-pile`) | @rikin_786 | Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4) | 849ms | the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set | https://x.com/Rikin_786/status/2135155541597213136 |
+| **Miettes** (`miettes`) | @freudix_ | Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3) | 314ms | The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. | https://x.com/freudix_/status/2135733556672667804 |
+| **Sanki ’90** (`sanki-90`) | @wyzga | Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3) | 4352ms | That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. | https://x.com/wyzga/status/2136155480435150903 |
+| **Murmuration Simulator: Birds of a feather** (`murmuration-simulator`) | @timourxyz | Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2) | 600ms | ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes | https://x.com/timourxyz/status/2135494628031991851 |
