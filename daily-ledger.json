@@ -1,31 +1,36 @@
 {
-  "version": "1.5-patio-daily-ledger",
-  "updatedAt": "2026-12-25T17:46:18.128Z",
+  "version": "1.6-patio-daily-ledger",
+  "updatedAt": "2026-12-25T21:00:20.760Z",
   "runCount": 3,
   "site": "https://patio.sh",
   "dailyOpsPolicy": {
     "dailyDoseTargetWorlds": 7,
-    "targetSegmentSecPerWorld": 3.15,
-    "targetEpisodeTotalSec": "27-28s (1.1s opening + 7×3.15s steady + 6×0.45s whirl transitions + 2.4s logo morph)",
+    "targetSegmentSecPerWorld": 3.2,
+    "targetEpisodeTotalSec": "27-28s (0.55s cold-open plunge + 7×3.2s steady native 30fps + 6×0.42s optical verse-jumps + 2.4s logo collapse)",
+    "clipSourcePriority": "1) Creator native 30–60fps X showcase video -> 2) Patio L4 capture ONLY if movingFps >= 18",
+    "minMovingFpsGate": 18,
     "l4DailyPlaytestCapRecommended": 25,
     "l4DailyPlaytestMaxBurst": 40,
     "l4UnitCostEstimateUsd": "~$0.022/world all-in (Cloud Run NVIDIA L4 GPU + Vertex Gemini 3.8 Flash)",
     "l4MonthlyBudgetEstimateUsd": "~$17-$19/mo at 25 worlds/day ($0 idle)",
-    "rendererOwnership": "Patio renders reference Slanted Whirl WebGL2 masters (16:9 + 9:16) automatically and exports raw clips + GLSL shader + timeline spec so Grok Bot can publish directly or customize via local ffmpeg/WebGL."
+    "rendererOwnership": "Patio renders smooth >=18 moving-FPS 3D Optical Verse-Jumper masters (16:9 + 9:16) automatically and exports creator native clips + GLSL shader + timeline spec so Grok Bot can publish directly or customize."
   },
   "videoTemplate": {
-    "id": "slanted-whirl-v1",
-    "inspiration": "Shadertoy 7c2yzy (Slanted Whirl Subdivision)",
-    "openingSec": 1.1,
-    "openingRule": "Zero text. Living ~7.2° slanted-whirl rectangular subdivision mosaic with all worlds moving simultaneously -> whirl-straighten dive into World #1 fullscreen.",
-    "transitionSec": 0.45,
-    "transitionRule": "Steady ~3.15–3.5s fullscreen gameplay (stacked bottom Title + Author and separated patio.sh/w/<slug> pill) -> 0.45s pull-out into slanted mosaic -> diagonal whirl-shift -> dive into next world.",
+    "id": "verse-jumper-optical-v2",
+    "style": "3D Z-axis gravitational fisheye warp + 20-tap GPU radial directional motion blur + aggressive radial RGB chromatic prism split + curved liquid-glass portal eruption",
+    "coldOpenNoTextSec": 1.85,
+    "openPlungeSec": 0.55,
+    "jumpSec": 0.42,
     "endingSec": 2.4,
-    "endingRule": "Pull final world back into living slanted mosaic -> contract & straighten grid lines into canonical Patio circle-grid mark (r=9.2, grid lines 9.1/14.9 in 24x24 viewBox) + patio.sh + Your own Verse Jumper.",
-    "shaderGlslUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/slanted-whirl.frag.glsl",
-    "compositorHtmlUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/template.html",
-    "rendererScriptUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/render-slanted-whirl.mjs",
-    "latestTimelineSpecUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/slanted-whirl-spec.json"
+    "minMovingFpsGate": 18,
+    "hudRule": "0-1.85s pure visual cold open, rock-steady 1.0x native 30fps gameplay with stacked bottom Title + Author and separated patio.sh/w/<slug> pill (zero ratings on video).",
+    "endingRule": "Curved liquid-lens gravitational collapse into canonical Patio circle-grid mark (r=9.2, grid lines 9.1/14.9 in 24x24 viewBox) + patio.sh + Your own Verse Jumper.",
+    "shaderGlslUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/verse-jumper.frag.glsl",
+    "compositorHtmlUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/verse-jumper-template.html",
+    "rendererScriptUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/render-verse-jumper.mjs",
+    "clipResolverScriptUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/clip-source-resolver.mjs",
+    "latestTimelineSpecUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/verse-jumper-spec.json",
+    "legacySlantedWhirlShaderUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/slanted-whirl.frag.glsl"
   },
   "scoringModel": {
     "publicName": "Patio Score",
@@ -63,8 +68,10 @@
     "knownWorldsJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/known-worlds.json",
     "engagementFeedJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/engagement-feed.json",
     "dailyLedgerJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json",
+    "verseJumperShaderGlsl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/verse-jumper.frag.glsl",
+    "verseJumperSpecJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/verse-jumper-spec.json",
+    "clipResolverScript": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/clip-source-resolver.mjs",
     "slantedWhirlShaderGlsl": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/slanted-whirl.frag.glsl",
-    "slantedWhirlSpecJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/templates/slanted-whirl-spec.json",
     "clipReleases": "https://github.com/SerotoLabs/entangler/tree/clips",
     "submitWorldRest": "https://patio.sh/api/capture",
     "liveQueueRest": "https://patio.sh/api/queue",
@@ -118,6 +125,8 @@
     "clipReleaseTag": "ep-003",
     "clipReleaseUrl": "https://github.com/SerotoLabs/entangler/tree/clips/ep-003",
     "renderedMasters": {
+      "verseJumper16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/verse-jumper-16x9.mp4",
+      "verseJumper9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/verse-jumper-9x16.mp4",
       "slantedWhirl9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/slanted-whirl-9x16.mp4",
       "slantedWhirl16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/slanted-whirl-16x9.mp4",
       "dailyDose9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/daily-dose-9x16.mp4",
@@ -184,7 +193,8 @@
           "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-16x9.mp4",
           "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-9x16.mp4"
         },
-        "portalJumpClips": null
+        "portalJumpClips": null,
+        "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-creator-native.mp4"
       },
       {
         "slug": "the-pile",
@@ -245,7 +255,8 @@
           "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-16x9.mp4",
           "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-9x16.mp4"
         },
-        "portalJumpClips": null
+        "portalJumpClips": null,
+        "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-creator-native.mp4"
       },
       {
         "slug": "miettes",
@@ -306,7 +317,8 @@
           "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-16x9.mp4",
           "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-9x16.mp4"
         },
-        "portalJumpClips": null
+        "portalJumpClips": null,
+        "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-creator-native.mp4"
       },
       {
         "slug": "sanki-90",
@@ -367,7 +379,8 @@
           "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-16x9.mp4",
           "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-9x16.mp4"
         },
-        "portalJumpClips": null
+        "portalJumpClips": null,
+        "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-creator-native.mp4"
       },
       {
         "slug": "murmuration-simulator",
@@ -424,7 +437,8 @@
           "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-16x9.mp4",
           "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-9x16.mp4"
         },
-        "portalJumpClips": null
+        "portalJumpClips": null,
+        "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-creator-native.mp4"
       }
     ],
     "xSelfReplyThread": [
@@ -563,6 +577,8 @@
       "clipReleaseTag": "ep-003",
       "clipReleaseUrl": "https://github.com/SerotoLabs/entangler/tree/clips/ep-003",
       "renderedMasters": {
+        "verseJumper16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/verse-jumper-16x9.mp4",
+        "verseJumper9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/verse-jumper-9x16.mp4",
         "slantedWhirl9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/slanted-whirl-9x16.mp4",
         "slantedWhirl16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/slanted-whirl-16x9.mp4",
         "dailyDose9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/daily-dose-9x16.mp4",
@@ -629,7 +645,8 @@
             "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-16x9.mp4",
             "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-9x16.mp4"
           },
-          "portalJumpClips": null
+          "portalJumpClips": null,
+          "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-creator-native.mp4"
         },
         {
           "slug": "the-pile",
@@ -690,7 +707,8 @@
             "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-16x9.mp4",
             "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-9x16.mp4"
           },
-          "portalJumpClips": null
+          "portalJumpClips": null,
+          "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-creator-native.mp4"
         },
         {
           "slug": "miettes",
@@ -751,7 +769,8 @@
             "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-16x9.mp4",
             "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-9x16.mp4"
           },
-          "portalJumpClips": null
+          "portalJumpClips": null,
+          "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-creator-native.mp4"
         },
         {
           "slug": "sanki-90",
@@ -812,7 +831,8 @@
             "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-16x9.mp4",
             "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-9x16.mp4"
           },
-          "portalJumpClips": null
+          "portalJumpClips": null,
+          "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-creator-native.mp4"
         },
         {
           "slug": "murmuration-simulator",
@@ -869,7 +889,8 @@
             "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-16x9.mp4",
             "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-9x16.mp4"
           },
-          "portalJumpClips": null
+          "portalJumpClips": null,
+          "creatorNativeClipUrl": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-creator-native.mp4"
         }
       ],
       "xSelfReplyThread": [
@@ -996,8 +1017,10 @@
       "clipReleaseTag": "ep-002",
       "clipReleaseUrl": "https://github.com/SerotoLabs/entangler/tree/clips/ep-002",
       "renderedMasters": {
-        "slantedWhirl9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/daily-dose-9x16.mp4",
-        "slantedWhirl16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/daily-dose-16x9.mp4",
+        "verseJumper16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/daily-dose-16x9.mp4",
+        "verseJumper9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/daily-dose-9x16.mp4",
+        "slantedWhirl9x16Url": null,
+        "slantedWhirl16x9Url": null,
         "dailyDose9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/daily-dose-9x16.mp4",
         "dailyDose16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/daily-dose-16x9.mp4"
       },

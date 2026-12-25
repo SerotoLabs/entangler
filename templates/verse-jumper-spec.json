@@ -1,0 +1,108 @@
+{
+  "templateVersion": "verse-jumper-optical-v2",
+  "style": "3D Z-axis gravitational fisheye warp + 20-tap radial motion blur + radial RGB prism split + curved liquid-glass portal eruption",
+  "fps": 30,
+  "openPlungeSec": 0.55,
+  "coldOpenNoTextSec": 1.85,
+  "jumpSec": 0.42,
+  "endingSec": 2.4,
+  "endingStartSec": 19.03,
+  "totalSec": 21.43,
+  "totalFrames": 643,
+  "minMovingFpsGate": 18,
+  "logoGeometry": {
+    "viewBox": "0 0 24 24",
+    "background": "#060911",
+    "circle": {
+      "cx": 12,
+      "cy": 12,
+      "r": 9.2,
+      "strokeWidth": 1.75
+    },
+    "gridLines": {
+      "x": [
+        9.1,
+        14.9
+      ],
+      "y": [
+        9.1,
+        14.9
+      ],
+      "strokeWidth": 1.6
+    },
+    "wordmark": "patio.sh",
+    "tagline": "Your own Verse Jumper"
+  },
+  "segments": [
+    {
+      "index": 0,
+      "slug": "second-reef",
+      "title": "Second Reef",
+      "author": "@sobedominik",
+      "patioUrl": "https://patio.sh/w/second-reef",
+      "clipStartSec": 0,
+      "steadyStartSec": 0,
+      "steadyEndSec": 3.75,
+      "steadyDurationSec": 3.75,
+      "jumpOutEndSec": 4.17,
+      "sourceType": null,
+      "sourceMovingFps": null
+    },
+    {
+      "index": 1,
+      "slug": "the-pile",
+      "title": "The Pile",
+      "author": "@rikin_786",
+      "patioUrl": "https://patio.sh/w/the-pile",
+      "clipStartSec": 0,
+      "steadyStartSec": 4.17,
+      "steadyEndSec": 7.57,
+      "steadyDurationSec": 3.4,
+      "jumpOutEndSec": 7.99,
+      "sourceType": null,
+      "sourceMovingFps": null
+    },
+    {
+      "index": 2,
+      "slug": "miettes",
+      "title": "Miettes",
+      "author": "@freudix_",
+      "patioUrl": "https://patio.sh/w/miettes",
+      "clipStartSec": 0,
+      "steadyStartSec": 7.99,
+      "steadyEndSec": 11.39,
+      "steadyDurationSec": 3.4,
+      "jumpOutEndSec": 11.81,
+      "sourceType": null,
+      "sourceMovingFps": null
+    },
+    {
+      "index": 3,
+      "slug": "sanki-90",
+      "title": "Sanki ’90",
+      "author": "@wyzga",
+      "patioUrl": "https://patio.sh/w/sanki-90",
+      "clipStartSec": 0,
+      "steadyStartSec": 11.81,
+      "steadyEndSec": 15.21,
+      "steadyDurationSec": 3.4,
+      "jumpOutEndSec": 15.63,
+      "sourceType": null,
+      "sourceMovingFps": null
+    },
+    {
+      "index": 4,
+      "slug": "murmuration-simulator",
+      "title": "Murmuration Simulator: Birds of a feather",
+      "author": "@timourxyz",
+      "patioUrl": "https://patio.sh/w/murmuration-simulator",
+      "clipStartSec": 0,
+      "steadyStartSec": 15.63,
+      "steadyEndSec": 19.03,
+      "steadyDurationSec": 3.4,
+      "jumpOutEndSec": null,
+      "sourceType": null,
+      "sourceMovingFps": null
+    }
+  ]
+}

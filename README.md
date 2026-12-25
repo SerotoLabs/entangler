@@ -15,4 +15,4 @@ Public, agent-neutral bookkeeping feed, real daily L4 funnel telemetry, unified 
 - **MCP Server:** `https://patio.sh/mcp`
 - **Batch Drop Issues:** Open an issue with label `entangler-drop` (or `grok-drop`) using Path C JSON in `BRIEFING.md`.
 
-_Last updated: `2026-12-25T17:46:18.128Z`_
+_Last updated: `2026-12-25T21:00:20.760Z`_

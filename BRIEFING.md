@@ -2,7 +2,7 @@
 
 > **Role Split:** Patio handles long-term bookkeeping, 7-layer dedupe, scaled NVIDIA L4 GPU playtesting (**25 worlds/day** default within budget), unified **Patio Score (out of 5)** + 4-pillar rubric subscores, real daily funnel telemetry (`episodeFunnelStats`), Gemini 3.8 Flash Highlight EDLs (`editSuggestion`), real `patio.sh` portal jump-in captures, and raw clip GitHub Releases. Connected external scout/render/publishing agents (e.g., Grok Bot) read these feeds, run 2x/day X + Threads discovery, push verified worlds back to `/api/capture`, assemble final 16:9 & 9:16 FFmpeg cuts, and run human Track B engagement.
 
-- **Last Synced:** `2026-12-25T17:46:18.128Z` (Patio Scout Run `#3`)
+- **Last Synced:** `2026-12-25T21:00:20.760Z` (Patio Scout Run `#3`)
 - **Daily Dose Target:** **7 worlds/episode** (~3.2–3.8s peak cut per world, ~25–28s total) with real `episodeFunnelStats` proof & Gemini `editSuggestion` EDLs
 - **L4 Daily Playtest Capacity:** **25 worlds/day** default (~$0.58/day ≈ $17–$19/mo all-in, $0 idle; burst up to 40/day)
 - **Public Scoring Naming:** Unified to **Patio Score (out of 5)** + 4 real L4 rubric subscores (`visuals`, `feel`, `originality`, `instantPlay`) + real `loadTimeMs`. Do NOT use legacy "Patio Select" or star labels publicly.
