@@ -1,6 +1,6 @@
 {
   "version": "1.4-patio-daily-ledger",
-  "updatedAt": "2026-12-25T17:22:34.949Z",
+  "updatedAt": "2026-12-25T17:23:34.275Z",
   "runCount": 3,
   "site": "https://patio.sh",
   "dailyOpsPolicy": {
@@ -49,7 +49,7 @@
     "knownWorldsJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/known-worlds.json",
     "engagementFeedJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/engagement-feed.json",
     "dailyLedgerJson": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json",
-    "clipReleases": "https://github.com/SerotoLabs/entangler/releases",
+    "clipReleases": "https://github.com/SerotoLabs/entangler/tree/clips",
     "submitWorldRest": "https://patio.sh/api/capture",
     "liveQueueRest": "https://patio.sh/api/queue",
     "mcpServer": "https://patio.sh/mcp",
@@ -99,8 +99,8 @@
       "topScore5": 4.53,
       "medianLoadMs": 600
     },
-    "clipReleaseTag": null,
-    "clipReleaseUrl": null,
+    "clipReleaseTag": "ep-003",
+    "clipReleaseUrl": "https://github.com/SerotoLabs/entangler/tree/clips/ep-003",
     "portalJumpShowcase": null,
     "worlds": [
       {
@@ -151,7 +151,17 @@
           }
         ],
         "verifiedGameElevatingBug": null,
-        "editSuggestion": null,
+        "editSuggestion": {
+          "bestStartSec": null,
+          "bestEndSec": null,
+          "peakSec": null,
+          "durationSec": null,
+          "clipDurationSec": null,
+          "motionDirection": null,
+          "hookReason": null,
+          "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-16x9.mp4",
+          "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-9x16.mp4"
+        },
         "portalJumpClips": null
       },
       {
@@ -202,7 +212,17 @@
           }
         ],
         "verifiedGameElevatingBug": null,
-        "editSuggestion": null,
+        "editSuggestion": {
+          "bestStartSec": null,
+          "bestEndSec": null,
+          "peakSec": null,
+          "durationSec": null,
+          "clipDurationSec": null,
+          "motionDirection": null,
+          "hookReason": null,
+          "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-16x9.mp4",
+          "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-9x16.mp4"
+        },
         "portalJumpClips": null
       },
       {
@@ -253,7 +273,17 @@
           }
         ],
         "verifiedGameElevatingBug": null,
-        "editSuggestion": null,
+        "editSuggestion": {
+          "bestStartSec": null,
+          "bestEndSec": null,
+          "peakSec": null,
+          "durationSec": null,
+          "clipDurationSec": null,
+          "motionDirection": null,
+          "hookReason": null,
+          "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-16x9.mp4",
+          "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-9x16.mp4"
+        },
         "portalJumpClips": null
       },
       {
@@ -304,7 +334,17 @@
           }
         ],
         "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop.",
-        "editSuggestion": null,
+        "editSuggestion": {
+          "bestStartSec": null,
+          "bestEndSec": null,
+          "peakSec": null,
+          "durationSec": null,
+          "clipDurationSec": null,
+          "motionDirection": null,
+          "hookReason": null,
+          "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-16x9.mp4",
+          "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-9x16.mp4"
+        },
         "portalJumpClips": null
       },
       {
@@ -351,7 +391,17 @@
           }
         ],
         "verifiedGameElevatingBug": null,
-        "editSuggestion": null,
+        "editSuggestion": {
+          "bestStartSec": null,
+          "bestEndSec": null,
+          "peakSec": null,
+          "durationSec": null,
+          "clipDurationSec": null,
+          "motionDirection": null,
+          "hookReason": null,
+          "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-16x9.mp4",
+          "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-9x16.mp4"
+        },
         "portalJumpClips": null
       }
     ],
@@ -488,8 +538,8 @@
         "topScore5": 4.53,
         "medianLoadMs": 600
       },
-      "clipReleaseTag": null,
-      "clipReleaseUrl": null,
+      "clipReleaseTag": "ep-003",
+      "clipReleaseUrl": "https://github.com/SerotoLabs/entangler/tree/clips/ep-003",
       "portalJumpShowcase": null,
       "worlds": [
         {
@@ -540,7 +590,17 @@
             }
           ],
           "verifiedGameElevatingBug": null,
-          "editSuggestion": null,
+          "editSuggestion": {
+            "bestStartSec": null,
+            "bestEndSec": null,
+            "peakSec": null,
+            "durationSec": null,
+            "clipDurationSec": null,
+            "motionDirection": null,
+            "hookReason": null,
+            "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-16x9.mp4",
+            "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/second-reef-9x16.mp4"
+          },
           "portalJumpClips": null
         },
         {
@@ -591,7 +651,17 @@
             }
           ],
           "verifiedGameElevatingBug": null,
-          "editSuggestion": null,
+          "editSuggestion": {
+            "bestStartSec": null,
+            "bestEndSec": null,
+            "peakSec": null,
+            "durationSec": null,
+            "clipDurationSec": null,
+            "motionDirection": null,
+            "hookReason": null,
+            "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-16x9.mp4",
+            "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/the-pile-9x16.mp4"
+          },
           "portalJumpClips": null
         },
         {
@@ -642,7 +712,17 @@
             }
           ],
           "verifiedGameElevatingBug": null,
-          "editSuggestion": null,
+          "editSuggestion": {
+            "bestStartSec": null,
+            "bestEndSec": null,
+            "peakSec": null,
+            "durationSec": null,
+            "clipDurationSec": null,
+            "motionDirection": null,
+            "hookReason": null,
+            "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-16x9.mp4",
+            "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/miettes-9x16.mp4"
+          },
           "portalJumpClips": null
         },
         {
@@ -693,7 +773,17 @@
             }
           ],
           "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop.",
-          "editSuggestion": null,
+          "editSuggestion": {
+            "bestStartSec": null,
+            "bestEndSec": null,
+            "peakSec": null,
+            "durationSec": null,
+            "clipDurationSec": null,
+            "motionDirection": null,
+            "hookReason": null,
+            "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-16x9.mp4",
+            "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/sanki-90-9x16.mp4"
+          },
           "portalJumpClips": null
         },
         {
@@ -740,7 +830,17 @@
             }
           ],
           "verifiedGameElevatingBug": null,
-          "editSuggestion": null,
+          "editSuggestion": {
+            "bestStartSec": null,
+            "bestEndSec": null,
+            "peakSec": null,
+            "durationSec": null,
+            "clipDurationSec": null,
+            "motionDirection": null,
+            "hookReason": null,
+            "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-16x9.mp4",
+            "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-003/murmuration-simulator-9x16.mp4"
+          },
           "portalJumpClips": null
         }
       ],
@@ -865,8 +965,8 @@
         "crumb-thief"
       ],
       "episodeFunnelStats": null,
-      "clipReleaseTag": null,
-      "clipReleaseUrl": null,
+      "clipReleaseTag": "ep-002",
+      "clipReleaseUrl": "https://github.com/SerotoLabs/entangler/tree/clips/ep-002",
       "portalJumpShowcase": null,
       "worlds": [
         {
@@ -1019,7 +1119,17 @@
             }
           ],
           "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene.",
-          "editSuggestion": null,
+          "editSuggestion": {
+            "bestStartSec": null,
+            "bestEndSec": null,
+            "peakSec": null,
+            "durationSec": null,
+            "clipDurationSec": null,
+            "motionDirection": null,
+            "hookReason": null,
+            "cleanClip16x9Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/crumb-thief-16x9.mp4",
+            "cleanClip9x16Url": "https://raw.githubusercontent.com/SerotoLabs/entangler/clips/ep-002/crumb-thief-9x16.mp4"
+          },
           "portalJumpClips": null
         }
       ],

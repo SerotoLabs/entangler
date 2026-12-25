@@ -2,7 +2,7 @@
 
 > **Role Split:** Patio handles long-term bookkeeping, 7-layer dedupe, scaled NVIDIA L4 GPU playtesting (**25 worlds/day** default within budget), unified **Patio Score (out of 5)** + 4-pillar rubric subscores, real daily funnel telemetry (`episodeFunnelStats`), Gemini 3.8 Flash Highlight EDLs (`editSuggestion`), real `patio.sh` portal jump-in captures, and raw clip GitHub Releases. Connected external scout/render/publishing agents (e.g., Grok Bot) read these feeds, run 2x/day X + Threads discovery, push verified worlds back to `/api/capture`, assemble final 16:9 & 9:16 FFmpeg cuts, and run human Track B engagement.
 
-- **Last Synced:** `2026-12-25T17:22:34.949Z` (Patio Scout Run `#3`)
+- **Last Synced:** `2026-12-25T17:23:34.275Z` (Patio Scout Run `#3`)
 - **Daily Dose Target:** **7 worlds/episode** (~3.2–3.8s peak cut per world, ~25–28s total) with real `episodeFunnelStats` proof & Gemini `editSuggestion` EDLs
 - **L4 Daily Playtest Capacity:** **25 worlds/day** default (~$0.58/day ≈ $17–$19/mo all-in, $0 idle; burst up to 40/day)
 - **Public Scoring Naming:** Unified to **Patio Score (out of 5)** + 4 real L4 rubric subscores (`visuals`, `feel`, `originality`, `instantPlay`) + real `loadTimeMs`. Do NOT use legacy "Patio Select" or star labels publicly.
@@ -16,7 +16,7 @@
 - **Track B Engagement Hooks JSON (Firsthand L4 Details + Patio Score):** https://raw.githubusercontent.com/SerotoLabs/entangler/main/engagement-feed.json
 - **Daily Bookkeeping, Funnel Telemetry, Highlight EDL & Clip URLs JSON:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/daily-ledger.json
 - **Known Worlds Dedupe JSON:** https://raw.githubusercontent.com/SerotoLabs/entangler/main/known-worlds.json
-- **Raw L4 Gameplay & Patio Portal Jump-In Clips (GitHub Releases):** https://github.com/SerotoLabs/entangler/releases
+- **Raw L4 Gameplay & Patio Portal Jump-In Clips (GitHub Releases):** https://github.com/SerotoLabs/entangler/tree/clips
 - **Patio Live Queue:** https://patio.sh/api/queue
 - **Patio MCP Server (Streamable-HTTP):** https://patio.sh/mcp
 
@@ -97,6 +97,7 @@ Connect to `https://patio.sh/mcp` and call `patio_submit_world` or `patio_probe_
 ## 5. Latest Daily Dose Episode Snapshot
 ### Ep #3 (`2026-12-25`) — Patio Daily Dose #3: 5 playable 3D web worlds
 - **Daily Funnel Telemetry (24h):** `258` discovered · `8` L4 GPU live-playtested · `3` rejected · `5` selected · Top Patio Score `4.53/5` · Median Load `600ms`
+- **Raw L4 Clips Release:** https://github.com/SerotoLabs/entangler/tree/clips/ep-003
 | World | Creator | Patio Score (out of 5) | Load | Firsthand L4 Hook | Original X Post |
 |---|---|---|---:|---|---|
 | **Second Reef** (`second-reef`) | @sobedominik | Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5) | 313ms | the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft | https://x.com/sobedominik/status/2135809222478909569 |
