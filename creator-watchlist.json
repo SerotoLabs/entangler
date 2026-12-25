@@ -1,0 +1,2735 @@
+{
+  "version": "1.0-patio-grok-watchlist",
+  "updatedAt": "2026-12-25T11:20:37.009Z",
+  "runCount": 3,
+  "summary": {
+    "trackedCreatorsPublic": 752,
+    "t0AlumniCount": 9,
+    "t1RepeatShippersWithX": 78,
+    "t2VerifiedRisingListed": 100,
+    "totalReachableXHandles": 655,
+    "totalReachableGithubHandles": 125
+  },
+  "todaysRotatingXHandles": [
+    "emollick",
+    "sobedominik",
+    "rikin_786",
+    "zavrenn",
+    "timourxyz",
+    "kumao_kaihatsu",
+    "nicolamanzini",
+    "20100vancode",
+    "phbo",
+    "nokolig",
+    "andreysuperior",
+    "rubzem",
+    "clockendbader",
+    "luisbizarro",
+    "konstantinsaifo",
+    "mengto",
+    "photonstorm",
+    "argofowl",
+    "kieranklaassen",
+    "apekshik",
+    "dannylimanseta",
+    "majidmanzarpour",
+    "nan_in_space",
+    "crtvteknologist"
+  ],
+  "todaysReadyXSearchQueries": [
+    "(from:emollick OR from:sobedominik OR from:rikin_786 OR from:zavrenn OR from:timourxyz OR from:kumao_kaihatsu) filter:links -filter:retweets",
+    "(from:nicolamanzini OR from:20100vancode OR from:phbo OR from:nokolig OR from:andreysuperior OR from:rubzem) filter:links -filter:retweets",
+    "(from:clockendbader OR from:luisbizarro OR from:konstantinsaifo OR from:mengto OR from:photonstorm OR from:argofowl) filter:links -filter:retweets",
+    "(from:kieranklaassen OR from:apekshik OR from:dannylimanseta OR from:majidmanzarpour OR from:nan_in_space OR from:crtvteknologist) filter:links -filter:retweets"
+  ],
+  "secondHopSeedXHandles": [
+    "emollick",
+    "sobedominik",
+    "rikin_786",
+    "zavrenn",
+    "timourxyz",
+    "kumao_kaihatsu",
+    "nicolamanzini",
+    "20100vancode",
+    "phbo",
+    "nokolig",
+    "andreysuperior",
+    "rubzem"
+  ],
+  "activeXQueryArms": [
+    {
+      "id": "x-threejs-playable",
+      "query": "(#threejs OR three.js) (playable OR \"in your browser\" OR demo) has:links -is:retweet"
+    },
+    {
+      "id": "x-webgpu-world",
+      "query": "(#webgpu OR #webgl) (game OR world OR diorama OR interactive) has:links -is:retweet"
+    },
+    {
+      "id": "x-vibecoded-3d",
+      "query": "(\"built a\" OR \"made a\" OR \"vibecoded\") (3d game OR threejs OR webgpu) (vercel.app OR pages.dev OR github.io OR workers.dev) -is:retweet"
+    },
+    {
+      "id": "x-browser-game-launch",
+      "query": "\"play in your browser\" (3d OR webgl OR threejs OR playcanvas) has:links -is:retweet"
+    }
+  ],
+  "t0Alumni": [
+    {
+      "id": "emollick",
+      "name": "Ethan Mollick",
+      "tier": "T0",
+      "x": "emollick",
+      "github": null,
+      "worldsCount": 5,
+      "peakPrestigeTier": null,
+      "tags": [
+        "interactive-toy",
+        "space",
+        "cyberpunk",
+        "open-world",
+        "racing"
+      ]
+    },
+    {
+      "id": "sobedominik",
+      "name": "Dominik Sobe",
+      "tier": "T0",
+      "x": "sobedominik",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": "2-star",
+      "tags": [
+        "webgl",
+        "surf"
+      ]
+    },
+    {
+      "id": "rikin_786",
+      "name": "Rikin Shah",
+      "tier": "T0",
+      "x": "rikin_786",
+      "github": "rikinshah787",
+      "worldsCount": 1,
+      "peakPrestigeTier": "2-star",
+      "tags": [
+        "threejs",
+        "clay"
+      ]
+    },
+    {
+      "id": "maxliebscher",
+      "name": "Max Liebscher",
+      "tier": "T0",
+      "x": null,
+      "github": "maxliebscher",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "threejs",
+        "drive",
+        "astra-6.3"
+      ]
+    },
+    {
+      "id": "zavrenn",
+      "name": "@zavrenn",
+      "tier": "T0",
+      "x": "zavrenn",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action-game",
+        "craft"
+      ]
+    },
+    {
+      "id": "timourxyz",
+      "name": "Timour Kosters",
+      "tier": "T0",
+      "x": "timourxyz",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "simulation",
+        "interactive-toy"
+      ]
+    },
+    {
+      "id": "kumao_kaihatsu",
+      "name": "Kumao Kaihatsu",
+      "tier": "T0",
+      "x": "kumao_kaihatsu",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action-game",
+        "arcade"
+      ]
+    },
+    {
+      "id": "wyzga",
+      "name": "@wyzga",
+      "tier": "T0",
+      "x": "wyzga",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "retro",
+        "sledding"
+      ]
+    },
+    {
+      "id": "freudix_",
+      "name": "freudix",
+      "tier": "T0",
+      "x": "freudix_",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": "selected",
+      "tags": [
+        "diorama",
+        "racing"
+      ]
+    }
+  ],
+  "t1RepeatShippers": [
+    {
+      "id": "samgcoder",
+      "name": "SamGCoder",
+      "tier": "T1",
+      "x": "samgcoder",
+      "github": "samg-coder",
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "garden",
+        "racing",
+        "webgl",
+        "nature",
+        "cozy"
+      ]
+    },
+    {
+      "id": "flxrnc",
+      "name": "@flxrnc",
+      "tier": "T1",
+      "x": "flxrnc",
+      "github": "flxrnc",
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "cozy",
+        "ocean",
+        "cinema",
+        "surreal"
+      ]
+    },
+    {
+      "id": "lexnlin",
+      "name": "@LexnLin",
+      "tier": "T1",
+      "x": "lexnlin",
+      "github": null,
+      "worldsCount": 7,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "diorama",
+        "city",
+        "cinema",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "chirovisuals",
+      "name": "@chirovisuals",
+      "tier": "T1",
+      "x": "chirovisuals",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "sandbox",
+        "space",
+        "physics"
+      ]
+    },
+    {
+      "id": "senkorasic",
+      "name": "@senkorasic",
+      "tier": "T1",
+      "x": "senkorasic",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "gokayfem",
+      "name": "@gokayfem",
+      "tier": "T1",
+      "x": "gokayfem",
+      "github": "gokayfem",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cinema",
+        "cozy",
+        "driving",
+        "lab",
+        "surreal"
+      ]
+    },
+    {
+      "id": "akella",
+      "name": "@akella",
+      "tier": "T1",
+      "x": "akella",
+      "github": "akella",
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "open-world",
+        "cozy",
+        "lab",
+        "cinema"
+      ]
+    },
+    {
+      "id": "vib3coded",
+      "name": "@vib3coded",
+      "tier": "T1",
+      "x": "vib3coded",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "ocean",
+        "cozy",
+        "nature",
+        "lab",
+        "surreal"
+      ]
+    },
+    {
+      "id": "prasenx",
+      "name": "@prasenx",
+      "tier": "T1",
+      "x": "prasenx",
+      "github": "starknightt",
+      "worldsCount": 9,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "flight",
+        "open-world",
+        "cozy",
+        "ocean"
+      ]
+    },
+    {
+      "id": "explorax_",
+      "name": "@exploraX_",
+      "tier": "T1",
+      "x": "explorax_",
+      "github": "moh4696",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "rezait00",
+      "name": "@RezAIT00",
+      "tier": "T1",
+      "x": "rezait00",
+      "github": "rezait00",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "chetaslua",
+      "name": "ChetasLua",
+      "tier": "T1",
+      "x": "chetaslua",
+      "github": "chetaslua",
+      "worldsCount": 8,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cinema",
+        "world3d",
+        "blender",
+        "threejs",
+        "cozy"
+      ]
+    },
+    {
+      "id": "kevin_t_ngo",
+      "name": "Kevin Ngo",
+      "tier": "T1",
+      "x": "kevin_t_ngo",
+      "github": "kevintngo",
+      "worldsCount": 6,
+      "peakPrestigeTier": null,
+      "tags": [
+        "threejs",
+        "webgl",
+        "open-world",
+        "rpg",
+        "game"
+      ]
+    },
+    {
+      "id": "higgsfield_ai",
+      "name": "@higgsfield_ai",
+      "tier": "T1",
+      "x": "higgsfield_ai",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "loktar00",
+      "name": "@loktar00",
+      "tier": "T1",
+      "x": "loktar00",
+      "github": "loktar00",
+      "worldsCount": 4,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lantern",
+        "sanctuary",
+        "canvas",
+        "webgl",
+        "cozy"
+      ]
+    },
+    {
+      "id": "dylan_ebert_",
+      "name": "@dylan_ebert_",
+      "tier": "T1",
+      "x": "dylan_ebert_",
+      "github": "intsuc",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "music",
+        "surreal",
+        "lab"
+      ]
+    },
+    {
+      "id": "mrdoob",
+      "name": "Ricardo Cabello (mrdoob)",
+      "tier": "T1",
+      "x": "mrdoob",
+      "github": "mrdoob",
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "threejs",
+        "webgpu",
+        "webgl",
+        "pioneer",
+        "cinema"
+      ]
+    },
+    {
+      "id": "xikhar",
+      "name": "@xikhar",
+      "tier": "T1",
+      "x": "xikhar",
+      "github": "xikhar",
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "pixel",
+        "paper",
+        "metroidvania",
+        "craft",
+        "pixel-art"
+      ]
+    },
+    {
+      "id": "blendibyl",
+      "name": "BlendiByl",
+      "tier": "T1",
+      "x": "blendibyl",
+      "github": null,
+      "worldsCount": 17,
+      "peakPrestigeTier": null,
+      "tags": [
+        "web-world",
+        "threejs",
+        "game",
+        "hand-painted",
+        "action"
+      ]
+    },
+    {
+      "id": "mattshumer_",
+      "name": "@mattshumer_",
+      "tier": "T1",
+      "x": "mattshumer_",
+      "github": null,
+      "worldsCount": 10,
+      "peakPrestigeTier": null,
+      "tags": [
+        "open-world",
+        "city",
+        "diorama",
+        "space",
+        "nature"
+      ]
+    },
+    {
+      "id": "oichi_konnyaku",
+      "name": "@oichi_konnyaku",
+      "tier": "T1",
+      "x": "oichi_konnyaku",
+      "github": null,
+      "worldsCount": 5,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "city",
+        "arcade",
+        "sandbox",
+        "nature"
+      ]
+    },
+    {
+      "id": "tetriss112",
+      "name": "@Tetriss112",
+      "tier": "T1",
+      "x": "tetriss112",
+      "github": "tetriss22",
+      "worldsCount": 4,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "sandbox",
+        "space",
+        "hand-painted",
+        "action"
+      ]
+    },
+    {
+      "id": "n1njacodex",
+      "name": "@N1njaCodex",
+      "tier": "T1",
+      "x": "n1njacodex",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "noclipepe",
+      "name": "@noclipepe",
+      "tier": "T1",
+      "x": "noclipepe",
+      "github": null,
+      "worldsCount": 5,
+      "peakPrestigeTier": null,
+      "tags": [
+        "driving",
+        "cozy",
+        "physics",
+        "action",
+        "open-world"
+      ]
+    },
+    {
+      "id": "aravsrinivas",
+      "name": "@AravSrinivas",
+      "tier": "T1",
+      "x": "aravsrinivas",
+      "github": null,
+      "worldsCount": 4,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "space",
+        "cyberpunk",
+        "open-world",
+        "driving"
+      ]
+    },
+    {
+      "id": "aniketjart",
+      "name": "@aniketjart",
+      "tier": "T1",
+      "x": "aniketjart",
+      "github": null,
+      "worldsCount": 4,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cinema",
+        "arcade",
+        "driving",
+        "flight",
+        "action"
+      ]
+    },
+    {
+      "id": "killedbyapixel",
+      "name": "Frank Force",
+      "tier": "T1",
+      "x": "killedbyapixel",
+      "github": "killedbyapixel",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "js13k",
+        "webgl",
+        "myth",
+        "art"
+      ]
+    },
+    {
+      "id": "chongdashu",
+      "name": "@chongdashu",
+      "tier": "T1",
+      "x": "chongdashu",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "racing",
+        "arcade",
+        "physics",
+        "action",
+        "surreal"
+      ]
+    },
+    {
+      "id": "levelsio",
+      "name": "@levelsio",
+      "tier": "T1",
+      "x": "levelsio",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "flight",
+        "ocean",
+        "lab",
+        "arcade",
+        "open-world"
+      ]
+    },
+    {
+      "id": "lbacaj",
+      "name": "@LBacaj",
+      "tier": "T1",
+      "x": "lbacaj",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "diorama",
+        "cozy",
+        "lab",
+        "surreal"
+      ]
+    },
+    {
+      "id": "megyo9",
+      "name": "@megyo9",
+      "tier": "T1",
+      "x": "megyo9",
+      "github": "uemegu",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "webgpu",
+        "fur",
+        "vrm",
+        "3d",
+        "interactive"
+      ]
+    },
+    {
+      "id": "tokifyi",
+      "name": "@tokifyi",
+      "tier": "T1",
+      "x": "tokifyi",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "city",
+        "open-world",
+        "cozy",
+        "nature",
+        "hand-painted"
+      ]
+    },
+    {
+      "id": "0xchuckstock",
+      "name": "@0xChuckstock",
+      "tier": "T1",
+      "x": "0xchuckstock",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "racing",
+        "driving",
+        "arcade",
+        "nature",
+        "cozy"
+      ]
+    },
+    {
+      "id": "_nilni",
+      "name": "@_nilni",
+      "tier": "T1",
+      "x": "_nilni",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action",
+        "sandbox",
+        "hand-painted",
+        "cozy",
+        "nature"
+      ]
+    },
+    {
+      "id": "hashemghaili",
+      "name": "Hashem Al-Ghaili",
+      "tier": "T1",
+      "x": "hashemghaili",
+      "github": "hashem-al-ghaili",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "science",
+        "lab",
+        "xray",
+        "webgl",
+        "surreal"
+      ]
+    },
+    {
+      "id": "0xmovez",
+      "name": "@0xMovez",
+      "tier": "T1",
+      "x": "0xmovez",
+      "github": "0xcodez",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "sandbox",
+        "space",
+        "cinema",
+        "music"
+      ]
+    },
+    {
+      "id": "amirmushich",
+      "name": "@AmirMushich",
+      "tier": "T1",
+      "x": "amirmushich",
+      "github": null,
+      "worldsCount": 3,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action",
+        "shooter",
+        "rpg",
+        "flight",
+        "driving"
+      ]
+    },
+    {
+      "id": "ann_nnng",
+      "name": "@ann_nnng",
+      "tier": "T1",
+      "x": "ann_nnng",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "hand-painted",
+        "cinema",
+        "nature",
+        "cities"
+      ]
+    },
+    {
+      "id": "ryansael",
+      "name": "@RyanSael",
+      "tier": "T1",
+      "x": "ryansael",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "nature",
+        "open-world",
+        "space",
+        "diorama"
+      ]
+    },
+    {
+      "id": "vibecodergaming",
+      "name": "@VibeCoderGaming",
+      "tier": "T1",
+      "x": "vibecodergaming",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "cozy",
+        "diorama",
+        "rpg",
+        "nature"
+      ]
+    },
+    {
+      "id": "alexi430",
+      "name": "@alexi430",
+      "tier": "T1",
+      "x": "alexi430",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "ocean",
+        "racing",
+        "action",
+        "rpg"
+      ]
+    },
+    {
+      "id": "haltakov",
+      "name": "@haltakov",
+      "tier": "T1",
+      "x": "haltakov",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "sandbox",
+        "action",
+        "open-world",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "volobuilds",
+      "name": "@VoloBuilds",
+      "tier": "T1",
+      "x": "volobuilds",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "flight",
+        "action",
+        "open-world",
+        "diorama",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "javitoshi",
+      "name": "@javitoshi",
+      "tier": "T1",
+      "x": "javitoshi",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rpg",
+        "open-world",
+        "arcade",
+        "music",
+        "cozy"
+      ]
+    },
+    {
+      "id": "jasperdeboer",
+      "name": "@jasperdeboer",
+      "tier": "T1",
+      "x": "jasperdeboer",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "flight",
+        "shooter",
+        "open-world",
+        "cozy",
+        "nature"
+      ]
+    },
+    {
+      "id": "renderfiction",
+      "name": "@renderfiction",
+      "tier": "T1",
+      "x": "renderfiction",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "driving",
+        "racing",
+        "arcade",
+        "open-world",
+        "nature"
+      ]
+    },
+    {
+      "id": "fortuneofweb3",
+      "name": "@fortuneofweb3",
+      "tier": "T1",
+      "x": "fortuneofweb3",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "physics",
+        "action",
+        "surreal",
+        "arcade"
+      ]
+    },
+    {
+      "id": "tesanaai",
+      "name": "@TesanaAI",
+      "tier": "T1",
+      "x": "tesanaai",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action",
+        "nature",
+        "open-world",
+        "rpg",
+        "arcade"
+      ]
+    },
+    {
+      "id": "ickack1",
+      "name": "@ickack1",
+      "tier": "T1",
+      "x": "ickack1",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "racing",
+        "pixel-art",
+        "driving",
+        "open-world",
+        "nature"
+      ]
+    },
+    {
+      "id": "aimemecreator",
+      "name": "@AIMemeCreator",
+      "tier": "T1",
+      "x": "aimemecreator",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action",
+        "shooter",
+        "rpg",
+        "racing",
+        "pixel-art"
+      ]
+    },
+    {
+      "id": "primord_io",
+      "name": "@primord_io",
+      "tier": "T1",
+      "x": "primord_io",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "surreal",
+        "hand-painted",
+        "action",
+        "rpg"
+      ]
+    },
+    {
+      "id": "sachinmaya1980",
+      "name": "@sachinmaya1980",
+      "tier": "T1",
+      "x": "sachinmaya1980",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "cozy",
+        "lab",
+        "surreal"
+      ]
+    },
+    {
+      "id": "nicolamanzini",
+      "name": "@nicolamanzini",
+      "tier": "T1",
+      "x": "nicolamanzini",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "lab",
+        "surreal",
+        "city",
+        "cozy"
+      ]
+    },
+    {
+      "id": "20100vancode",
+      "name": "@20100vancode",
+      "tier": "T1",
+      "x": "20100vancode",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "flight",
+        "cozy",
+        "driving",
+        "open-world"
+      ]
+    },
+    {
+      "id": "phbo",
+      "name": "@phbo",
+      "tier": "T1",
+      "x": "phbo",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "nature",
+        "open-world",
+        "lab",
+        "surreal"
+      ]
+    },
+    {
+      "id": "nokolig",
+      "name": "@nokolig",
+      "tier": "T1",
+      "x": "nokolig",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rhythm",
+        "music",
+        "cozy",
+        "surreal",
+        "hand-painted"
+      ]
+    },
+    {
+      "id": "andreysuperior",
+      "name": "@andreysuperior",
+      "tier": "T1",
+      "x": "andreysuperior",
+      "github": "andreysuperiorgit",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "cyberpunk",
+        "sandbox",
+        "physics",
+        "space"
+      ]
+    },
+    {
+      "id": "rubzem",
+      "name": "@Rubzem",
+      "tier": "T1",
+      "x": "rubzem",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "arcade",
+        "cozy",
+        "nature",
+        "ocean",
+        "physics"
+      ]
+    },
+    {
+      "id": "clockendbader",
+      "name": "@clockendbader",
+      "tier": "T1",
+      "x": "clockendbader",
+      "github": "clockendbader",
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "music",
+        "city",
+        "sandbox",
+        "space"
+      ]
+    },
+    {
+      "id": "luisbizarro",
+      "name": "@LuisBizarro",
+      "tier": "T1",
+      "x": "luisbizarro",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "physics",
+        "lab",
+        "space",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "konstantinsaifo",
+      "name": "@konstantinsaifo",
+      "tier": "T1",
+      "x": "konstantinsaifo",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "physics",
+        "cozy",
+        "racing",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "mengto",
+      "name": "@MengTo",
+      "tier": "T1",
+      "x": "mengto",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "nature",
+        "ocean",
+        "diorama",
+        "music"
+      ]
+    },
+    {
+      "id": "photonstorm",
+      "name": "@photonstorm",
+      "tier": "T1",
+      "x": "photonstorm",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "arcade",
+        "racing",
+        "action",
+        "physics",
+        "lab"
+      ]
+    },
+    {
+      "id": "argofowl",
+      "name": "@argofowl",
+      "tier": "T1",
+      "x": "argofowl",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "diorama",
+        "city",
+        "physics",
+        "arcade"
+      ]
+    },
+    {
+      "id": "kieranklaassen",
+      "name": "@kieranklaassen",
+      "tier": "T1",
+      "x": "kieranklaassen",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "music",
+        "cinema",
+        "cozy",
+        "city",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "apekshik",
+      "name": "@apekshik",
+      "tier": "T1",
+      "x": "apekshik",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "hand-painted",
+        "lab",
+        "physics",
+        "sandbox",
+        "diorama"
+      ]
+    },
+    {
+      "id": "dannylimanseta",
+      "name": "@dannylimanseta",
+      "tier": "T1",
+      "x": "dannylimanseta",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "diorama",
+        "open-world",
+        "rpg",
+        "sandbox",
+        "hand-painted"
+      ]
+    },
+    {
+      "id": "majidmanzarpour",
+      "name": "@majidmanzarpour",
+      "tier": "T1",
+      "x": "majidmanzarpour",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "lab",
+        "surreal",
+        "music",
+        "physics"
+      ]
+    },
+    {
+      "id": "nan_in_space",
+      "name": "@nan_in_space",
+      "tier": "T1",
+      "x": "nan_in_space",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "nature",
+        "open-world",
+        "ocean",
+        "space"
+      ]
+    },
+    {
+      "id": "crtvteknologist",
+      "name": "@crtvTeknologist",
+      "tier": "T1",
+      "x": "crtvteknologist",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cinema",
+        "hand-painted",
+        "surreal",
+        "arcade",
+        "racing"
+      ]
+    },
+    {
+      "id": "dilumsanjaya",
+      "name": "@DilumSanjaya",
+      "tier": "T1",
+      "x": "dilumsanjaya",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "physics",
+        "lab",
+        "sandbox",
+        "driving",
+        "space"
+      ]
+    },
+    {
+      "id": "augustcastilio",
+      "name": "@AugustCastilIo",
+      "tier": "T1",
+      "x": "augustcastilio",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "surreal",
+        "cozy",
+        "city",
+        "driving"
+      ]
+    },
+    {
+      "id": "goncalo_canhoto",
+      "name": "@goncalo_canhoto",
+      "tier": "T1",
+      "x": "goncalo_canhoto",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "flight",
+        "cozy",
+        "open-world",
+        "diorama",
+        "city"
+      ]
+    },
+    {
+      "id": "handsher_ngu",
+      "name": "@handsher_NGU",
+      "tier": "T1",
+      "x": "handsher_ngu",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "cozy",
+        "ocean",
+        "flight",
+        "surreal"
+      ]
+    },
+    {
+      "id": "anstapnever",
+      "name": "@anstapnever",
+      "tier": "T1",
+      "x": "anstapnever",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cinema",
+        "action",
+        "surreal",
+        "hand-painted"
+      ]
+    },
+    {
+      "id": "zalo",
+      "name": "@makeshifted",
+      "tier": "T1",
+      "x": "makeshifted",
+      "github": "zalo",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "physics",
+        "webgl",
+        "city",
+        "cozy",
+        "open-world"
+      ]
+    },
+    {
+      "id": "seanpennino",
+      "name": "@seanpennino",
+      "tier": "T1",
+      "x": "seanpennino",
+      "github": null,
+      "worldsCount": 2,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "bruno_simon",
+      "name": "Bruno Simon",
+      "tier": "T1",
+      "x": "bruno_simon",
+      "github": "brunosimon",
+      "worldsCount": 0,
+      "peakPrestigeTier": null,
+      "tags": [
+        "threejs",
+        "pioneer"
+      ]
+    }
+  ],
+  "t2RisingVerified": [
+    {
+      "id": "hakimieiqbal",
+      "name": "@hakimieiqbal",
+      "tier": "T2",
+      "x": "hakimieiqbal",
+      "github": "runtimeterror-dev",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "painszl",
+      "name": "@painszl",
+      "tier": "T2",
+      "x": "painszl",
+      "github": "cxkki",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "sawa-zen",
+      "name": "@sawa-zen",
+      "tier": "T2",
+      "x": "sawa_zen",
+      "github": "sawa-zen",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "morphhyy",
+      "name": "@morphhyy",
+      "tier": "T2",
+      "x": "morphhyy",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "thegameslop",
+      "name": "@TheGameSlop",
+      "tier": "T2",
+      "x": "thegameslop",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "timborovkov",
+      "name": "@TimBorovkov",
+      "tier": "T2",
+      "x": "timborovkov",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "rionaifantasy",
+      "name": "@rionaifantasy",
+      "tier": "T2",
+      "x": "rionaifantasy",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "hey_sucheol",
+      "name": "@hey_sucheol",
+      "tier": "T2",
+      "x": "hey_sucheol",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "saqoosha",
+      "name": "@saqoosha",
+      "tier": "T2",
+      "x": "saqoosha",
+      "github": "saqoosha",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "eshorespaceflt",
+      "name": "@EShoreSpaceflt",
+      "tier": "T2",
+      "x": "eshorespaceflt",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "dmitrocp",
+      "name": "@DmitroCP",
+      "tier": "T2",
+      "x": "dmitrocp",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "buildershivam",
+      "name": "@BuilderShivam",
+      "tier": "T2",
+      "x": "buildershivam",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "adidotdev",
+      "name": "@Adidotdev",
+      "tier": "T2",
+      "x": "adidotdev",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "seftsaint",
+      "name": "@seftsaint",
+      "tier": "T2",
+      "x": "seftsaint",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "itsmetazzdev",
+      "name": "@ItsMeTazzDev",
+      "tier": "T2",
+      "x": "itsmetazzdev",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "aidoga_lab",
+      "name": "@aidoga_lab",
+      "tier": "T2",
+      "x": "aidoga_lab",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "marco_fugaro",
+      "name": "@marco_fugaro",
+      "tier": "T2",
+      "x": "marco_fugaro",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "robindenmark",
+      "name": "@RobinDenmark",
+      "tier": "T2",
+      "x": "robindenmark",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "maxleiter",
+      "name": "@maxleiter",
+      "tier": "T2",
+      "x": "maxleiter",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "czarr122123",
+      "name": "@czarr122123",
+      "tier": "T2",
+      "x": "czarr122123",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "maybeflorent",
+      "name": "@MaybeFlorent",
+      "tier": "T2",
+      "x": "maybeflorent",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "nabekhterev",
+      "name": "@NaBekhterev",
+      "tier": "T2",
+      "x": "nabekhterev",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "joelcomm",
+      "name": "@joelcomm",
+      "tier": "T2",
+      "x": "joelcomm",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "romainhuet",
+      "name": "@romainhuet",
+      "tier": "T2",
+      "x": "romainhuet",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "junchengyan",
+      "name": "@junchengyan",
+      "tier": "T2",
+      "x": "junchengyan",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "cloudberry_08",
+      "name": "@cloudberry_08",
+      "tier": "T2",
+      "x": "cloudberry_08",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "ombrageplays",
+      "name": "@ombrageplays",
+      "tier": "T2",
+      "x": "ombrageplays",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": []
+    },
+    {
+      "id": "gkjohnson",
+      "name": "@gkjohnson",
+      "tier": "T2",
+      "x": "garrettkjohnson",
+      "github": "gkjohnson",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "acceleration",
+        "bounds",
+        "bounds-hierarchy",
+        "bvh",
+        "distance"
+      ]
+    },
+    {
+      "id": "abenoharukas",
+      "name": "@abenoharukas",
+      "tier": "T2",
+      "x": null,
+      "github": "abenoharukas",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "3d",
+        "javascript",
+        "procedural-generation",
+        "shaders",
+        "threejs"
+      ]
+    },
+    {
+      "id": "brianrisk",
+      "name": "@brianrisk",
+      "tier": "T2",
+      "x": "brianrisk",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "myth",
+        "astra-6.3"
+      ]
+    },
+    {
+      "id": "softbearstudios",
+      "name": "@SoftbearStudios",
+      "tier": "T2",
+      "x": "softbearstudios",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "myth",
+        "webgl"
+      ]
+    },
+    {
+      "id": "gorden_sun",
+      "name": "@Gorden_Sun",
+      "tier": "T2",
+      "x": "gorden_sun",
+      "github": "gordensun",
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "ocean",
+        "nature",
+        "cozy",
+        "physics"
+      ]
+    },
+    {
+      "id": "kitakitastar",
+      "name": "@kitakitastar",
+      "tier": "T2",
+      "x": "kitakitastar",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "music",
+        "lab",
+        "cozy",
+        "surreal"
+      ]
+    },
+    {
+      "id": "tadasumen",
+      "name": "@tadasumen",
+      "tier": "T2",
+      "x": "tadasumen",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "diorama",
+        "sandbox",
+        "arcade"
+      ]
+    },
+    {
+      "id": "ragimmusakaev",
+      "name": "@RagimMusakaev",
+      "tier": "T2",
+      "x": "ragimmusakaev",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "surreal",
+        "hand-painted"
+      ]
+    },
+    {
+      "id": "chloeka39867633",
+      "name": "@ChloeKa39867633",
+      "tier": "T2",
+      "x": "chloeka39867633",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "diorama",
+        "action",
+        "pixel-art",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "mycolaos",
+      "name": "@mycolaos",
+      "tier": "T2",
+      "x": "mycolaos",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "diorama",
+        "city"
+      ]
+    },
+    {
+      "id": "underpaid_mom",
+      "name": "@underpaid_mom",
+      "tier": "T2",
+      "x": "underpaid_mom",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "cozy",
+        "open-world"
+      ]
+    },
+    {
+      "id": "taylor_sntx",
+      "name": "@taylor_sntx",
+      "tier": "T2",
+      "x": "taylor_sntx",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "action",
+        "surreal"
+      ]
+    },
+    {
+      "id": "mrsukeruton",
+      "name": "@mrsukeruton",
+      "tier": "T2",
+      "x": "mrsukeruton",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "cozy",
+        "surreal"
+      ]
+    },
+    {
+      "id": "starrftw",
+      "name": "@starrftw",
+      "tier": "T2",
+      "x": "starrftw",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "action",
+        "shooter",
+        "rpg"
+      ]
+    },
+    {
+      "id": "leocooout",
+      "name": "@leocooout",
+      "tier": "T2",
+      "x": "leocooout",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "diorama",
+        "open-world",
+        "arcade"
+      ]
+    },
+    {
+      "id": "southers15",
+      "name": "@Southers15",
+      "tier": "T2",
+      "x": "southers15",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "rpg",
+        "lab"
+      ]
+    },
+    {
+      "id": "philipp",
+      "name": "@Philipp",
+      "tier": "T2",
+      "x": "philipp",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "rpg",
+        "lab"
+      ]
+    },
+    {
+      "id": "fabiensnauwaert",
+      "name": "@fabiensnauwaert",
+      "tier": "T2",
+      "x": "fabiensnauwaert",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "cozy",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "mkronyak",
+      "name": "@mkronyak",
+      "tier": "T2",
+      "x": "mkronyak",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "hand-painted",
+        "action",
+        "arcade",
+        "space",
+        "pixel-art"
+      ]
+    },
+    {
+      "id": "menrva33",
+      "name": "@menrva33",
+      "tier": "T2",
+      "x": "menrva33",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "racing",
+        "driving",
+        "nature"
+      ]
+    },
+    {
+      "id": "dom_scholz",
+      "name": "@dom_scholz",
+      "tier": "T2",
+      "x": "dom_scholz",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "surreal",
+        "lab"
+      ]
+    },
+    {
+      "id": "sebastien_and",
+      "name": "@sebastien_and",
+      "tier": "T2",
+      "x": "sebastien_and",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "browser based, no engine needed",
+        "multiplayer",
+        "strategy",
+        "vibe1up",
+        "vibejam"
+      ]
+    },
+    {
+      "id": "joshua_lyon",
+      "name": "@joshua_lyon",
+      "tier": "T2",
+      "x": "joshua_lyon",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "rpg",
+        "lab"
+      ]
+    },
+    {
+      "id": "yashagl",
+      "name": "@yashagl",
+      "tier": "T2",
+      "x": "yashagl",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rpg",
+        "open-world",
+        "arcade"
+      ]
+    },
+    {
+      "id": "milanm_",
+      "name": "@milanm_",
+      "tier": "T2",
+      "x": "milanm_",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "city",
+        "arcade",
+        "open-world"
+      ]
+    },
+    {
+      "id": "ash_mi_nombre",
+      "name": "@ash_mi_nombre",
+      "tier": "T2",
+      "x": "ash_mi_nombre",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "ocean",
+        "nature",
+        "open-world",
+        "cinema"
+      ]
+    },
+    {
+      "id": "simerdinger_sol",
+      "name": "@simerdinger_sol",
+      "tier": "T2",
+      "x": "simerdinger_sol",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "surreal",
+        "hand-painted"
+      ]
+    },
+    {
+      "id": "nicoborja",
+      "name": "@nicoborja",
+      "tier": "T2",
+      "x": "nicoborja",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rhythm",
+        "music",
+        "city",
+        "cozy",
+        "pixel-art"
+      ]
+    },
+    {
+      "id": "jeonghwan",
+      "name": "@Jeonghwan",
+      "tier": "T2",
+      "x": "jeonghwan",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "diorama",
+        "nature"
+      ]
+    },
+    {
+      "id": "andreeliasdev",
+      "name": "@andreeliasdev",
+      "tier": "T2",
+      "x": "andreeliasdev",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rpg",
+        "open-world",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "louislsvr",
+      "name": "@LouisLsvr",
+      "tier": "T2",
+      "x": "louislsvr",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "ocean",
+        "action"
+      ]
+    },
+    {
+      "id": "radgh",
+      "name": "@radgh",
+      "tier": "T2",
+      "x": "radgh",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rpg",
+        "open-world",
+        "arcade"
+      ]
+    },
+    {
+      "id": "carmelo1up",
+      "name": "@carmelo1up",
+      "tier": "T2",
+      "x": "carmelo1up",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "arcade",
+        "action",
+        "pixel-art"
+      ]
+    },
+    {
+      "id": "badengineer",
+      "name": "@badengineer",
+      "tier": "T2",
+      "x": "badengineer",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "physics",
+        "action",
+        "sandbox",
+        "cozy",
+        "rpg"
+      ]
+    },
+    {
+      "id": "fourfootonelabs",
+      "name": "@FourFootOneLabs",
+      "tier": "T2",
+      "x": "fourfootonelabs",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rpg",
+        "action",
+        "open-world"
+      ]
+    },
+    {
+      "id": "joeycacciatorex",
+      "name": "@joeycacciatorex",
+      "tier": "T2",
+      "x": "joeycacciatorex",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "open-world",
+        "nature",
+        "physics",
+        "shooter"
+      ]
+    },
+    {
+      "id": "theboredzebra",
+      "name": "@theboredzebra",
+      "tier": "T2",
+      "x": "theboredzebra",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "surreal",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "did0f",
+      "name": "@did0f",
+      "tier": "T2",
+      "x": "did0f",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "city",
+        "action",
+        "open-world"
+      ]
+    },
+    {
+      "id": "ledianahoke",
+      "name": "@ledianahoke",
+      "tier": "T2",
+      "x": "ledianahoke",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "diorama",
+        "arcade",
+        "surreal"
+      ]
+    },
+    {
+      "id": "juiced009",
+      "name": "@juiced009",
+      "tier": "T2",
+      "x": "juiced009",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "city",
+        "open-world",
+        "diorama"
+      ]
+    },
+    {
+      "id": "meaux247",
+      "name": "@meaux247",
+      "tier": "T2",
+      "x": "meaux247",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "pixel-art",
+        "cyberpunk"
+      ]
+    },
+    {
+      "id": "johnurbank",
+      "name": "@johnurbank",
+      "tier": "T2",
+      "x": "johnurbank",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rpg",
+        "action",
+        "nature",
+        "open-world"
+      ]
+    },
+    {
+      "id": "arturoalbor",
+      "name": "@arturoalbor",
+      "tier": "T2",
+      "x": "arturoalbor",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "surreal",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "aurelien_gz",
+      "name": "@Aurelien_Gz",
+      "tier": "T2",
+      "x": "aurelien_gz",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "driving",
+        "open-world",
+        "action"
+      ]
+    },
+    {
+      "id": "superjonbear",
+      "name": "@SuperJonBear",
+      "tier": "T2",
+      "x": "superjonbear",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action",
+        "rpg",
+        "shooter"
+      ]
+    },
+    {
+      "id": "aramgev11",
+      "name": "@aramgev11",
+      "tier": "T2",
+      "x": "aramgev11",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "shooter",
+        "open-world",
+        "nature",
+        "physics"
+      ]
+    },
+    {
+      "id": "ilyxxxa",
+      "name": "@ilyxxxa",
+      "tier": "T2",
+      "x": "ilyxxxa",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "surreal",
+        "lab"
+      ]
+    },
+    {
+      "id": "richard_waithe",
+      "name": "@richard_waithe",
+      "tier": "T2",
+      "x": "richard_waithe",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "open-world",
+        "action",
+        "surreal"
+      ]
+    },
+    {
+      "id": "llamamesaito",
+      "name": "@llamamesaito",
+      "tier": "T2",
+      "x": "llamamesaito",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "surreal",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "alhuissi",
+      "name": "@alhuissi",
+      "tier": "T2",
+      "x": "alhuissi",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "diorama",
+        "flight",
+        "sandbox",
+        "surreal"
+      ]
+    },
+    {
+      "id": "br3ts",
+      "name": "@br3ts",
+      "tier": "T2",
+      "x": "br3ts",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "rpg",
+        "lab"
+      ]
+    },
+    {
+      "id": "codivium",
+      "name": "@Codivium",
+      "tier": "T2",
+      "x": "codivium",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "shooter",
+        "surreal"
+      ]
+    },
+    {
+      "id": "22u",
+      "name": "@22u",
+      "tier": "T2",
+      "x": "22u",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "diorama",
+        "city"
+      ]
+    },
+    {
+      "id": "paledustgames",
+      "name": "@paledustgames",
+      "tier": "T2",
+      "x": "paledustgames",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "arcade",
+        "pixel-art",
+        "racing",
+        "space",
+        "action"
+      ]
+    },
+    {
+      "id": "heysmashr",
+      "name": "@heySmashr",
+      "tier": "T2",
+      "x": "heysmashr",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "surreal",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "maciekchmura",
+      "name": "@maciekChmura",
+      "tier": "T2",
+      "x": "maciekchmura",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "sandbox",
+        "rpg",
+        "lab"
+      ]
+    },
+    {
+      "id": "romainsimon",
+      "name": "@romainsimon",
+      "tier": "T2",
+      "x": "romainsimon",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "rpg",
+        "surreal"
+      ]
+    },
+    {
+      "id": "ariescar",
+      "name": "@Ariescar",
+      "tier": "T2",
+      "x": "ariescar",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cyberpunk",
+        "space",
+        "action",
+        "rpg"
+      ]
+    },
+    {
+      "id": "aguycalledjoe_",
+      "name": "@aguycalledjoe_",
+      "tier": "T2",
+      "x": "aguycalledjoe_",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "city",
+        "open-world",
+        "diorama"
+      ]
+    },
+    {
+      "id": "maxgeithe",
+      "name": "@maxgeithe",
+      "tier": "T2",
+      "x": "maxgeithe",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "diorama",
+        "sandbox",
+        "pixel-art"
+      ]
+    },
+    {
+      "id": "valeriogioia",
+      "name": "@valeriogioia",
+      "tier": "T2",
+      "x": "valeriogioia",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "diorama",
+        "action",
+        "cozy",
+        "surreal"
+      ]
+    },
+    {
+      "id": "dev_vinrata",
+      "name": "@dev_vinrata",
+      "tier": "T2",
+      "x": "dev_vinrata",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "rpg",
+        "open-world",
+        "arcade"
+      ]
+    },
+    {
+      "id": "flereadri",
+      "name": "@flereadri",
+      "tier": "T2",
+      "x": "flereadri",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "lab",
+        "cozy",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "felacalana",
+      "name": "@felacalana",
+      "tier": "T2",
+      "x": "felacalana",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "action",
+        "surreal"
+      ]
+    },
+    {
+      "id": "mrreche",
+      "name": "@MrReche",
+      "tier": "T2",
+      "x": "mrreche",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "space",
+        "racing",
+        "physics",
+        "action",
+        "surreal"
+      ]
+    },
+    {
+      "id": "iamchuck504",
+      "name": "@iamchuck504",
+      "tier": "T2",
+      "x": "iamchuck504",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action, adventure, shooter",
+        "vanilla js + canvas 2d",
+        "vibe1up",
+        "vibejam",
+        "vibejam-2026"
+      ]
+    },
+    {
+      "id": "abelsanzdev",
+      "name": "@AbelSanzDev",
+      "tier": "T2",
+      "x": "abelsanzdev",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "open-world",
+        "shooter",
+        "nature",
+        "action"
+      ]
+    },
+    {
+      "id": "gokdeniz_m0607",
+      "name": "@Gokdeniz_M0607",
+      "tier": "T2",
+      "x": "gokdeniz_m0607",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "ocean",
+        "action",
+        "nature",
+        "sandbox",
+        "surreal"
+      ]
+    },
+    {
+      "id": "sfaber34",
+      "name": "@sfaber34",
+      "tier": "T2",
+      "x": "sfaber34",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "cozy",
+        "flight",
+        "pixel-art",
+        "action",
+        "open-world"
+      ]
+    },
+    {
+      "id": "baumant",
+      "name": "@baumant",
+      "tier": "T2",
+      "x": "baumant",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "nature",
+        "ocean",
+        "action"
+      ]
+    },
+    {
+      "id": "_noahwhiteson",
+      "name": "@_NoahWhiteson",
+      "tier": "T2",
+      "x": "_noahwhiteson",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "action",
+        "shooter",
+        "arcade"
+      ]
+    },
+    {
+      "id": "ivancorreces",
+      "name": "@ivancorreces",
+      "tier": "T2",
+      "x": "ivancorreces",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "physics",
+        "lab",
+        "space"
+      ]
+    },
+    {
+      "id": "daniel",
+      "name": "@daniel",
+      "tier": "T2",
+      "x": "daniel",
+      "github": null,
+      "worldsCount": 1,
+      "peakPrestigeTier": null,
+      "tags": [
+        "flight",
+        "cinema",
+        "rpg",
+        "surreal",
+        "open-world"
+      ]
+    }
+  ]
+}

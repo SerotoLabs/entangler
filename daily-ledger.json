@@ -1,0 +1,90 @@
+{
+  "version": "1.0-patio-daily-ledger",
+  "updatedAt": "2026-12-25T11:20:37.009Z",
+  "runCount": 3,
+  "site": "https://patio.sh",
+  "endpoints": {
+    "briefingMarkdown": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/GROK_BRIEFING.md",
+    "creatorWatchlistJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/creator-watchlist.json",
+    "knownWorldsJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/known-worlds.json",
+    "dailyLedgerJson": "https://raw.githubusercontent.com/SerotoLabs/patio-grok-bridge/main/daily-ledger.json",
+    "submitWorldRest": "https://patio.sh/api/capture",
+    "liveQueueRest": "https://patio.sh/api/queue",
+    "mcpServer": "https://patio.sh/mcp",
+    "llmsTxt": "https://patio.sh/llms.txt",
+    "grokDropIssues": "https://github.com/SerotoLabs/patio-grok-bridge/issues"
+  },
+  "graphStats": {
+    "trackedCreatorsPublic": 752,
+    "t0Alumni": 9,
+    "t1RepeatShippers": 103,
+    "t2ProspectiveBuilders": 640,
+    "reachableXHandles": 655,
+    "reachableGithubHandles": 125,
+    "totalEdges": 68,
+    "xSecondHopEdges": 0
+  },
+  "dailyDoseEpisodes": [
+    {
+      "episodeNumber": 3,
+      "episodeDate": "2026-12-25",
+      "title": "Patio Daily Dose #3: 5 playable 3D web worlds",
+      "slugs": [
+        "second-reef",
+        "the-pile",
+        "miettes",
+        "sanki-90",
+        "murmuration-simulator"
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "episodeDate": "2026-12-24",
+      "title": "Patio Daily Dose #2: Zangeki Tofu, Times Table, Crumb Thief",
+      "slugs": [
+        "zangeki-tofu",
+        "times-table",
+        "crumb-thief"
+      ]
+    },
+    {
+      "episodeNumber": 1,
+      "episodeDate": "2026-12-24",
+      "title": "Three browser worlds you can play right now",
+      "slugs": [
+        "times-table",
+        "crumb-thief",
+        "zangeki-tofu"
+      ]
+    }
+  ],
+  "arenaLeaderboard": [
+    {
+      "slug": "second-reef",
+      "title": "Second Reef",
+      "url": "https://secondreef.surf/",
+      "worldType": "action-game",
+      "btRating": 1649,
+      "prestigeTier": "2-star",
+      "updatedAt": "2026-12-25T04:52:43.808Z"
+    },
+    {
+      "slug": "the-pile",
+      "title": "The Pile",
+      "url": "https://rikinshah787.github.io/the-pile/",
+      "worldType": "action-game",
+      "btRating": 1605,
+      "prestigeTier": "2-star",
+      "updatedAt": "2026-12-25T04:52:43.808Z"
+    },
+    {
+      "slug": "miettes",
+      "title": "Miettes",
+      "url": "https://miettes.freudix.studio/",
+      "worldType": "action-game",
+      "btRating": 1386,
+      "prestigeTier": "selected",
+      "updatedAt": "2026-12-25T04:52:43.808Z"
+    }
+  ]
+}
