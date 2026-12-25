@@ -1,12 +1,22 @@
 {
-  "version": "1.0-patio-engagement-feed",
-  "updatedAt": "2026-12-25T12:10:00.145Z",
+  "version": "1.1-patio-engagement-feed",
+  "updatedAt": "2026-12-25T15:07:56.353Z",
+  "scoringNaming": "Patio Score (out of 5)",
+  "subscoreLegend": {
+    "scale": "1-5 (real L4 GPU playtest rubric — no invented or synthetic scores)",
+    "visuals": "directionCohesion (Direction & Art)",
+    "feel": "toyFeel (Tactile Controls & Feel)",
+    "originality": "originalityConstraint (Originality & Scope)",
+    "instantPlay": "ftueSpeed (15s First-Play / Load & Onboarding Speed)"
+  },
   "policy": {
-    "directReplyToCreator": "Track B human voice only (X & Threads). Lead with ONE concrete firsthand visual/gameplay detail from playtestHighlights. Never quote raw numeric scores, grades, or Arena-Rank Elo directly at creators.",
-    "dailyDoseSelfReplyThread": "Concrete playtest evaluation, Arena-Rank prestige tier / BT rating, and direct playable URLs belong in Patio's own Daily Dose self-reply thread and YouTube descriptions."
+    "directReplyToCreator": "Track B human voice only (X & Threads). Lead with ONE concrete firsthand visual/gameplay detail from playtestHighlights. Never quote raw Patio Score or subscores directly at creators.",
+    "dailyDoseSelfReplyThread": "Show the unified Patio Score (out of 5) + 4-pillar subscore breakdown and direct playable URL inside Patio's own Daily Dose self-reply thread and YouTube descriptions."
   },
   "counts": {
     "totalItems": 10,
+    "withPatioScore": 10,
+    "withSubscores": 8,
     "withDirectXPost": 7,
     "withDirectThreadsPost": 0,
     "withCreatorThreadsHandle": 0
@@ -33,6 +43,25 @@
         "threadsPostUrl": null,
         "otherPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
       },
+      "patioScore": 4.53,
+      "score5": 4.53,
+      "subscores": {
+        "visuals": 5,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 5
+      },
+      "rubricSubscores": {
+        "hookAppeal": 5,
+        "ftueSpeed": 5,
+        "toyFeel": 4,
+        "loopTension": 4,
+        "originalityConstraint": 5,
+        "directionCohesion": 5,
+        "audioSoundscape": 4,
+        "webCraftAntiSlop": 5
+      },
+      "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -49,7 +78,7 @@
       ],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": "the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft",
         "alternateReplyAngles": [
           {
@@ -67,10 +96,15 @@
         ]
       },
       "tierSignal": {
-        "jamGrade": "S",
-        "prestigeTier": "2-star",
-        "btRating": 1649,
+        "patioScore": 4.53,
         "score5": 4.53,
+        "subscores": {
+          "visuals": 5,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 5
+        },
+        "jamGrade": "S",
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -97,6 +131,25 @@
         "threadsPostUrl": null,
         "otherPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
       },
+      "patioScore": 4.03,
+      "score5": 4.03,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 4
+      },
+      "rubricSubscores": {
+        "hookAppeal": 5,
+        "ftueSpeed": 4,
+        "toyFeel": 4,
+        "loopTension": 3,
+        "originalityConstraint": 5,
+        "directionCohesion": 4,
+        "audioSoundscape": 3,
+        "webCraftAntiSlop": 5
+      },
+      "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -113,7 +166,7 @@
       ],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": "the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set",
         "alternateReplyAngles": [
           {
@@ -131,10 +184,15 @@
         ]
       },
       "tierSignal": {
-        "jamGrade": "A",
-        "prestigeTier": "2-star",
-        "btRating": 1605,
+        "patioScore": 4.03,
         "score5": 4.03,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 4
+        },
+        "jamGrade": "A",
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -161,6 +219,25 @@
         "threadsPostUrl": null,
         "otherPostUrl": "https://x.com/freudix_/status/2135733556672667804"
       },
+      "patioScore": 3.79,
+      "score5": 3.79,
+      "subscores": {
+        "visuals": 5,
+        "feel": 4,
+        "originality": 4,
+        "instantPlay": 3
+      },
+      "rubricSubscores": {
+        "hookAppeal": 5,
+        "ftueSpeed": 3,
+        "toyFeel": 4,
+        "loopTension": 3,
+        "originalityConstraint": 4,
+        "directionCohesion": 5,
+        "audioSoundscape": 2,
+        "webCraftAntiSlop": 5
+      },
+      "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -177,7 +254,7 @@
       ],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": "The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.",
         "alternateReplyAngles": [
           {
@@ -195,10 +272,15 @@
         ]
       },
       "tierSignal": {
-        "jamGrade": "A",
-        "prestigeTier": "selected",
-        "btRating": 1386,
+        "patioScore": 3.79,
         "score5": 3.79,
+        "subscores": {
+          "visuals": 5,
+          "feel": 4,
+          "originality": 4,
+          "instantPlay": 3
+        },
+        "jamGrade": "A",
         "mobileSocialReady": true,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -225,6 +307,25 @@
         "threadsPostUrl": null,
         "otherPostUrl": "https://x.com/wyzga/status/2136155480435150903"
       },
+      "patioScore": 3.46,
+      "score5": 3.46,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 3
+      },
+      "rubricSubscores": {
+        "hookAppeal": 4,
+        "ftueSpeed": 3,
+        "toyFeel": 4,
+        "loopTension": 3,
+        "originalityConstraint": 5,
+        "directionCohesion": 4,
+        "audioSoundscape": 1,
+        "webCraftAntiSlop": 3
+      },
+      "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -241,7 +342,7 @@
       ],
       "verifiedGameElevatingBug": "Large black circular cutout voids with red fringing appear across the center of the viewport, obscuring the snow hill and backdrop.",
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": "That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.",
         "alternateReplyAngles": [
           {
@@ -259,10 +360,15 @@
         ]
       },
       "tierSignal": {
+        "patioScore": 3.46,
+        "score5": 3.46,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 3
+        },
         "jamGrade": "B",
-        "prestigeTier": null,
-        "btRating": null,
-        "score5": null,
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -289,6 +395,25 @@
         "threadsPostUrl": null,
         "otherPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
       },
+      "patioScore": 3.37,
+      "score5": 3.37,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 4,
+        "instantPlay": 2
+      },
+      "rubricSubscores": {
+        "hookAppeal": 4,
+        "ftueSpeed": 2,
+        "toyFeel": 4,
+        "loopTension": 3,
+        "originalityConstraint": 4,
+        "directionCohesion": 4,
+        "audioSoundscape": 1,
+        "webCraftAntiSlop": 4
+      },
+      "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -301,7 +426,7 @@
       ],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": "ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes",
         "alternateReplyAngles": [
           {
@@ -315,10 +440,15 @@
         ]
       },
       "tierSignal": {
+        "patioScore": 3.37,
+        "score5": 3.37,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 4,
+          "instantPlay": 2
+        },
         "jamGrade": "B",
-        "prestigeTier": null,
-        "btRating": null,
-        "score5": null,
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -345,6 +475,25 @@
         "threadsPostUrl": null,
         "otherPostUrl": null
       },
+      "patioScore": 4.08,
+      "score5": 4.08,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 4
+      },
+      "rubricSubscores": {
+        "hookAppeal": 5,
+        "ftueSpeed": 4,
+        "toyFeel": 4,
+        "loopTension": 4,
+        "originalityConstraint": 5,
+        "directionCohesion": 4,
+        "audioSoundscape": 2,
+        "webCraftAntiSlop": 4
+      },
+      "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -361,7 +510,7 @@
       ],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": "that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface",
         "alternateReplyAngles": [
           {
@@ -379,74 +528,15 @@
         ]
       },
       "tierSignal": {
-        "jamGrade": "A",
-        "prestigeTier": null,
-        "btRating": null,
-        "score5": null,
-        "mobileSocialReady": false,
-        "useRawScoreInDirectReply": false,
-        "useRawScoreInDailyDoseThread": true
-      }
-    },
-    {
-      "slug": "crumb-thief",
-      "title": "Crumb Thief",
-      "url": "https://crumb-thief.zavrenn.workers.dev/",
-      "patioUrl": "https://patio.sh/w/crumb-thief",
-      "worldType": "unknown",
-      "episodeNumber": 2,
-      "episodeDate": "2026-12-24",
-      "creator": {
-        "name": "@zavrenn",
-        "xHandle": "zavrenn",
-        "xProfileUrl": "https://x.com/zavrenn",
-        "threadsHandle": null,
-        "threadsProfileUrl": null,
-        "github": null
-      },
-      "originalPosts": {
-        "xPostUrl": null,
-        "threadsPostUrl": null,
-        "otherPostUrl": null
-      },
-      "playtestHighlights": [
-        {
-          "kind": "micro-craft-catch",
-          "detail": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth."
+        "patioScore": 4.08,
+        "score5": 4.08,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 4
         },
-        {
-          "kind": "playable-moment",
-          "detail": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
-        },
-        {
-          "kind": "design-spark",
-          "detail": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
-        }
-      ],
-      "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene.",
-      "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
-        "primaryReplyAngle": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.",
-        "alternateReplyAngles": [
-          {
-            "kind": "playable-moment",
-            "text": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
-          },
-          {
-            "kind": "design-spark",
-            "text": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
-          }
-        ],
-        "supportedChannels": [
-          "x",
-          "threads"
-        ]
-      },
-      "tierSignal": {
         "jamGrade": "A",
-        "prestigeTier": null,
-        "btRating": null,
-        "score5": null,
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -473,6 +563,25 @@
         "threadsPostUrl": null,
         "otherPostUrl": null
       },
+      "patioScore": 4.03,
+      "score5": 4.03,
+      "subscores": {
+        "visuals": 4,
+        "feel": 3,
+        "originality": 5,
+        "instantPlay": 4
+      },
+      "rubricSubscores": {
+        "hookAppeal": 5,
+        "ftueSpeed": 4,
+        "toyFeel": 3,
+        "loopTension": 4,
+        "originalityConstraint": 5,
+        "directionCohesion": 4,
+        "audioSoundscape": 3,
+        "webCraftAntiSlop": 5
+      },
+      "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
       "playtestHighlights": [
         {
           "kind": "micro-craft-catch",
@@ -489,7 +598,7 @@
       ],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": "the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits",
         "alternateReplyAngles": [
           {
@@ -507,10 +616,103 @@
         ]
       },
       "tierSignal": {
+        "patioScore": 4.03,
+        "score5": 4.03,
+        "subscores": {
+          "visuals": 4,
+          "feel": 3,
+          "originality": 5,
+          "instantPlay": 4
+        },
         "jamGrade": "A",
-        "prestigeTier": null,
-        "btRating": null,
-        "score5": null,
+        "mobileSocialReady": false,
+        "useRawScoreInDirectReply": false,
+        "useRawScoreInDailyDoseThread": true
+      }
+    },
+    {
+      "slug": "crumb-thief",
+      "title": "Crumb Thief",
+      "url": "https://crumb-thief.zavrenn.workers.dev/",
+      "patioUrl": "https://patio.sh/w/crumb-thief",
+      "worldType": "unknown",
+      "episodeNumber": 2,
+      "episodeDate": "2026-12-24",
+      "creator": {
+        "name": "@zavrenn",
+        "xHandle": "zavrenn",
+        "xProfileUrl": "https://x.com/zavrenn",
+        "threadsHandle": null,
+        "threadsProfileUrl": null,
+        "github": null
+      },
+      "originalPosts": {
+        "xPostUrl": null,
+        "threadsPostUrl": null,
+        "otherPostUrl": null
+      },
+      "patioScore": 3.33,
+      "score5": 3.33,
+      "subscores": {
+        "visuals": 4,
+        "feel": 3,
+        "originality": 3,
+        "instantPlay": 3
+      },
+      "rubricSubscores": {
+        "hookAppeal": 4,
+        "ftueSpeed": 3,
+        "toyFeel": 3,
+        "loopTension": null,
+        "originalityConstraint": 3,
+        "directionCohesion": 4,
+        "audioSoundscape": 3,
+        "webCraftAntiSlop": 4
+      },
+      "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
+      "playtestHighlights": [
+        {
+          "kind": "micro-craft-catch",
+          "detail": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth."
+        },
+        {
+          "kind": "playable-moment",
+          "detail": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
+        },
+        {
+          "kind": "design-spark",
+          "detail": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
+        }
+      ],
+      "verifiedGameElevatingBug": "WebAudio initializes multiple source nodes but produces zero audible sound across the scene.",
+      "engagementHooks": {
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
+        "primaryReplyAngle": "Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.",
+        "alternateReplyAngles": [
+          {
+            "kind": "playable-moment",
+            "text": "Watching those pink paws slide the chocolate chip chunk right under the red keycap makes the keyboard feel alive."
+          },
+          {
+            "kind": "design-spark",
+            "text": "Having neighboring F1 and F2 keys clack and startle the little thief back into hiding would turn the desk into a full playground."
+          }
+        ],
+        "supportedChannels": [
+          "x",
+          "threads"
+        ]
+      },
+      "tierSignal": {
+        "patioScore": 3.33,
+        "score5": 3.33,
+        "subscores": {
+          "visuals": 4,
+          "feel": 3,
+          "originality": 3,
+          "instantPlay": 3
+        },
+        "jamGrade": "B",
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -537,10 +739,15 @@
         "threadsPostUrl": null,
         "otherPostUrl": "https://github.com/maxliebscher/KonstruktJS"
       },
+      "patioScore": 3.67,
+      "score5": 3.67,
+      "subscores": null,
+      "rubricSubscores": null,
+      "scoreLine": "Patio Score: 3.67/5",
       "playtestHighlights": [],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": null,
         "alternateReplyAngles": [],
         "supportedChannels": [
@@ -549,10 +756,10 @@
         ]
       },
       "tierSignal": {
-        "jamGrade": "A",
-        "prestigeTier": null,
-        "btRating": null,
+        "patioScore": 3.67,
         "score5": 3.67,
+        "subscores": null,
+        "jamGrade": "A",
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true
@@ -579,10 +786,15 @@
         "threadsPostUrl": null,
         "otherPostUrl": "https://github.com/SamG-Coder/instar"
       },
+      "patioScore": 3.5,
+      "score5": 3.5,
+      "subscores": null,
+      "rubricSubscores": null,
+      "scoreLine": "Patio Score: 3.50/5",
       "playtestHighlights": [],
       "verifiedGameElevatingBug": null,
       "engagementHooks": {
-        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw scores/grades in direct replies to creators.",
+        "directReplyRule": "Use ONE concrete firsthand detail; write like a real player noticing craft; do NOT quote raw Patio Score or subscores in direct replies to creators.",
         "primaryReplyAngle": null,
         "alternateReplyAngles": [],
         "supportedChannels": [
@@ -591,10 +803,10 @@
         ]
       },
       "tierSignal": {
-        "jamGrade": "B",
-        "prestigeTier": null,
-        "btRating": null,
+        "patioScore": 3.5,
         "score5": 3.5,
+        "subscores": null,
+        "jamGrade": "B",
         "mobileSocialReady": false,
         "useRawScoreInDirectReply": false,
         "useRawScoreInDailyDoseThread": true

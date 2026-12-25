@@ -1,9 +1,9 @@
 {
-  "version": "1.2-patio-known-worlds",
-  "updatedAt": "2026-12-25T12:10:00.145Z",
+  "version": "1.3-patio-known-worlds",
+  "updatedAt": "2026-12-25T15:07:56.353Z",
   "counts": {
-    "canonicalUrls": 1351,
-    "tweetIds": 223,
+    "canonicalUrls": 1352,
+    "tweetIds": 224,
     "featuredSlugs": 8
   },
   "featuredSlugs": [
@@ -23,7 +23,7 @@
       "url": "https://samg-coder.github.io/instar/",
       "creator": "@samg-coder",
       "worldType": "interactive-toy",
-      "prestigeTier": null,
+      "patioScore": 3.5,
       "discoveredAt": "2026-12-25T04:10:58.213Z"
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://maxliebscher.github.io/KonstruktJS/",
       "creator": "@maxliebscher",
       "worldType": "unknown",
-      "prestigeTier": null,
+      "patioScore": 3.67,
       "discoveredAt": "2026-12-24T19:48:32.530Z"
     }
   ],
@@ -266,6 +266,7 @@
     "chuanren.me/ski?lang=en",
     "chuanren.me/tennis?lang=en",
     "chuzo40.netlify.app/",
+    "claude-rome.surge.sh/",
     "claude.ai/artifact/2EG6xAyrnrN7CMPs8PSLLA",
     "claude.ai/artifact/6V1cX7KTosdZHzBCVxYxMo",
     "claude.ai/artifact/6wnRPNLtZmjTYVZv4Hepnc",
@@ -1607,6 +1608,7 @@
     "2135779173344194869",
     "2135794896464396590",
     "2135809222478909569",
+    "2135869246626230732",
     "2135893237080441136",
     "2136043066116935906",
     "2136071388855251072",

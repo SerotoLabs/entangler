@@ -1,8 +1,26 @@
 {
-  "version": "1.2-patio-daily-ledger",
-  "updatedAt": "2026-12-25T12:10:00.145Z",
+  "version": "1.3-patio-daily-ledger",
+  "updatedAt": "2026-12-25T15:07:56.353Z",
   "runCount": 3,
   "site": "https://patio.sh",
+  "scoringModel": {
+    "publicName": "Patio Score",
+    "scale": "1-5",
+    "subscoreLegend": {
+      "scale": "1-5 (real L4 GPU playtest rubric — no invented or synthetic scores)",
+      "visuals": "directionCohesion (Direction & Art)",
+      "feel": "toyFeel (Tactile Controls & Feel)",
+      "originality": "originalityConstraint (Originality & Scope)",
+      "instantPlay": "ftueSpeed (15s First-Play / Load & Onboarding Speed)"
+    },
+    "deprecatedPublicLabels": [
+      "Patio Select",
+      "selected",
+      "1-star",
+      "2-star",
+      "3-star"
+    ]
+  },
   "contentStrategy": {
     "mode": "daily-dose-edited-episodes",
     "singleWorldRawDumpsPaused": true,
@@ -12,7 +30,7 @@
       "youtube-shorts-9x16",
       "youtube-daily-dose-16x9"
     ],
-    "scoreDisplayPolicy": "Keep raw grades/BT scores out of direct replies to creators; include concrete playtest evaluations & Patio ratings inside Daily Dose self-reply threads and YouTube descriptions."
+    "scoreDisplayPolicy": "Use unified Patio Score (out of 5) + 4-pillar subscores inside Daily Dose self-reply threads and YouTube descriptions. Keep raw scores out of direct replies to creators."
   },
   "endpoints": {
     "briefingMarkdown": "https://raw.githubusercontent.com/SerotoLabs/entangler/main/BRIEFING.md",
@@ -27,11 +45,11 @@
     "dropIssues": "https://github.com/SerotoLabs/entangler/issues"
   },
   "graphStats": {
-    "trackedCreatorsPublic": 752,
+    "trackedCreatorsPublic": 753,
     "t0Alumni": 9,
-    "t1RepeatShippers": 103,
+    "t1RepeatShippers": 104,
     "t2ProspectiveBuilders": 640,
-    "reachableXHandles": 655,
+    "reachableXHandles": 658,
     "reachableThreadsHandles": 0,
     "reachableGithubHandles": 125,
     "totalEdges": 68,
@@ -40,6 +58,8 @@
   },
   "engagementFeedSummary": {
     "totalItems": 10,
+    "withPatioScore": 10,
+    "withSubscores": 8,
     "withDirectXPost": 7,
     "withDirectThreadsPost": 0,
     "withCreatorThreadsHandle": 0
@@ -70,10 +90,25 @@
           "threadsPostUrl": null,
           "otherPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
         },
-        "jamGrade": "S",
-        "prestigeTier": "2-star",
-        "btRating": 1649,
+        "patioScore": 4.53,
         "score5": 4.53,
+        "subscores": {
+          "visuals": 5,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 5
+        },
+        "rubricSubscores": {
+          "hookAppeal": 5,
+          "ftueSpeed": 5,
+          "toyFeel": 4,
+          "loopTension": 4,
+          "originalityConstraint": 5,
+          "directionCohesion": 5,
+          "audioSoundscape": 4,
+          "webCraftAntiSlop": 5
+        },
+        "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -103,10 +138,25 @@
           "threadsPostUrl": null,
           "otherPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
         },
-        "jamGrade": "A",
-        "prestigeTier": "2-star",
-        "btRating": 1605,
+        "patioScore": 4.03,
         "score5": 4.03,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 4
+        },
+        "rubricSubscores": {
+          "hookAppeal": 5,
+          "ftueSpeed": 4,
+          "toyFeel": 4,
+          "loopTension": 3,
+          "originalityConstraint": 5,
+          "directionCohesion": 4,
+          "audioSoundscape": 3,
+          "webCraftAntiSlop": 5
+        },
+        "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -136,10 +186,25 @@
           "threadsPostUrl": null,
           "otherPostUrl": "https://x.com/freudix_/status/2135733556672667804"
         },
-        "jamGrade": "A",
-        "prestigeTier": "selected",
-        "btRating": 1386,
+        "patioScore": 3.79,
         "score5": 3.79,
+        "subscores": {
+          "visuals": 5,
+          "feel": 4,
+          "originality": 4,
+          "instantPlay": 3
+        },
+        "rubricSubscores": {
+          "hookAppeal": 5,
+          "ftueSpeed": 3,
+          "toyFeel": 4,
+          "loopTension": 3,
+          "originalityConstraint": 4,
+          "directionCohesion": 5,
+          "audioSoundscape": 2,
+          "webCraftAntiSlop": 5
+        },
+        "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -169,10 +234,25 @@
           "threadsPostUrl": null,
           "otherPostUrl": "https://x.com/wyzga/status/2136155480435150903"
         },
-        "jamGrade": "B",
-        "prestigeTier": null,
-        "btRating": null,
-        "score5": null,
+        "patioScore": 3.46,
+        "score5": 3.46,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 3
+        },
+        "rubricSubscores": {
+          "hookAppeal": 4,
+          "ftueSpeed": 3,
+          "toyFeel": 4,
+          "loopTension": 3,
+          "originalityConstraint": 5,
+          "directionCohesion": 4,
+          "audioSoundscape": 1,
+          "webCraftAntiSlop": 3
+        },
+        "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -202,10 +282,25 @@
           "threadsPostUrl": null,
           "otherPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
         },
-        "jamGrade": "B",
-        "prestigeTier": null,
-        "btRating": null,
-        "score5": null,
+        "patioScore": 3.37,
+        "score5": 3.37,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 4,
+          "instantPlay": 2
+        },
+        "rubricSubscores": {
+          "hookAppeal": 4,
+          "ftueSpeed": 2,
+          "toyFeel": 4,
+          "loopTension": 3,
+          "originalityConstraint": 4,
+          "directionCohesion": 4,
+          "audioSoundscape": 1,
+          "webCraftAntiSlop": 4
+        },
+        "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
         "playtestHighlights": [
           {
             "kind": "micro-craft-catch",
@@ -223,7 +318,15 @@
       {
         "replyIndex": 1,
         "slug": "second-reef",
-        "text": "1/5 Second Reef by @sobedominik (Patio 2-star · BT 1649) — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft Play: https://patio.sh/w/second-reef",
+        "text": "1/5 Second Reef by @sobedominik — Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5). the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft Play: https://patio.sh/w/second-reef",
+        "patioScore": 4.53,
+        "subscores": {
+          "visuals": 5,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 5
+        },
+        "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
         "patioUrl": "https://patio.sh/w/second-reef",
         "directUrl": "https://secondreef.surf/",
         "creatorXPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
@@ -231,7 +334,15 @@
       {
         "replyIndex": 2,
         "slug": "the-pile",
-        "text": "2/5 The Pile by @rikin_786 (Patio 2-star · BT 1605) — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set Play: https://patio.sh/w/the-pile",
+        "text": "2/5 The Pile by @rikin_786 — Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4). the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set Play: https://patio.sh/w/the-pile",
+        "patioScore": 4.03,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 4
+        },
+        "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
         "patioUrl": "https://patio.sh/w/the-pile",
         "directUrl": "https://rikinshah787.github.io/the-pile/",
         "creatorXPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
@@ -239,7 +350,15 @@
       {
         "replyIndex": 3,
         "slug": "miettes",
-        "text": "3/5 Miettes by @freudix_ (Patio selected · BT 1386) — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. Play: https://patio.sh/w/miettes",
+        "text": "3/5 Miettes by @freudix_ — Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3). The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. Play: https://patio.sh/w/miettes",
+        "patioScore": 3.79,
+        "subscores": {
+          "visuals": 5,
+          "feel": 4,
+          "originality": 4,
+          "instantPlay": 3
+        },
+        "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
         "patioUrl": "https://patio.sh/w/miettes",
         "directUrl": "https://miettes.freudix.studio/",
         "creatorXPostUrl": "https://x.com/freudix_/status/2135733556672667804"
@@ -247,7 +366,15 @@
       {
         "replyIndex": 4,
         "slug": "sanki-90",
-        "text": "4/5 Sanki ’90 by @wyzga (Patio Grade B) — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. Play: https://patio.sh/w/sanki-90",
+        "text": "4/5 Sanki ’90 by @wyzga — Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3). That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. Play: https://patio.sh/w/sanki-90",
+        "patioScore": 3.46,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 5,
+          "instantPlay": 3
+        },
+        "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
         "patioUrl": "https://patio.sh/w/sanki-90",
         "directUrl": "https://web.wyzga.com/sanki90/",
         "creatorXPostUrl": "https://x.com/wyzga/status/2136155480435150903"
@@ -255,7 +382,15 @@
       {
         "replyIndex": 5,
         "slug": "murmuration-simulator",
-        "text": "5/5 Murmuration Simulator: Birds of a feather by @timourxyz (Patio Grade B) — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes Play: https://patio.sh/w/murmuration-simulator",
+        "text": "5/5 Murmuration Simulator: Birds of a feather by @timourxyz — Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2). ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes Play: https://patio.sh/w/murmuration-simulator",
+        "patioScore": 3.37,
+        "subscores": {
+          "visuals": 4,
+          "feel": 4,
+          "originality": 4,
+          "instantPlay": 2
+        },
+        "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
         "patioUrl": "https://patio.sh/w/murmuration-simulator",
         "directUrl": "https://www.timourkosters.com/explorations/murmuration-simulator",
         "creatorXPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
@@ -271,7 +406,7 @@
         "00:27 Sanki ’90 (@wyzga)",
         "00:36 Murmuration Simulator: Birds of a feather (@timourxyz)"
       ],
-      "description": "Every world in Patio Daily Dose #3 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 5 worlds:\n1. Second Reef by @sobedominik [2-star, BT 1649]: https://patio.sh/w/second-reef — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft\n2. The Pile by @rikin_786 [2-star, BT 1605]: https://patio.sh/w/the-pile — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set\n3. Miettes by @freudix_ [selected, BT 1386]: https://patio.sh/w/miettes — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.\n4. Sanki ’90 by @wyzga [Grade B]: https://patio.sh/w/sanki-90 — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.\n5. Murmuration Simulator: Birds of a feather by @timourxyz [Grade B]: https://patio.sh/w/murmuration-simulator — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes\n\nChapters:\n00:00 Second Reef (@sobedominik)\n00:09 The Pile (@rikin_786)\n00:18 Miettes (@freudix_)\n00:27 Sanki ’90 (@wyzga)\n00:36 Murmuration Simulator: Birds of a feather (@timourxyz)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+      "description": "Every world in Patio Daily Dose #3 runs free in your browser — zero download, zero login wall, L4 GPU playtested on Patio (https://patio.sh).\n\nPlay all 5 worlds:\n1. Second Reef by @sobedominik [Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)]: https://patio.sh/w/second-reef — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft\n2. The Pile by @rikin_786 [Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)]: https://patio.sh/w/the-pile — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set\n3. Miettes by @freudix_ [Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)]: https://patio.sh/w/miettes — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.\n4. Sanki ’90 by @wyzga [Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)]: https://patio.sh/w/sanki-90 — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.\n5. Murmuration Simulator: Birds of a feather by @timourxyz [Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)]: https://patio.sh/w/murmuration-simulator — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes\n\nChapters:\n00:00 Second Reef (@sobedominik)\n00:09 The Pile (@rikin_786)\n00:18 Miettes (@freudix_)\n00:27 Sanki ’90 (@wyzga)\n00:36 Murmuration Simulator: Birds of a feather (@timourxyz)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
       "tags": [
         "threejs",
         "webgl",
@@ -311,10 +446,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
           },
-          "jamGrade": "S",
-          "prestigeTier": "2-star",
-          "btRating": 1649,
+          "patioScore": 4.53,
           "score5": 4.53,
+          "subscores": {
+            "visuals": 5,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 5
+          },
+          "rubricSubscores": {
+            "hookAppeal": 5,
+            "ftueSpeed": 5,
+            "toyFeel": 4,
+            "loopTension": 4,
+            "originalityConstraint": 5,
+            "directionCohesion": 5,
+            "audioSoundscape": 4,
+            "webCraftAntiSlop": 5
+          },
+          "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -344,10 +494,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
           },
-          "jamGrade": "A",
-          "prestigeTier": "2-star",
-          "btRating": 1605,
+          "patioScore": 4.03,
           "score5": 4.03,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "rubricSubscores": {
+            "hookAppeal": 5,
+            "ftueSpeed": 4,
+            "toyFeel": 4,
+            "loopTension": 3,
+            "originalityConstraint": 5,
+            "directionCohesion": 4,
+            "audioSoundscape": 3,
+            "webCraftAntiSlop": 5
+          },
+          "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -377,10 +542,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": "https://x.com/freudix_/status/2135733556672667804"
           },
-          "jamGrade": "A",
-          "prestigeTier": "selected",
-          "btRating": 1386,
+          "patioScore": 3.79,
           "score5": 3.79,
+          "subscores": {
+            "visuals": 5,
+            "feel": 4,
+            "originality": 4,
+            "instantPlay": 3
+          },
+          "rubricSubscores": {
+            "hookAppeal": 5,
+            "ftueSpeed": 3,
+            "toyFeel": 4,
+            "loopTension": 3,
+            "originalityConstraint": 4,
+            "directionCohesion": 5,
+            "audioSoundscape": 2,
+            "webCraftAntiSlop": 5
+          },
+          "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -410,10 +590,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": "https://x.com/wyzga/status/2136155480435150903"
           },
-          "jamGrade": "B",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 3.46,
+          "score5": 3.46,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 3
+          },
+          "rubricSubscores": {
+            "hookAppeal": 4,
+            "ftueSpeed": 3,
+            "toyFeel": 4,
+            "loopTension": 3,
+            "originalityConstraint": 5,
+            "directionCohesion": 4,
+            "audioSoundscape": 1,
+            "webCraftAntiSlop": 3
+          },
+          "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -443,10 +638,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
           },
-          "jamGrade": "B",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 3.37,
+          "score5": 3.37,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 4,
+            "instantPlay": 2
+          },
+          "rubricSubscores": {
+            "hookAppeal": 4,
+            "ftueSpeed": 2,
+            "toyFeel": 4,
+            "loopTension": 3,
+            "originalityConstraint": 4,
+            "directionCohesion": 4,
+            "audioSoundscape": 1,
+            "webCraftAntiSlop": 4
+          },
+          "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -464,7 +674,15 @@
         {
           "replyIndex": 1,
           "slug": "second-reef",
-          "text": "1/5 Second Reef by @sobedominik (Patio 2-star · BT 1649) — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft Play: https://patio.sh/w/second-reef",
+          "text": "1/5 Second Reef by @sobedominik — Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5). the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft Play: https://patio.sh/w/second-reef",
+          "patioScore": 4.53,
+          "subscores": {
+            "visuals": 5,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 5
+          },
+          "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
           "patioUrl": "https://patio.sh/w/second-reef",
           "directUrl": "https://secondreef.surf/",
           "creatorXPostUrl": "https://x.com/sobedominik/status/2135809222478909569"
@@ -472,7 +690,15 @@
         {
           "replyIndex": 2,
           "slug": "the-pile",
-          "text": "2/5 The Pile by @rikin_786 (Patio 2-star · BT 1605) — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set Play: https://patio.sh/w/the-pile",
+          "text": "2/5 The Pile by @rikin_786 — Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4). the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set Play: https://patio.sh/w/the-pile",
+          "patioScore": 4.03,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/the-pile",
           "directUrl": "https://rikinshah787.github.io/the-pile/",
           "creatorXPostUrl": "https://x.com/Rikin_786/status/2135155541597213136"
@@ -480,7 +706,15 @@
         {
           "replyIndex": 3,
           "slug": "miettes",
-          "text": "3/5 Miettes by @freudix_ (Patio selected · BT 1386) — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. Play: https://patio.sh/w/miettes",
+          "text": "3/5 Miettes by @freudix_ — Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3). The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start. Play: https://patio.sh/w/miettes",
+          "patioScore": 3.79,
+          "subscores": {
+            "visuals": 5,
+            "feel": 4,
+            "originality": 4,
+            "instantPlay": 3
+          },
+          "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/miettes",
           "directUrl": "https://miettes.freudix.studio/",
           "creatorXPostUrl": "https://x.com/freudix_/status/2135733556672667804"
@@ -488,7 +722,15 @@
         {
           "replyIndex": 4,
           "slug": "sanki-90",
-          "text": "4/5 Sanki ’90 by @wyzga (Patio Grade B) — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. Play: https://patio.sh/w/sanki-90",
+          "text": "4/5 Sanki ’90 by @wyzga — Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3). That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth. Play: https://patio.sh/w/sanki-90",
+          "patioScore": 3.46,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 3
+          },
+          "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/sanki-90",
           "directUrl": "https://web.wyzga.com/sanki90/",
           "creatorXPostUrl": "https://x.com/wyzga/status/2136155480435150903"
@@ -496,7 +738,15 @@
         {
           "replyIndex": 5,
           "slug": "murmuration-simulator",
-          "text": "5/5 Murmuration Simulator: Birds of a feather by @timourxyz (Patio Grade B) — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes Play: https://patio.sh/w/murmuration-simulator",
+          "text": "5/5 Murmuration Simulator: Birds of a feather by @timourxyz — Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2). ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes Play: https://patio.sh/w/murmuration-simulator",
+          "patioScore": 3.37,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 4,
+            "instantPlay": 2
+          },
+          "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
           "patioUrl": "https://patio.sh/w/murmuration-simulator",
           "directUrl": "https://www.timourkosters.com/explorations/murmuration-simulator",
           "creatorXPostUrl": "https://x.com/timourxyz/status/2135494628031991851"
@@ -512,7 +762,7 @@
           "00:27 Sanki ’90 (@wyzga)",
           "00:36 Murmuration Simulator: Birds of a feather (@timourxyz)"
         ],
-        "description": "Every world in Patio Daily Dose #3 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 5 worlds:\n1. Second Reef by @sobedominik [2-star, BT 1649]: https://patio.sh/w/second-reef — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft\n2. The Pile by @rikin_786 [2-star, BT 1605]: https://patio.sh/w/the-pile — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set\n3. Miettes by @freudix_ [selected, BT 1386]: https://patio.sh/w/miettes — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.\n4. Sanki ’90 by @wyzga [Grade B]: https://patio.sh/w/sanki-90 — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.\n5. Murmuration Simulator: Birds of a feather by @timourxyz [Grade B]: https://patio.sh/w/murmuration-simulator — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes\n\nChapters:\n00:00 Second Reef (@sobedominik)\n00:09 The Pile (@rikin_786)\n00:18 Miettes (@freudix_)\n00:27 Sanki ’90 (@wyzga)\n00:36 Murmuration Simulator: Birds of a feather (@timourxyz)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+        "description": "Every world in Patio Daily Dose #3 runs free in your browser — zero download, zero login wall, L4 GPU playtested on Patio (https://patio.sh).\n\nPlay all 5 worlds:\n1. Second Reef by @sobedominik [Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)]: https://patio.sh/w/second-reef — the sunlight glowing right through the curl of the wave while framing that tiny island in the distance is ridiculous webgl craft\n2. The Pile by @rikin_786 [Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)]: https://patio.sh/w/the-pile — the clay thumbprint texture on the pastel hex tiles and the tilt-shift blur on the background islands make the whole lobby feel like a stop-motion film set\n3. Miettes by @freudix_ [Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)]: https://patio.sh/w/miettes — The title spelled out in butter biscuits with tiny crumbs scattered under the M and S nails the miniature scale before even hitting start.\n4. Sanki ’90 by @wyzga [Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)]: https://patio.sh/w/sanki-90 — That little stray dog trotting across the snowy hill under the yellow apartment windows gives the courtyard so much neighborhood warmth.\n5. Murmuration Simulator: Birds of a feather by @timourxyz [Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)]: https://patio.sh/w/murmuration-simulator — ten thousand dark particles twisting into dense clouds over the marsh water reflections gives instant nature documentary vibes\n\nChapters:\n00:00 Second Reef (@sobedominik)\n00:09 The Pile (@rikin_786)\n00:18 Miettes (@freudix_)\n00:27 Sanki ’90 (@wyzga)\n00:36 Murmuration Simulator: Birds of a feather (@timourxyz)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
         "tags": [
           "threejs",
           "webgl",
@@ -549,10 +799,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": null
           },
-          "jamGrade": "A",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 4.08,
+          "score5": 4.08,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "rubricSubscores": {
+            "hookAppeal": 5,
+            "ftueSpeed": 4,
+            "toyFeel": 4,
+            "loopTension": 4,
+            "originalityConstraint": 5,
+            "directionCohesion": 4,
+            "audioSoundscape": 2,
+            "webCraftAntiSlop": 4
+          },
+          "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -582,10 +847,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": null
           },
-          "jamGrade": "A",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 4.03,
+          "score5": 4.03,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "rubricSubscores": {
+            "hookAppeal": 5,
+            "ftueSpeed": 4,
+            "toyFeel": 3,
+            "loopTension": 4,
+            "originalityConstraint": 5,
+            "directionCohesion": 4,
+            "audioSoundscape": 3,
+            "webCraftAntiSlop": 5
+          },
+          "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -615,10 +895,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": null
           },
-          "jamGrade": "A",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 3.33,
+          "score5": 3.33,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 3,
+            "instantPlay": 3
+          },
+          "rubricSubscores": {
+            "hookAppeal": 4,
+            "ftueSpeed": 3,
+            "toyFeel": 3,
+            "loopTension": null,
+            "originalityConstraint": 3,
+            "directionCohesion": 4,
+            "audioSoundscape": 3,
+            "webCraftAntiSlop": 4
+          },
+          "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -640,7 +935,15 @@
         {
           "replyIndex": 1,
           "slug": "zangeki-tofu",
-          "text": "1/3 Zangeki Tofu by @kumao_kaihatsu (Patio Grade A) — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface Play: https://patio.sh/w/zangeki-tofu",
+          "text": "1/3 Zangeki Tofu by @kumao_kaihatsu — Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4). that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface Play: https://patio.sh/w/zangeki-tofu",
+          "patioScore": 4.08,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/zangeki-tofu",
           "directUrl": "https://zangeki-tofu.kumao.app/",
           "creatorXPostUrl": "https://x.com/Kumao_Kaihatsu/status/2134263092511183245"
@@ -648,7 +951,15 @@
         {
           "replyIndex": 2,
           "slug": "times-table",
-          "text": "2/3 Times Table by @emollick (Patio Grade A) — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits Play: https://patio.sh/w/times-table",
+          "text": "2/3 Times Table by @emollick — Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4). the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits Play: https://patio.sh/w/times-table",
+          "patioScore": 4.03,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/times-table",
           "directUrl": "https://play-times-table.netlify.app/",
           "creatorXPostUrl": "https://x.com/emollick/status/2135099327836024869"
@@ -656,7 +967,15 @@
         {
           "replyIndex": 3,
           "slug": "crumb-thief",
-          "text": "3/3 Crumb Thief by @zavrenn (Patio Grade A) — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth. Play: https://patio.sh/w/crumb-thief",
+          "text": "3/3 Crumb Thief by @zavrenn — Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3). Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth. Play: https://patio.sh/w/crumb-thief",
+          "patioScore": 3.33,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 3,
+            "instantPlay": 3
+          },
+          "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/crumb-thief",
           "directUrl": "https://crumb-thief.zavrenn.workers.dev/",
           "creatorXPostUrl": null
@@ -670,7 +989,7 @@
           "00:09 Times Table (@emollick)",
           "00:18 Crumb Thief (@zavrenn)"
         ],
-        "description": "Every world in Patio Daily Dose #2 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 3 worlds:\n1. Zangeki Tofu by @kumao_kaihatsu [Grade A]: https://patio.sh/w/zangeki-tofu — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface\n2. Times Table by @emollick [Grade A]: https://patio.sh/w/times-table — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits\n3. Crumb Thief by @zavrenn [Grade A]: https://patio.sh/w/crumb-thief — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.\n\nChapters:\n00:00 Zangeki Tofu (@kumao_kaihatsu)\n00:09 Times Table (@emollick)\n00:18 Crumb Thief (@zavrenn)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+        "description": "Every world in Patio Daily Dose #2 runs free in your browser — zero download, zero login wall, L4 GPU playtested on Patio (https://patio.sh).\n\nPlay all 3 worlds:\n1. Zangeki Tofu by @kumao_kaihatsu [Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)]: https://patio.sh/w/zangeki-tofu — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface\n2. Times Table by @emollick [Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)]: https://patio.sh/w/times-table — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits\n3. Crumb Thief by @zavrenn [Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)]: https://patio.sh/w/crumb-thief — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.\n\nChapters:\n00:00 Zangeki Tofu (@kumao_kaihatsu)\n00:09 Times Table (@emollick)\n00:18 Crumb Thief (@zavrenn)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
         "tags": [
           "threejs",
           "webgl",
@@ -707,10 +1026,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": null
           },
-          "jamGrade": "A",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 4.03,
+          "score5": 4.03,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "rubricSubscores": {
+            "hookAppeal": 5,
+            "ftueSpeed": 4,
+            "toyFeel": 3,
+            "loopTension": 4,
+            "originalityConstraint": 5,
+            "directionCohesion": 4,
+            "audioSoundscape": 3,
+            "webCraftAntiSlop": 5
+          },
+          "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -740,10 +1074,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": null
           },
-          "jamGrade": "A",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 3.33,
+          "score5": 3.33,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 3,
+            "instantPlay": 3
+          },
+          "rubricSubscores": {
+            "hookAppeal": 4,
+            "ftueSpeed": 3,
+            "toyFeel": 3,
+            "loopTension": null,
+            "originalityConstraint": 3,
+            "directionCohesion": 4,
+            "audioSoundscape": 3,
+            "webCraftAntiSlop": 4
+          },
+          "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -773,10 +1122,25 @@
             "threadsPostUrl": null,
             "otherPostUrl": null
           },
-          "jamGrade": "A",
-          "prestigeTier": null,
-          "btRating": null,
-          "score5": null,
+          "patioScore": 4.08,
+          "score5": 4.08,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "rubricSubscores": {
+            "hookAppeal": 5,
+            "ftueSpeed": 4,
+            "toyFeel": 4,
+            "loopTension": 4,
+            "originalityConstraint": 5,
+            "directionCohesion": 4,
+            "audioSoundscape": 2,
+            "webCraftAntiSlop": 4
+          },
+          "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "playtestHighlights": [
             {
               "kind": "micro-craft-catch",
@@ -798,7 +1162,15 @@
         {
           "replyIndex": 1,
           "slug": "times-table",
-          "text": "1/3 Times Table by @emollick (Patio Grade A) — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits Play: https://patio.sh/w/times-table",
+          "text": "1/3 Times Table by @emollick — Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4). the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits Play: https://patio.sh/w/times-table",
+          "patioScore": 4.03,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/times-table",
           "directUrl": "https://play-times-table.netlify.app/",
           "creatorXPostUrl": "https://x.com/emollick/status/2135099327836024869"
@@ -806,7 +1178,15 @@
         {
           "replyIndex": 2,
           "slug": "crumb-thief",
-          "text": "2/3 Crumb Thief by @zavrenn (Patio Grade A) — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth. Play: https://patio.sh/w/crumb-thief",
+          "text": "2/3 Crumb Thief by @zavrenn — Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3). Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth. Play: https://patio.sh/w/crumb-thief",
+          "patioScore": 3.33,
+          "subscores": {
+            "visuals": 4,
+            "feel": 3,
+            "originality": 3,
+            "instantPlay": 3
+          },
+          "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
           "patioUrl": "https://patio.sh/w/crumb-thief",
           "directUrl": "https://crumb-thief.zavrenn.workers.dev/",
           "creatorXPostUrl": null
@@ -814,7 +1194,15 @@
         {
           "replyIndex": 3,
           "slug": "zangeki-tofu",
-          "text": "3/3 Zangeki Tofu by @kumao_kaihatsu (Patio Grade A) — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface Play: https://patio.sh/w/zangeki-tofu",
+          "text": "3/3 Zangeki Tofu by @kumao_kaihatsu — Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4). that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface Play: https://patio.sh/w/zangeki-tofu",
+          "patioScore": 4.08,
+          "subscores": {
+            "visuals": 4,
+            "feel": 4,
+            "originality": 5,
+            "instantPlay": 4
+          },
+          "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
           "patioUrl": "https://patio.sh/w/zangeki-tofu",
           "directUrl": "https://zangeki-tofu.kumao.app/",
           "creatorXPostUrl": "https://x.com/Kumao_Kaihatsu/status/2134263092511183245"
@@ -828,7 +1216,7 @@
           "00:09 Crumb Thief (@zavrenn)",
           "00:18 Zangeki Tofu (@kumao_kaihatsu)"
         ],
-        "description": "Every world in Patio Daily Dose #1 runs free in your browser — zero download, zero login wall, L4 GPU verified on Patio (https://patio.sh).\n\nPlay all 3 worlds:\n1. Times Table by @emollick [Grade A]: https://patio.sh/w/times-table — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits\n2. Crumb Thief by @zavrenn [Grade A]: https://patio.sh/w/crumb-thief — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.\n3. Zangeki Tofu by @kumao_kaihatsu [Grade A]: https://patio.sh/w/zangeki-tofu — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface\n\nChapters:\n00:00 Times Table (@emollick)\n00:09 Crumb Thief (@zavrenn)\n00:18 Zangeki Tofu (@kumao_kaihatsu)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
+        "description": "Every world in Patio Daily Dose #1 runs free in your browser — zero download, zero login wall, L4 GPU playtested on Patio (https://patio.sh).\n\nPlay all 3 worlds:\n1. Times Table by @emollick [Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)]: https://patio.sh/w/times-table — the glowing wood-grain television sitting on stone blocks ready to warp a 1986 platformer back to 1978 space shooters is such a fun way to handle level exits\n2. Crumb Thief by @zavrenn [Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)]: https://patio.sh/w/crumb-thief — Windowpane reflections in those enormous black eyes and the textured matte plastic on that tilted Esc keycap give this serious stop-motion warmth.\n3. Zangeki Tofu by @kumao_kaihatsu [Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)]: https://patio.sh/w/zangeki-tofu — that clean diagonal shear when the knife plane clips the corner of the tofu block leaves such a sharp cut surface\n\nChapters:\n00:00 Times Table (@emollick)\n00:09 Crumb Thief (@zavrenn)\n00:18 Zangeki Tofu (@kumao_kaihatsu)\n\nExplore 250+ curated 3D web worlds: https://patio.sh",
         "tags": [
           "threejs",
           "webgl",
@@ -842,33 +1230,166 @@
       }
     }
   ],
-  "arenaLeaderboard": [
+  "patioScoreLeaderboard": [
     {
       "slug": "second-reef",
       "title": "Second Reef",
       "url": "https://secondreef.surf/",
+      "patioUrl": "https://patio.sh/w/second-reef",
       "worldType": "action-game",
-      "btRating": 1649,
-      "prestigeTier": "2-star",
-      "updatedAt": "2026-12-25T04:52:43.808Z"
+      "patioScore": 4.53,
+      "score5": 4.53,
+      "subscores": {
+        "visuals": 5,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 5
+      },
+      "scoreLine": "Patio Score: 4.53/5 (Visuals 5 · Feel 4 · Originality 5 · Instant Play 5)",
+      "episodeNumber": 3
+    },
+    {
+      "slug": "zangeki-tofu",
+      "title": "Zangeki Tofu",
+      "url": "https://zangeki-tofu.kumao.app/",
+      "patioUrl": "https://patio.sh/w/zangeki-tofu",
+      "worldType": "unknown",
+      "patioScore": 4.08,
+      "score5": 4.08,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 4
+      },
+      "scoreLine": "Patio Score: 4.08/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+      "episodeNumber": 2
     },
     {
       "slug": "the-pile",
       "title": "The Pile",
       "url": "https://rikinshah787.github.io/the-pile/",
+      "patioUrl": "https://patio.sh/w/the-pile",
       "worldType": "action-game",
-      "btRating": 1605,
-      "prestigeTier": "2-star",
-      "updatedAt": "2026-12-25T04:52:43.808Z"
+      "patioScore": 4.03,
+      "score5": 4.03,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 4
+      },
+      "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 4)",
+      "episodeNumber": 3
+    },
+    {
+      "slug": "times-table",
+      "title": "Times Table",
+      "url": "https://play-times-table.netlify.app/",
+      "patioUrl": "https://patio.sh/w/times-table",
+      "worldType": "unknown",
+      "patioScore": 4.03,
+      "score5": 4.03,
+      "subscores": {
+        "visuals": 4,
+        "feel": 3,
+        "originality": 5,
+        "instantPlay": 4
+      },
+      "scoreLine": "Patio Score: 4.03/5 (Visuals 4 · Feel 3 · Originality 5 · Instant Play 4)",
+      "episodeNumber": 2
     },
     {
       "slug": "miettes",
       "title": "Miettes",
       "url": "https://miettes.freudix.studio/",
+      "patioUrl": "https://patio.sh/w/miettes",
       "worldType": "action-game",
-      "btRating": 1386,
-      "prestigeTier": "selected",
-      "updatedAt": "2026-12-25T04:52:43.808Z"
+      "patioScore": 3.79,
+      "score5": 3.79,
+      "subscores": {
+        "visuals": 5,
+        "feel": 4,
+        "originality": 4,
+        "instantPlay": 3
+      },
+      "scoreLine": "Patio Score: 3.79/5 (Visuals 5 · Feel 4 · Originality 4 · Instant Play 3)",
+      "episodeNumber": 3
+    },
+    {
+      "slug": "konstruktjs",
+      "title": "konstruktjs",
+      "url": "https://maxliebscher.github.io/KonstruktJS/",
+      "patioUrl": "https://patio.sh/w/konstruktjs",
+      "worldType": "unknown",
+      "patioScore": 3.67,
+      "score5": 3.67,
+      "subscores": null,
+      "scoreLine": "Patio Score: 3.67/5",
+      "episodeNumber": null
+    },
+    {
+      "slug": "instar",
+      "title": "instar",
+      "url": "https://samg-coder.github.io/instar/",
+      "patioUrl": "https://patio.sh/w/instar",
+      "worldType": "interactive-toy",
+      "patioScore": 3.5,
+      "score5": 3.5,
+      "subscores": null,
+      "scoreLine": "Patio Score: 3.50/5",
+      "episodeNumber": null
+    },
+    {
+      "slug": "sanki-90",
+      "title": "Sanki ’90",
+      "url": "https://web.wyzga.com/sanki90/",
+      "patioUrl": "https://patio.sh/w/sanki-90",
+      "worldType": "unknown",
+      "patioScore": 3.46,
+      "score5": 3.46,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 5,
+        "instantPlay": 3
+      },
+      "scoreLine": "Patio Score: 3.46/5 (Visuals 4 · Feel 4 · Originality 5 · Instant Play 3)",
+      "episodeNumber": 3
+    },
+    {
+      "slug": "murmuration-simulator",
+      "title": "Murmuration Simulator: Birds of a feather",
+      "url": "https://www.timourkosters.com/explorations/murmuration-simulator",
+      "patioUrl": "https://patio.sh/w/murmuration-simulator",
+      "worldType": "unknown",
+      "patioScore": 3.37,
+      "score5": 3.37,
+      "subscores": {
+        "visuals": 4,
+        "feel": 4,
+        "originality": 4,
+        "instantPlay": 2
+      },
+      "scoreLine": "Patio Score: 3.37/5 (Visuals 4 · Feel 4 · Originality 4 · Instant Play 2)",
+      "episodeNumber": 3
+    },
+    {
+      "slug": "crumb-thief",
+      "title": "Crumb Thief",
+      "url": "https://crumb-thief.zavrenn.workers.dev/",
+      "patioUrl": "https://patio.sh/w/crumb-thief",
+      "worldType": "unknown",
+      "patioScore": 3.33,
+      "score5": 3.33,
+      "subscores": {
+        "visuals": 4,
+        "feel": 3,
+        "originality": 3,
+        "instantPlay": 3
+      },
+      "scoreLine": "Patio Score: 3.33/5 (Visuals 4 · Feel 3 · Originality 3 · Instant Play 3)",
+      "episodeNumber": 2
     }
   ]
 }

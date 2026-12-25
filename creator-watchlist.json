@@ -1,13 +1,13 @@
 {
   "version": "1.2-patio-grok-watchlist",
-  "updatedAt": "2026-12-25T12:10:00.145Z",
+  "updatedAt": "2026-12-25T15:07:56.353Z",
   "runCount": 3,
   "summary": {
-    "trackedCreatorsPublic": 752,
+    "trackedCreatorsPublic": 753,
     "t0AlumniCount": 9,
-    "t1RepeatShippersListed": 78,
+    "t1RepeatShippersListed": 79,
     "t2VerifiedRisingListed": 100,
-    "totalReachableXHandles": 655,
+    "totalReachableXHandles": 658,
     "totalReachableThreadsHandles": 0,
     "totalReachableGithubHandles": 125
   },
@@ -15,9 +15,10 @@
     "emollick",
     "sobedominik",
     "rikin_786",
-    "zavrenn",
-    "timourxyz",
     "kumao_kaihatsu",
+    "timourxyz",
+    "zavrenn",
+    "sachinmaya1980",
     "nicolamanzini",
     "20100vancode",
     "phbo",
@@ -34,29 +35,28 @@
     "apekshik",
     "dannylimanseta",
     "majidmanzarpour",
-    "nan_in_space",
-    "crtvteknologist"
+    "nan_in_space"
   ],
   "todaysRotatingThreadsHandles": [],
   "todaysReadyXSearchQueries": [
-    "(from:emollick OR from:sobedominik OR from:rikin_786 OR from:zavrenn OR from:timourxyz OR from:kumao_kaihatsu) filter:links -filter:retweets",
-    "(from:nicolamanzini OR from:20100vancode OR from:phbo OR from:nokolig OR from:andreysuperior OR from:rubzem) filter:links -filter:retweets",
-    "(from:clockendbader OR from:luisbizarro OR from:konstantinsaifo OR from:mengto OR from:photonstorm OR from:argofowl) filter:links -filter:retweets",
-    "(from:kieranklaassen OR from:apekshik OR from:dannylimanseta OR from:majidmanzarpour OR from:nan_in_space OR from:crtvteknologist) filter:links -filter:retweets"
+    "(from:emollick OR from:sobedominik OR from:rikin_786 OR from:kumao_kaihatsu OR from:timourxyz OR from:zavrenn) filter:links -filter:retweets",
+    "(from:sachinmaya1980 OR from:nicolamanzini OR from:20100vancode OR from:phbo OR from:nokolig OR from:andreysuperior) filter:links -filter:retweets",
+    "(from:rubzem OR from:clockendbader OR from:luisbizarro OR from:konstantinsaifo OR from:mengto OR from:photonstorm) filter:links -filter:retweets",
+    "(from:argofowl OR from:kieranklaassen OR from:apekshik OR from:dannylimanseta OR from:majidmanzarpour OR from:nan_in_space) filter:links -filter:retweets"
   ],
   "secondHopSeedXHandles": [
     "emollick",
     "sobedominik",
     "rikin_786",
-    "zavrenn",
-    "timourxyz",
     "kumao_kaihatsu",
+    "timourxyz",
+    "zavrenn",
+    "sachinmaya1980",
     "nicolamanzini",
     "20100vancode",
     "phbo",
     "nokolig",
-    "andreysuperior",
-    "rubzem"
+    "andreysuperior"
   ],
   "activeXQueryArms": [
     {
@@ -86,7 +86,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 5,
-      "peakPrestigeTier": null,
+      "peakPatioScore": 4.03,
       "tags": [
         "interactive-toy",
         "space",
@@ -104,7 +104,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": "2-star",
+      "peakPatioScore": 4.53,
       "tags": [
         "webgl",
         "surf"
@@ -119,7 +119,7 @@
       "threadsUrl": null,
       "github": "rikinshah787",
       "worldsCount": 1,
-      "peakPrestigeTier": "2-star",
+      "peakPatioScore": 4.03,
       "tags": [
         "threejs",
         "clay"
@@ -134,41 +134,11 @@
       "threadsUrl": null,
       "github": "maxliebscher",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": 3.67,
       "tags": [
         "threejs",
         "drive",
         "astra-6.3"
-      ]
-    },
-    {
-      "id": "zavrenn",
-      "name": "@zavrenn",
-      "tier": "T0",
-      "x": "zavrenn",
-      "threadsHandle": null,
-      "threadsUrl": null,
-      "github": null,
-      "worldsCount": 2,
-      "peakPrestigeTier": null,
-      "tags": [
-        "action-game",
-        "craft"
-      ]
-    },
-    {
-      "id": "timourxyz",
-      "name": "Timour Kosters",
-      "tier": "T0",
-      "x": "timourxyz",
-      "threadsHandle": null,
-      "threadsUrl": null,
-      "github": null,
-      "worldsCount": 2,
-      "peakPrestigeTier": null,
-      "tags": [
-        "simulation",
-        "interactive-toy"
       ]
     },
     {
@@ -180,10 +150,40 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": 4.08,
       "tags": [
         "action-game",
         "arcade"
+      ]
+    },
+    {
+      "id": "timourxyz",
+      "name": "Timour Kosters",
+      "tier": "T0",
+      "x": "timourxyz",
+      "threadsHandle": null,
+      "threadsUrl": null,
+      "github": null,
+      "worldsCount": 2,
+      "peakPatioScore": 3.37,
+      "tags": [
+        "simulation",
+        "interactive-toy"
+      ]
+    },
+    {
+      "id": "zavrenn",
+      "name": "@zavrenn",
+      "tier": "T0",
+      "x": "zavrenn",
+      "threadsHandle": null,
+      "threadsUrl": null,
+      "github": null,
+      "worldsCount": 2,
+      "peakPatioScore": 3.33,
+      "tags": [
+        "action-game",
+        "craft"
       ]
     },
     {
@@ -195,7 +195,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": 3.46,
       "tags": [
         "retro",
         "sledding"
@@ -210,7 +210,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": "selected",
+      "peakPatioScore": 3.79,
       "tags": [
         "diorama",
         "racing"
@@ -227,7 +227,7 @@
       "threadsUrl": null,
       "github": "samg-coder",
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": 3.5,
       "tags": [
         "garden",
         "racing",
@@ -245,13 +245,31 @@
       "threadsUrl": null,
       "github": "flxrnc",
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "cozy",
         "ocean",
         "cinema",
         "surreal"
+      ]
+    },
+    {
+      "id": "petergostev",
+      "name": "@petergostev",
+      "tier": "T1",
+      "x": "petergostev",
+      "threadsHandle": null,
+      "threadsUrl": null,
+      "github": "petergostev",
+      "worldsCount": 3,
+      "peakPatioScore": null,
+      "tags": [
+        "city",
+        "open-world",
+        "cozy",
+        "nature",
+        "waters"
       ]
     },
     {
@@ -263,7 +281,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 7,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "diorama",
@@ -281,7 +299,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "sandbox",
@@ -298,7 +316,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -310,7 +328,7 @@
       "threadsUrl": null,
       "github": "gokayfem",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cinema",
         "cozy",
@@ -328,7 +346,7 @@
       "threadsUrl": null,
       "github": "akella",
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "open-world",
@@ -346,7 +364,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "ocean",
         "cozy",
@@ -364,7 +382,7 @@
       "threadsUrl": null,
       "github": "starknightt",
       "worldsCount": 9,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "flight",
@@ -382,7 +400,7 @@
       "threadsUrl": null,
       "github": "moh4696",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -394,7 +412,7 @@
       "threadsUrl": null,
       "github": "rezait00",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -406,7 +424,7 @@
       "threadsUrl": null,
       "github": "chetaslua",
       "worldsCount": 8,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cinema",
         "world3d",
@@ -424,7 +442,7 @@
       "threadsUrl": null,
       "github": "kevintngo",
       "worldsCount": 6,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "threejs",
         "webgl",
@@ -442,7 +460,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -454,7 +472,7 @@
       "threadsUrl": null,
       "github": "loktar00",
       "worldsCount": 4,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lantern",
         "sanctuary",
@@ -472,7 +490,7 @@
       "threadsUrl": null,
       "github": "intsuc",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "music",
         "surreal",
@@ -488,7 +506,7 @@
       "threadsUrl": null,
       "github": "mrdoob",
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "threejs",
         "webgpu",
@@ -506,7 +524,7 @@
       "threadsUrl": null,
       "github": "xikhar",
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "pixel",
         "paper",
@@ -524,7 +542,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 17,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "web-world",
         "threejs",
@@ -542,7 +560,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 10,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "open-world",
         "city",
@@ -560,7 +578,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 5,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "city",
@@ -578,7 +596,7 @@
       "threadsUrl": null,
       "github": "tetriss22",
       "worldsCount": 4,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "sandbox",
@@ -596,7 +614,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -608,7 +626,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 5,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "driving",
         "cozy",
@@ -626,7 +644,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 4,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "space",
@@ -644,7 +662,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 4,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cinema",
         "arcade",
@@ -662,7 +680,7 @@
       "threadsUrl": null,
       "github": "killedbyapixel",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "js13k",
         "webgl",
@@ -679,7 +697,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "racing",
         "arcade",
@@ -697,7 +715,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "flight",
         "ocean",
@@ -715,7 +733,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "diorama",
@@ -733,7 +751,7 @@
       "threadsUrl": null,
       "github": "uemegu",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "webgpu",
         "fur",
@@ -751,7 +769,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "city",
         "open-world",
@@ -769,7 +787,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "racing",
         "driving",
@@ -787,7 +805,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "action",
         "sandbox",
@@ -805,7 +823,7 @@
       "threadsUrl": null,
       "github": "hashem-al-ghaili",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "science",
         "lab",
@@ -823,7 +841,7 @@
       "threadsUrl": null,
       "github": "0xcodez",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "sandbox",
@@ -841,7 +859,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 3,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "action",
         "shooter",
@@ -859,7 +877,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "hand-painted",
@@ -877,7 +895,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "nature",
@@ -895,7 +913,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "cozy",
@@ -913,7 +931,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "ocean",
@@ -931,7 +949,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "sandbox",
@@ -949,7 +967,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "flight",
         "action",
@@ -967,7 +985,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rpg",
         "open-world",
@@ -985,7 +1003,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "flight",
         "shooter",
@@ -1003,7 +1021,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "driving",
         "racing",
@@ -1021,7 +1039,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "physics",
@@ -1039,7 +1057,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "action",
         "nature",
@@ -1057,7 +1075,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "racing",
         "pixel-art",
@@ -1075,7 +1093,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "action",
         "shooter",
@@ -1093,7 +1111,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "surreal",
@@ -1111,7 +1129,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "cozy",
@@ -1128,7 +1146,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "lab",
@@ -1146,7 +1164,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "flight",
         "cozy",
@@ -1163,7 +1181,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "nature",
@@ -1181,7 +1199,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rhythm",
         "music",
@@ -1199,7 +1217,7 @@
       "threadsUrl": null,
       "github": "andreysuperiorgit",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "cyberpunk",
@@ -1217,7 +1235,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "arcade",
         "cozy",
@@ -1235,7 +1253,7 @@
       "threadsUrl": null,
       "github": "clockendbader",
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "music",
@@ -1253,7 +1271,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "physics",
         "lab",
@@ -1270,7 +1288,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "physics",
@@ -1288,7 +1306,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "nature",
@@ -1306,7 +1324,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "arcade",
         "racing",
@@ -1324,7 +1342,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "diorama",
@@ -1342,7 +1360,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "music",
         "cinema",
@@ -1360,7 +1378,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "hand-painted",
         "lab",
@@ -1378,7 +1396,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "diorama",
         "open-world",
@@ -1396,7 +1414,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "lab",
@@ -1414,7 +1432,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "nature",
@@ -1432,7 +1450,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cinema",
         "hand-painted",
@@ -1450,7 +1468,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "physics",
         "lab",
@@ -1468,7 +1486,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "surreal",
@@ -1486,7 +1504,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "flight",
         "cozy",
@@ -1504,7 +1522,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "cozy",
@@ -1522,7 +1540,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cinema",
         "action",
@@ -1539,7 +1557,7 @@
       "threadsUrl": null,
       "github": "zalo",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "physics",
         "webgl",
@@ -1557,7 +1575,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 2,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1569,7 +1587,7 @@
       "threadsUrl": null,
       "github": "brunosimon",
       "worldsCount": 0,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "threejs",
         "pioneer"
@@ -1586,7 +1604,7 @@
       "threadsUrl": null,
       "github": "runtimeterror-dev",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1598,7 +1616,7 @@
       "threadsUrl": null,
       "github": "cxkki",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1610,7 +1628,7 @@
       "threadsUrl": null,
       "github": "sawa-zen",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1622,7 +1640,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1634,7 +1652,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1646,7 +1664,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1658,7 +1676,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1670,7 +1688,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1682,7 +1700,7 @@
       "threadsUrl": null,
       "github": "saqoosha",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1694,7 +1712,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1706,7 +1724,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1718,7 +1736,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1730,7 +1748,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1742,7 +1760,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1754,7 +1772,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1766,7 +1784,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1778,7 +1796,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1790,7 +1808,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1802,7 +1820,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1814,7 +1832,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1826,7 +1844,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1838,7 +1856,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1850,7 +1868,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1862,7 +1880,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1874,7 +1892,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1886,7 +1904,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1898,7 +1916,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": []
     },
     {
@@ -1910,13 +1928,28 @@
       "threadsUrl": null,
       "github": "gkjohnson",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "acceleration",
         "bounds",
         "bounds-hierarchy",
         "bvh",
         "distance"
+      ]
+    },
+    {
+      "id": "rylanbot",
+      "name": "@rylanbot",
+      "tier": "T2",
+      "x": "rylanbot",
+      "threadsHandle": null,
+      "threadsUrl": null,
+      "github": "rylanbot",
+      "worldsCount": 1,
+      "peakPatioScore": null,
+      "tags": [
+        "mind",
+        "astra-6.3"
       ]
     },
     {
@@ -1928,7 +1961,7 @@
       "threadsUrl": null,
       "github": "abenoharukas",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "3d",
         "javascript",
@@ -1946,7 +1979,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "myth",
         "astra-6.3"
@@ -1961,7 +1994,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "myth",
         "webgl"
@@ -1976,7 +2009,7 @@
       "threadsUrl": null,
       "github": "gordensun",
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "ocean",
         "nature",
@@ -1993,7 +2026,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "music",
         "lab",
@@ -2010,7 +2043,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "diorama",
         "sandbox",
@@ -2026,7 +2059,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "surreal",
@@ -2042,7 +2075,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "diorama",
         "action",
@@ -2059,7 +2092,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "diorama",
@@ -2075,7 +2108,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "cozy",
@@ -2091,7 +2124,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "action",
@@ -2107,7 +2140,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "cozy",
@@ -2123,7 +2156,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "action",
@@ -2140,7 +2173,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "diorama",
@@ -2157,7 +2190,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "rpg",
@@ -2173,7 +2206,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "rpg",
@@ -2189,7 +2222,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "cozy",
@@ -2205,7 +2238,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "hand-painted",
         "action",
@@ -2223,7 +2256,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "racing",
         "driving",
@@ -2239,7 +2272,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "surreal",
@@ -2255,7 +2288,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "browser based, no engine needed",
         "multiplayer",
@@ -2273,7 +2306,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "rpg",
@@ -2289,7 +2322,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rpg",
         "open-world",
@@ -2305,7 +2338,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "city",
         "arcade",
@@ -2321,7 +2354,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "ocean",
         "nature",
@@ -2338,7 +2371,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "surreal",
@@ -2354,7 +2387,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rhythm",
         "music",
@@ -2372,7 +2405,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "diorama",
@@ -2388,7 +2421,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rpg",
         "open-world",
@@ -2404,7 +2437,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "ocean",
@@ -2420,7 +2453,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rpg",
         "open-world",
@@ -2436,7 +2469,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "arcade",
         "action",
@@ -2452,7 +2485,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "physics",
         "action",
@@ -2470,7 +2503,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rpg",
         "action",
@@ -2486,7 +2519,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "open-world",
         "nature",
@@ -2503,7 +2536,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "surreal",
@@ -2519,7 +2552,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "city",
         "action",
@@ -2535,7 +2568,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "diorama",
@@ -2552,7 +2585,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "city",
         "open-world",
@@ -2568,7 +2601,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "pixel-art",
@@ -2584,7 +2617,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rpg",
         "action",
@@ -2601,7 +2634,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "surreal",
@@ -2617,7 +2650,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "driving",
         "open-world",
@@ -2633,7 +2666,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "action",
         "rpg",
@@ -2649,7 +2682,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "shooter",
         "open-world",
@@ -2666,7 +2699,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "surreal",
@@ -2682,7 +2715,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "open-world",
@@ -2699,7 +2732,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "surreal",
@@ -2715,7 +2748,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "diorama",
@@ -2733,7 +2766,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "rpg",
@@ -2749,7 +2782,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "shooter",
@@ -2765,7 +2798,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "diorama",
@@ -2781,7 +2814,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "arcade",
         "pixel-art",
@@ -2799,7 +2832,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "surreal",
@@ -2815,7 +2848,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "sandbox",
         "rpg",
@@ -2831,7 +2864,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "rpg",
@@ -2847,7 +2880,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cyberpunk",
         "space",
@@ -2864,7 +2897,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "city",
         "open-world",
@@ -2880,7 +2913,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "diorama",
         "sandbox",
@@ -2896,7 +2929,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "diorama",
         "action",
@@ -2913,7 +2946,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "rpg",
         "open-world",
@@ -2929,7 +2962,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "lab",
         "cozy",
@@ -2945,7 +2978,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "action",
@@ -2961,7 +2994,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "space",
         "racing",
@@ -2979,7 +3012,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "action, adventure, shooter",
         "vanilla js + canvas 2d",
@@ -2997,7 +3030,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "open-world",
         "shooter",
@@ -3014,7 +3047,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "ocean",
         "action",
@@ -3032,7 +3065,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "cozy",
         "flight",
@@ -3050,7 +3083,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "nature",
         "ocean",
@@ -3066,7 +3099,7 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "action",
         "shooter",
@@ -3082,29 +3115,11 @@
       "threadsUrl": null,
       "github": null,
       "worldsCount": 1,
-      "peakPrestigeTier": null,
+      "peakPatioScore": null,
       "tags": [
         "physics",
         "lab",
         "space"
-      ]
-    },
-    {
-      "id": "daniel",
-      "name": "@daniel",
-      "tier": "T2",
-      "x": "daniel",
-      "threadsHandle": null,
-      "threadsUrl": null,
-      "github": null,
-      "worldsCount": 1,
-      "peakPrestigeTier": null,
-      "tags": [
-        "flight",
-        "cinema",
-        "rpg",
-        "surreal",
-        "open-world"
       ]
     }
   ]
